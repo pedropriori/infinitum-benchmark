@@ -1,5 +1,38 @@
-# name	url	category	status
-academy-sahilrguide	https://academy.sahilrguide.com/	compras-arbitragem	unverified
-ggmax	https://www.ggmax.com.br/	marketplaces-digitais	unverified
-gamemarket	https://gamemarket.com.br/	marketplaces-digitais	unverified
-dola-create-image	https://www.dola.com/chat/create-image	ferramentas-ia	unverified
+# name	type	url	category	status	branch
+academy-sahilrguide	site	https://academy.sahilrguide.com/	compras-arbitragem	unverified	-
+ggmax	site	https://www.ggmax.com.br/	marketplaces-digitais	unverified	-
+gamemarket	site	https://gamemarket.com.br/	marketplaces-digitais	unverified	-
+dola-create-image	site	https://www.dola.com/chat/create-image	ferramentas-ia	unverified	-
+claude-code	repo	https://github.com/anthropics/claude-code	ai-coding-agents	imported	main
+codex	repo	https://github.com/openai/codex	ai-coding-agents	imported	main
+aider	repo	https://github.com/Aider-AI/aider	ai-coding-agents	imported	main
+OpenHands	repo	https://github.com/All-Hands-AI/OpenHands	ai-coding-agents	imported	main
+gsd-pi	repo	https://github.com/open-gsd/gsd-pi	ai-coding-agents	imported	main
+gstack	repo	https://github.com/garrytan/gstack	ai-coding-agents	imported	main
+superpowers	repo	https://github.com/obra/superpowers	ai-coding-agents	imported	main
+ai-website-cloner-template	repo	https://github.com/JCodesMore/ai-website-cloner-template	ai-coding-agents	imported	master
+BMAD-METHOD	repo	https://github.com/bmad-code-org/BMAD-METHOD	ai-orquestracao	imported	main
+crewAI	repo	https://github.com/crewAI-inc/crewAI	ai-orquestracao	imported	main
+autogen	repo	https://github.com/microsoft/autogen	ai-orquestracao	imported	main
+paperclip	repo	https://github.com/paperclipai/paperclip	ai-orquestracao	imported	master
+claude-remote-manager	repo	https://github.com/grandamenium/claude-remote-manager	ai-orquestracao	imported	main
+mem0	repo	https://github.com/mem0ai/mem0	ai-memoria	imported	main
+mempalace	repo	https://github.com/milla-jovovich/mempalace	ai-memoria	imported	main
+gbrain	repo	https://github.com/garrytan/gbrain	ai-memoria	imported	master
+memori-labs	repo	https://github.com/MemoriLabs/Memori	ai-memoria	imported	main
+openclaw	repo	https://github.com/openclaw/openclaw	ai-assistentes	imported	main
+hermes-agent	repo	https://github.com/NousResearch/hermes-agent	ai-assistentes	imported	main
+LifeOS	repo	https://github.com/danielmiessler/LifeOS	ai-assistentes	imported	main
+spec-kit	repo	https://github.com/github/spec-kit	ai-spec-driven	imported	main
+get-shit-done	repo	https://github.com/gsd-build/get-shit-done	ai-spec-driven	imported	main
+ADAS	repo	https://github.com/ShengranHu/ADAS	ai-self-improvement	imported	main
+AI-Scientist-v2	repo	https://github.com/SakanaAI/AI-Scientist-v2	ai-self-improvement	imported	main
+gepa	repo	https://github.com/gepa-ai/gepa	ai-self-improvement	imported	main
+workflow	repo	https://github.com/vercel/workflow	ai-workflow-infra	imported	main
+gh-aw	repo	https://github.com/github/gh-aw	ai-workflow-infra	imported	main
+mcp-servers	repo	https://github.com/modelcontextprotocol/servers	ai-protocolo	imported	main
+langfuse	repo	https://github.com/langfuse/langfuse	ai-avaliacao	imported	main
+Clawith	repo	https://github.com/dataelement/Clawith	ai-enterprise	imported	main
+agent-governance-toolkit	repo	https://github.com/microsoft/agent-governance-toolkit	ai-enterprise	imported	main
+dify	repo	https://github.com/langgenius/dify	ai-enterprise	imported	main
+huashu-design	repo	https://github.com/alchaincyf/huashu-design	ai-skills-cross-agent	imported	master

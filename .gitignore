@@ -1,0 +1,4 @@
+# Repos clonados (type=repo em sources.tsv) ficam de fora do git —
+# baixe-os com ./sync.sh. Padrão herdado de oalanicolas/OS.
+/sources/
+.DS_Store
