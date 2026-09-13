@@ -191,3 +191,8 @@ Nada foi copiado para dentro de repo nosso nesta sessão — só clones descart�
 3. D-30 decidida → `cis eval reflect` / `compare` sobre a migration 006 (v0 do laço).
 4. Migration com uso/custo por sessão.
 5. Spec mínima do extrator de memória (pós-dia 14), e a decisão do [ABERTO] "Core ou vault".
+
+
+---
+
+Referência interna adicional: `archive/ALBEDO-2026-09-03.md` §4 (guarda-chuva `infinitum`) — leitura mecanismo-por-mecanismo do closed learning loop do Hermes feita em set/2026, complementar ao eixo 4 deste benchmark.
