@@ -1,196 +1,241 @@
 <div align="center">
 
-# 📊 infinitum-benchmark
+# 🧰 infinitum-benchmark
 
-<h3>Índice curado e comparações lado a lado de ferramentas, marketplaces, produtos e agent harnesses de IA úteis para o ecossistema Infinitum.</h3>
+<sub>🌐 <b>English</b> · <a href="README.pt-BR.md">Português</a></sub>
 
-<a href="#-marketplaces-digitais">Marketplaces</a> · <a href="#-compras--arbitragem">Compras/arbitragem</a> · <a href="#-ferramentas-de-ia">Ferramentas de IA</a> · <a href="#-ai-agent-harnesses-importado-de-os">AI agent harnesses</a> · <a href="#️-padrões-observados-nos-harnesses">Padrões observados</a> · <a href="#-comparações">Comparações</a> · <a href="#-espelho-local">Espelho local</a> · <a href="#-a-skill-bench">Skill bench</a> · <a href="#-status-das-entradas">Status</a> · <a href="#-como-contribuir">Contribuir</a>
+[![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
+[![Last Update](https://img.shields.io/badge/last%20update-September%202026-blue?style=flat-square)]()
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](#contributing)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg?style=flat-square)](https://creativecommons.org/publicdomain/zero/1.0/)
+
+<h3>Curated index of agent harnesses — frameworks, coding CLIs, memory layers, orchestration platforms and enterprise systems — used as study and benchmark references.</h3>
+
+<a href="#-coding-agents--clis">Coding</a> · <a href="#-multi-agent-orchestration">Multi-agent</a> · <a href="#-memory--knowledge">Memory</a> · <a href="#-personal-assistants">Assistants</a> · <a href="#-spec-driven--methodology">Spec-driven</a> · <a href="#-self-improvement-loops">Self-improvement</a> · <a href="#️-workflow--durable-execution">Workflow</a> · <a href="#-protocol--infrastructure">Protocol</a> · <a href="#-evaluation--observability">Eval</a> · <a href="#-enterprise-platforms">Enterprise</a> · <a href="#-cross-agent-skills">Skills</a> · <a href="#-beyond-harnesses">Beyond</a> · <a href="#-benchmarks">Benchmarks</a>
+
+<sub>by **Pedro Priori**</sub>
 
 </div>
 
 ---
 
-> Estrutura inspirada em [`oalanicolas/OS`](https://github.com/oalanicolas/OS) ("cured-harness", CC0-1.0) — manifesto leve + espelho local descartável + skill de comparação estruturada. As seções **AI agent harnesses** e **Padrões observados** abaixo vieram de lá (importadas, triagem pendente — ver [status](#-status-das-entradas)); o resto (marketplaces, compras, ferramentas de IA, os 3 dimension packs novos) é curadoria própria.
-
-## Conteúdo próprio (curadoria Infinitum)
-
-### 🛒 Marketplaces digitais
-
-| Site | O que é | Status | Observação |
-|------|---------|--------|------------|
-| [ggmax.com.br](https://www.ggmax.com.br/) | Marketplace de contas, jogos, gift cards, gold, itens digitais | unverified | Concorrente direto do gamemarket — ver [comparação](_bench/ggmax-vs-gamemarket/) |
-| [gamemarket.com.br](https://gamemarket.com.br/) | Marketplace de produtos, contas, itens, serviços — mesma categoria do ggmax | unverified | Concorrente direto do ggmax — ver [comparação](_bench/ggmax-vs-gamemarket/) |
-
-### 💸 Compras / arbitragem
-
-| Site | O que é | Status | Observação |
-|------|---------|--------|------------|
-| [academy.sahilrguide.com](https://academy.sahilrguide.com/) | Marketplace indiano — comprar produtos/cursos por preço bem mais baixo | unverified | Verificar legitimidade e forma de pagamento antes de qualquer compra real |
-
-### 🎨 Ferramentas de IA
-
-| Site | O que é | Status | Observação |
-|------|---------|--------|------------|
-| [dola.com — create-image](https://www.dola.com/chat/create-image) | Geração de imagem via Seedream, possivelmente grátis | unverified — especulação | Confirmar se é de fato grátis e quais os limites antes de recomendar |
+> **33 projects. 11 categories. Opinionated curation.** Contains no original code — all repos are forks/clones for analysis. See [Local mirror](#-local-mirror) to reproduce the bench.
 
 ---
 
-## 🤖 AI agent harnesses (importado de OS)
+## Contents
 
-33 projetos, 11 categorias — índice de referência de mercado sobre coding agents, orquestração, memória e afins. Importado de [`oalanicolas/OS`](https://github.com/oalanicolas/OS) em 2026-09-13. **Triagem pendente**: nenhum destes foi checado ao vivo por nós ainda (status `imported`, não `verified`) — servem hoje só como catálogo de referência, não como recomendação.
-
-<details>
-<summary><b>Coding agents & CLIs</b> (8)</summary>
-
-| Projeto | Stack | Diferencial |
-|---------|-------|-------------|
-| [anthropics/claude-code](https://github.com/anthropics/claude-code) | TS + Ink + Bun | CLI oficial da Anthropic; referência canônica de terminal-UI para coding agents. |
-| [openai/codex](https://github.com/openai/codex) | TS + Rust | CLI coding agent oficial da OpenAI, com integrações IDE e foco em automação local. |
-| [Aider-AI/aider](https://github.com/Aider-AI/aider) | Python | Pair programming CLI mais usado no open source; git-native e commits automáticos por iteração. |
-| [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) | Python | Agente autônomo mais estrelado do GitHub (ex-OpenDevin); benchmark padrão em SWE-bench. |
-| [open-gsd/gsd-pi](https://github.com/open-gsd/gsd-pi) | TS (Pi SDK) | Auto-milestones, worktrees, memória em `.gsd/`, runtime Agent Skills. |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | TS + Playwright | Software factory pessoal; 24 agentes especializados em workflow multi-role. |
-| [obra/superpowers](https://github.com/obra/superpowers) | TS (Claude Code plugin) | TDD red/green puro com subagents paralelos; reporta 94% de PR rejection rate. |
-| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | Next.js + shadcn | Clonagem pixel-perfect via builder agents paralelos no comando `/clone-website`. |
-
-</details>
-
-<details>
-<summary><b>Orquestração multi-agente</b> (5)</summary>
-
-| Projeto | Stack | Diferencial |
-|---------|-------|-------------|
-| [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | TS | 12+ personas com "Party Mode" para múltiplas em uma sessão. |
-| [crewAI-inc/crewAI](https://github.com/crewAI-inc/crewAI) | Python | Agentes role-playing colaborativos com objetivos compartilhados. |
-| [microsoft/autogen](https://github.com/microsoft/autogen) | Python | Framework multi-agente conversacional da Microsoft. |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | TS + React + Postgres | Gerencia agentes como empregados — org charts, budgets, goals. |
-| [grandamenium/claude-remote-manager](https://github.com/grandamenium/claude-remote-manager) | Bash + TS | Claude Code 24/7 controlado por Telegram; cron persistente sobrevive restart. |
-
-</details>
-
-<details>
-<summary><b>Memória & conhecimento</b> (4)</summary>
-
-| Projeto | Stack | Diferencial |
-|---------|-------|-------------|
-| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Python | Memory layer líder em 2025; vector store nativo. |
-| [milla-jovovich/mempalace](https://github.com/milla-jovovich/mempalace) | Python + Chroma | 96.6% R@5 com storage verbatim; local-first, sem API keys. |
-| [garrytan/gbrain](https://github.com/garrytan/gbrain) | TS + PGLite + pgvector | 95.32% LongMemEval recall_all@5; self-wiring de entidades sem LLM. |
-| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | Python | Memory infra LLM-agnóstica; 81.95% no LoCoMo, backing em SQL. |
-
-</details>
-
-<details>
-<summary><b>Assistentes pessoais</b> (3)</summary>
-
-| Projeto | Stack | Diferencial |
-|---------|-------|-------------|
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | TS + SwiftUI + Kotlin | 20+ canais (WhatsApp, Telegram, iMessage…) rodando on-device. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python asyncio | Auto-cria skills; roda em VPS de $5 ou serverless com hibernação. |
-| [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) | Skills + hooks | TELOS/ISA como spec viva, dashboard Pulse, releases com receipts. |
-
-</details>
-
-<details>
-<summary><b>Spec-driven & metodologia</b> (2)</summary>
-
-| Projeto | Stack | Diferencial |
-|---------|-------|-------------|
-| [github/spec-kit](https://github.com/github/spec-kit) | Python + TS | Specs executáveis que geram implementação; metodologia oficial do GitHub. |
-| [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | TS | Resolve "context rot" via spec discipline; em uso na Amazon, Google, Shopify. |
-
-</details>
-
-<details>
-<summary><b>Self-improvement loops</b> (3)</summary>
-
-| Projeto | Stack | Diferencial |
-|---------|-------|-------------|
-| [ShengranHu/ADAS](https://github.com/ShengranHu/ADAS) | Python | Automated Design of Agentic Systems (ICLR 2025). |
-| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | Python | Descoberta científica autônoma via agentic tree search. |
-| [gepa-ai/gepa](https://github.com/gepa-ai/gepa) | Python | Evolução reflexiva de prompts que supera RL (GRPO); ICLR 2026 Oral. |
-
-</details>
-
-<details>
-<summary><b>Workflow & execução durável</b> (2)</summary>
-
-| Projeto | Stack | Diferencial |
-|---------|-------|-------------|
-| [vercel/workflow](https://github.com/vercel/workflow) | TS + Next.js + PG | Replay determinístico via event log. |
-| [github/gh-aw](https://github.com/github/gh-aw) | Go + Markdown | Agentic workflows em linguagem natural, sandboxed em GH Actions. |
-
-</details>
-
-<details>
-<summary><b>Protocolo, avaliação & enterprise</b> (6)</summary>
-
-| Projeto | Stack | Diferencial |
-|---------|-------|-------------|
-| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | TS + Python | Repo oficial do MCP; 50+ servers de referência. |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | TS + Next.js | Observability OS mais popular para apps LLM. |
-| [dataelement/Clawith](https://github.com/dataelement/Clawith) | TS | "OpenClaw para times": digital employees com `soul.md`+`memory.md`. |
-| [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | Multi-lang | Policy enforcement cobrindo 10/10 do OWASP Agentic Top 10. |
-| [langgenius/dify](https://github.com/langgenius/dify) | Python + TS | Plataforma low-code mais popular (129k+ stars). |
-| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Skill multi-agent | Design pronto (animações, protótipos, PPT) a partir de um prompt. |
-
-</details>
-
-Lista completa com URLs, tipo e categoria em [`sources.tsv`](sources.tsv) (linhas `type=repo`).
-
-## 🗒️ Padrões observados (nos harnesses)
-
-Eixo cruzado importado de OS, agrupando harnesses por técnica recorrente — útil como checklist ao avaliar qualquer ferramenta de IA nova, não só as 33 listadas:
-
-| Padrão | Projetos | Observação |
-|--------|----------|------------|
-| **Memória first-class** | gbrain, mempalace, gsd-pi, hermes-agent, mem0, memori-labs, LifeOS | Memória como componente separado e medível, não bolt-on. |
-| **Spec-driven** | spec-kit, get-shit-done, superpowers | Alternativa pragmática a "vibe coding". |
-| **Multi-persona / party-mode** | BMAD-METHOD, crewAI, autogen, paperclip, gstack | Coordenação entre múltiplos roles em um harness. |
-| **Subagents paralelos** | superpowers, ai-website-cloner-template, gstack | Fan-out de tarefas para agentes especializados. |
-| **Durable / replay** | vercel/workflow, gh-aw | Event-sourced; sobrevive a crash; reproduzível. |
-| **Local-first** | mempalace, openclaw, gbrain, hermes-agent, LifeOS | Sem dependência de cloud; on-device ou self-hosted. |
-| **Governance / policy** | agent-governance-toolkit, Clawith | Runtime security e org chart de agentes. |
-| **24/7 persistente** | claude-remote-manager, hermes-agent, gsd-pi | Cron, hibernação, retomada automática. |
-| **Self-improvement / autoresearch** | ADAS, AI-Scientist-v2, gepa, superpowers | Loop que mede, muta e otimiza — código, prompts ou arquitetura. |
+- [💻 Coding agents & CLIs](#-coding-agents--clis) — IDE-native, Terminal/CLI, Templates
+- [🤝 Multi-agent orchestration](#-multi-agent-orchestration)
+- [🧠 Memory & knowledge](#-memory--knowledge)
+- [🦾 Personal assistants](#-personal-assistants)
+- [📐 Spec-driven & methodology](#-spec-driven--methodology)
+- [🧬 Self-improvement loops](#-self-improvement-loops)
+- [⚙️ Workflow & durable execution](#️-workflow--durable-execution)
+- [🔌 Protocol & infrastructure](#-protocol--infrastructure)
+- [📊 Evaluation & observability](#-evaluation--observability)
+- [🏢 Enterprise platforms](#-enterprise-platforms)
+- [🧩 Cross-agent skills](#-cross-agent-skills)
+- [🛒 Beyond harnesses](#-beyond-harnesses)
+- [📊 Benchmarks](#-benchmarks)
+- [🗒️ Patterns observed](#️-patterns-observed)
+- [🛠 Local mirror](#-local-mirror)
+- [🤝 Contributing](#contributing)
+- [📄 License](#-license)
 
 ---
 
-## 🗒️ Comparações
+## 💻 Coding agents & CLIs
 
-Comparações N-way ficam em `_bench/<slug>/`, cada uma com o set canônico de artefatos gerado pela skill `bench` (metadata, inventory, matrix, scorecard, gap-analysis, battle-card, executive-report). Ver [`_bench/INDEX.md`](_bench/INDEX.md).
+### Terminal / CLI
 
-## 🛠 Espelho local
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [anthropics/claude-code](https://github.com/anthropics/claude-code) | TS + Ink + Bun | Snapshot (~512K LOC) of Anthropic's official CLI; canonical reference for terminal-UI coding agents. |
+| [openai/codex](https://github.com/openai/codex) | TS + Rust | OpenAI's official CLI coding agent with IDE integrations and a focus on local automation. |
+| [Aider-AI/aider](https://github.com/Aider-AI/aider) | Python | Most-used pair-programming CLI in open source; git-native with auto-commits per iteration. |
+| [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) | Python | Most-starred autonomous agent on GitHub (formerly OpenDevin); standard SWE-bench benchmark. |
 
-Itens `type=repo` em `sources.tsv` podem ser clonados localmente pra inspeção/benchmark:
+### Autonomous / Multi-role
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [open-gsd/gsd-pi](https://github.com/open-gsd/gsd-pi) | TS (Pi SDK) | Living GSD: auto-milestones, worktree isolation, `.gsd/` memory, Agent Skills runtime. (gsd-2 is the archived snapshot.) |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | TS + Playwright | Personal software factory by YC's president; 24 specialized agents in a multi-role workflow. |
+| [obra/superpowers](https://github.com/obra/superpowers) | TS (Claude Code plugin) | Pure red/green TDD with parallel subagents; reports a 94% PR rejection rate. |
+
+### Templates / App-builders
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [JCodesMore/ai-website-cloner-template](https://github.com/JCodesMore/ai-website-cloner-template) | Next.js + shadcn | Pixel-perfect site cloning via parallel builder agents in the `/clone-website` command. |
+
+---
+
+## 🤝 Multi-agent orchestration
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | TS | 12+ personas (PM, architect, UX…) with "Party Mode" running multiple in one session; agile applied to agents. |
+| [crewAI-inc/crewAI](https://github.com/crewAI-inc/crewAI) | Python | Framework for collaborative role-playing agents with shared goals. |
+| [microsoft/autogen](https://github.com/microsoft/autogen) | Python | Microsoft's multi-agent conversational framework; research baseline for message-based coordination. |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | TS + React + Postgres | Manages agents like employees — org charts, budgets and goals. |
+| [grandamenium/claude-remote-manager](https://github.com/grandamenium/claude-remote-manager) | Bash + TS | Claude Code 24/7 controlled via Telegram; persistent cron survives restart. |
+
+---
+
+## 🧠 Memory & knowledge
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | Python | Leading memory layer in 2025; native vector store and a simple API for LLM apps. |
+| [milla-jovovich/mempalace](https://github.com/milla-jovovich/mempalace) | Python + Chroma | 96.6% R@5 with verbatim storage (no paraphrasing); local-first, no API keys. |
+| [garrytan/gbrain](https://github.com/garrytan/gbrain) | TS + PGLite + pgvector | 95.32% LongMemEval recall_all@5 with Voyage rerank (hybrid-only 93.19%; expansion@k=5 is 54.89%); entity self-wiring without an LLM. |
+| [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori) | Python | LLM-agnostic, agent-native memory infrastructure; 81.95% on LoCoMo, SQL-backed. |
+
+---
+
+## 🦾 Personal assistants
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | TS + SwiftUI + Kotlin | 20+ channels (WhatsApp, Telegram, iMessage…) running on-device. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python asyncio | Auto-creates skills; runs on a $5 VPS or serverless with hibernation; multi-model. |
+| [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) | Skills + hooks | Personal life OS: TELOS/ISA as living spec, Pulse dashboard, receipts-gated releases (claim ≠ done). |
+
+---
+
+## 📐 Spec-driven & methodology
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [github/spec-kit](https://github.com/github/spec-kit) | Python + TS | Executable specs that generate implementation; GitHub's official methodology. |
+| [gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done) | TS | Solves "context rot" via spec discipline and meta-prompting; in use at Amazon, Google and Shopify. |
+
+---
+
+## 🧬 Self-improvement loops
+
+Systems that iterate, mutate and optimize against a metric — descendants of `karpathy/autoresearch` and the "AI scientist" lineage. See also [`alvinreal/awesome-autoresearch`](https://github.com/alvinreal/awesome-autoresearch) for the full index.
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [ShengranHu/ADAS](https://github.com/ShengranHu/ADAS) | Python | **Automated Design of Agentic Systems** (ICLR 2025); meta-agents that invent novel agent architectures by programming them in code. |
+| [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | Python | Workshop-level autonomous scientific discovery via agentic tree search; removes v1's template dependency and generalizes across domains. |
+| [gepa-ai/gepa](https://github.com/gepa-ai/gepa) | Python | **GEPA (Genetic-Pareto)** — ICLR 2026 Oral; reflective prompt evolution that outperforms RL (GRPO); optimizes any textual parameter against any metric via natural-language reflection. |
+
+---
+
+## ⚙️ Workflow & durable execution
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [vercel/workflow](https://github.com/vercel/workflow) | TS + Next.js + PG | Deterministic replay via event log; split VM + step runtime. |
+| [github/gh-aw](https://github.com/github/gh-aw) | Go + Markdown | Agentic workflows written in natural language, executed sandboxed inside GitHub Actions. |
+
+---
+
+## 🔌 Protocol & infrastructure
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | TS + Python | Official Model Context Protocol repo; 50+ reference servers. |
+
+---
+
+## 📊 Evaluation & observability
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | TS + Next.js | Most popular open-source observability for LLM apps; tracing, eval and prompt management. |
+
+---
+
+## 🏢 Enterprise platforms
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [dataelement/Clawith](https://github.com/dataelement/Clawith) | TS | "OpenClaw for teams": digital employees with `soul.md` + `memory.md`, org chart and multi-tenant delegation. |
+| [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit) | Multi-lang | Sub-ms policy enforcement covering 10/10 of the OWASP Agentic Top 10; runtime security. |
+| [langgenius/dify](https://github.com/langgenius/dify) | Python + TS | Most popular low-code platform (129k+ stars); ready for teams and production. |
+
+---
+
+## 🧩 Cross-agent skills
+
+| Project | Stack | Differential |
+|---------|-------|--------------|
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Skill (multi-agent) | Agent-agnostic skill (Claude Code, Cursor, Codex, OpenClaw, Hermes) that delivers ready-to-ship design — animations, clickable prototypes, slide decks, infographics — from a single prompt. |
+
+---
+
+## 🛒 Beyond harnesses
+
+Own curation outside the agent-harness scope: marketplaces, arbitrage sources and AI tools worth tracking. All entries start as `unverified` until checked live (status lives in `sources.tsv`).
+
+| Site | What it is | Status |
+|------|------------|--------|
+| [ggmax.com.br](https://www.ggmax.com.br/) | Marketplace for accounts, games, gift cards, gold and digital items. | unverified |
+| [gamemarket.com.br](https://gamemarket.com.br/) | Marketplace for products, accounts, items and services — same category as ggmax. | unverified |
+| [academy.sahilrguide.com](https://academy.sahilrguide.com/) | Indian marketplace selling products/courses at much lower prices. Check legitimacy and payment method before any real purchase. | unverified |
+| [kie.ai](https://kie.ai/pt) | Marketplace of generation APIs (video/image). | unverified |
+| [apimart.ai](https://apimart.ai/pt) | Marketplace of generation APIs (video/image). | unverified |
+| [dola.com — create-image](https://www.dola.com/chat/create-image) | Image generation via Seedream, possibly free. Confirm limits before recommending. | unverified |
+
+---
+
+## 📊 Benchmarks
+
+Side-by-side comparisons live in [`_bench/`](_bench/) (our own research; list in [`_bench/INDEX.md`](_bench/INDEX.md)). Benchmarks copied from the upstream live apart in [`_cured-harness/`](_cured-harness/) — index in [`_cured-harness/INDEX.md`](_cured-harness/INDEX.md), cross-bench reading in [`_cured-harness/CROSS-BENCH-SYNTHESIS.md`](_cured-harness/CROSS-BENCH-SYNTHESIS.md). Run new ones with the [`bench`](.claude/skills/bench/README.md) skill.
+
+---
+
+## 🗒️ Patterns observed
+
+Cross-cutting axis, grouping harnesses by recurring technique/architecture:
+
+| Pattern | Projects | Note |
+|---------|----------|------|
+| **First-class memory** | gbrain, mempalace, gsd-pi, hermes-agent, mem0, memori-labs, LifeOS | Memory as a separate, measurable component — not a bolt-on. |
+| **Spec-driven** | spec-kit, get-shit-done, superpowers | Pragmatic alternative to "vibe coding"; specs drive execution. |
+| **Multi-persona / party-mode** | BMAD-METHOD, crewAI, autogen, paperclip, gstack | Coordination across multiple roles inside a single harness. |
+| **Parallel subagents** | superpowers, ai-website-cloner-template, gstack | Task fan-out to specialized agents. |
+| **Durable / replay** | vercel/workflow, gh-aw | Event-sourced; survives crashes; reproducible. |
+| **Local-first** | mempalace, openclaw, gbrain, hermes-agent, LifeOS | No cloud dependency; on-device or self-hosted. |
+| **Governance / policy** | agent-governance-toolkit, Clawith | Runtime security and agent org charts. |
+| **24/7 persistent** | claude-remote-manager, hermes-agent, gsd-pi | Cron, hibernation, automatic resume. |
+| **Self-improvement / autoresearch** | ADAS, AI-Scientist-v2, gepa, superpowers | A loop that measures, mutates and optimizes — code, prompts or architecture. |
+
+---
+
+## 🛠 Local mirror
+
+To clone/update every project in parallel:
 
 ```bash
 ./sync.sh
 ```
 
-Lê `sources.tsv`, clona o que falta em `sources/` (gitignored — nunca comitado), atualiza o resto com `pull --ff-only`. Itens `type=site` (a maioria dos nossos, hoje) não são clonáveis — o inventário deles vem de visita ao vivo, não de filesystem.
+The script reads `sources.tsv`, clones whatever is missing and runs `pull --ff-only` on the rest. Lines starting with `#` are skipped; `type=site` entries are not cloned.
 
-Legenda: `[+]` clonado · `[↑]` atualizado · `[=]` up-to-date · `[x]` erro
+Legend: `[+]` cloned · `[↑]` updated · `[=]` up-to-date · `[x]` error
 
-## 🧩 A skill `bench`
+Latest sync notes: [`_cured-harness/_research/os-update-convergence-2026-09-05.md`](_cured-harness/_research/os-update-convergence-2026-09-05.md).
 
-`.claude/skills/bench/` — pipeline de comparação estruturada (adaptado da skill `os-bench` de oalanicolas/OS, CC0-1.0), generalizado pra comparar sites/produtos além de repos de código. Ver [`.claude/skills/bench/README.md`](.claude/skills/bench/README.md) pra quick-start e `SKILL.md` pra detalhes.
+---
 
-Traz 3 dimension packs próprios (`marketplace`, `compras-arbitragem`, `ferramenta-ia`) + os 8 originais do os-bench (`coding-agent`, `memory`, `orchestration`, etc — úteis se algum dia compararmos os agent harnesses importados acima de verdade).
+## Contributing
 
-## 🏷 Status das entradas
+PRs welcome. To add a harness:
 
-| Status | Significado |
-|--------|-------------|
-| `unverified` | O que a pessoa que trouxe o link disse — ninguém do ecossistema checou ao vivo ainda |
-| `imported` | Veio de uma curadoria externa de confiança (ex: OS), mas não foi checado por nós |
-| `verified` | Alguém do ecossistema visitou/usou e confirmou os fatos anotados |
+1. Add an entry to `sources.tsv` in the form `name<TAB>type<TAB>url<TAB>category<TAB>status<TAB>branch`.
+2. Add the row to the matching section's table in the README: `[owner/repo](url) | Stack | One-sentence description with the technical differential`.
+3. If it represents a new recurring pattern, add it under **🗒️ Patterns observed**.
 
-Regra 1 do ecossistema (`CLAUDE.md`): nada de achismo. Um item `unverified` ou `imported` nunca deve ser tratado como fato ao recomendar algo pro Pedro — só depois de virar `verified`.
+**Inclusion criterion**: the project must be a *harness* — something that orchestrates, executes, or gives memory/tools to an LLM. Pure model libraries (no agent loop) and generic infrastructure (raw vector DBs, etc.) are out of scope.
 
-## 🤝 Como contribuir
+---
 
-1. Link/repo novo → linha em [`sources.tsv`](sources.tsv) (`name<TAB>type<TAB>url<TAB>category<TAB>status<TAB>branch`; `type=site` usa `branch=-`).
-2. Linha correspondente na tabela da categoria certa neste README (criar categoria nova se não existir nenhuma parecida).
-3. Se dois ou mais itens competem diretamente, criar `_bench/<slug>/` e marcar `pending` em `_bench/INDEX.md` — ou rodar a skill `bench` direto.
-4. Nada aqui é fato até ser checado ao vivo — trocar `status` só depois de confirmar.
+## 📄 License
+
+This list is released under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/).

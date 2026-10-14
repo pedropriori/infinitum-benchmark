@@ -5,7 +5,7 @@
 # Itens type=site são ignorados (não há o que clonar).
 # Roda em paralelo. Uso: ./sync.sh
 #
-# Adaptado de update.sh (oalanicolas/OS, CC0-1.0).
+# Adaptado de update.sh (cured-harness, CC0-1.0).
 
 set -u
 cd "$(dirname "$0")"

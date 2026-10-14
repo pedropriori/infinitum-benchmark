@@ -1,0 +1,10 @@
+{
+  "generatedAt": "2026-09-05T18:00:00Z",
+  "comparison_type": "pair",
+  "subjects": ["mempalace", "gbrain"],
+  "dimension_pack": "memory",
+  "versions": {"mempalace": "3.9.0", "gbrain": "0.48.2.0"},
+  "summary": {
+    "note": "LongMemEval existence is no longer A-only. Zero-API and verbatim remain A-only. think/volunteer/Minions remain B-only."
+  }
+}

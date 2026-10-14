@@ -1,6 +1,6 @@
 ---
 name: "bench"
-description: "Benchmark comparisons for anything catalogued in sources.tsv — websites, marketplaces, AI tools, or cloned opensource repos. Produces canonical artifact set (metadata, inventory, matrix, scorecard, gap-analysis, battle-card, executive-report). Supports 2-way and n-way comparisons. Adapted from os-bench (oalanicolas/OS, CC0)."
+description: "Benchmark comparisons for anything catalogued in sources.tsv — websites, marketplaces, AI tools, or cloned opensource repos. Produces canonical artifact set (metadata, inventory, matrix, scorecard, gap-analysis, battle-card, executive-report). Supports 2-way and n-way comparisons. Adapted from os-bench (cured-harness, CC0)."
 version: "1.1.0"
 user-invocable: true
 activation_type: "pipeline"
@@ -11,7 +11,7 @@ activation_type: "pipeline"
 Pipeline autocontido para comparar itens catalogados em `sources.tsv` — sites, marketplaces, ferramentas de IA, ou repositórios clonados em `sources/{subject}/`.
 Produz um set canônico de 7 artefatos (metadata, inventory, matrix, scorecard, gap-analysis, battle-card, executive-report) + artefatos deep de absorção.
 
-Adaptado do `os-bench` (skill original de [oalanicolas/OS](https://github.com/oalanicolas/OS), CC0-1.0), generalizado para comparar produtos/sites além de repos de código — ver `tasks/inventory.md` Método B.
+Adaptado do `os-bench` (skill original de cured-harness, CC0-1.0), generalizado para comparar produtos/sites além de repos de código — ver `tasks/inventory.md` Método B.
 
 ## Ativação
 
@@ -70,7 +70,7 @@ NÃO invoque para:
 | `compras-arbitragem` **(próprio)** | sites de compra por preço reduzido / arbitragem | Legitimidade, Economia real, Risco de pagamento, Entrega/Frete, Reputação |
 | `ferramenta-ia` **(próprio)** | ferramentas de IA generativa de uso direto (imagem, texto, etc) | Qualidade do output, Custo, Velocidade, Limites/Quotas, Risco de ToS, Facilidade de uso |
 
-Os primeiros 10 packs vêm do `os-bench` original (oalanicolas/OS, CC0) — úteis quando formos comparar agent harnesses de verdade (ver seção "AI agent harnesses" do README principal). Os 3 marcados **(próprio)** foram criados pra este repo. Pesos fechados em 1.00 por pack. Ver `data/dimension-packs.yaml` para signals por dimensão.
+Os primeiros 10 packs vêm do `os-bench` original (cured-harness, CC0) — úteis quando formos comparar agent harnesses de verdade (ver seção "AI agent harnesses" do README principal). Os 3 marcados **(próprio)** foram criados pra este repo. Pesos fechados em 1.00 por pack. Ver `data/dimension-packs.yaml` para signals por dimensão.
 
 ## Output Paths
 
@@ -256,4 +256,4 @@ bench/
 
 ---
 
-*bench v1.1.0 — autocontido, adaptado de os-bench (oalanicolas/OS, CC0-1.0)*
+*bench v1.1.0 — autocontido, adaptado de os-bench (cured-harness, CC0-1.0)*

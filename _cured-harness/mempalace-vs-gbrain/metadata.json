@@ -1,0 +1,23 @@
+{
+  "$schema": "os-bench metadata v1.0",
+  "generatedAt": "2026-09-05T18:00:00Z",
+  "supersedes": "2026-08-06T20:30:00Z",
+  "comparison_type": "pair",
+  "slug": "mempalace-vs-gbrain",
+  "subject_a": "mempalace",
+  "subject_b": "gbrain",
+  "taxonomy_spec": "OS/_bench/_research/taxonomy.md §12",
+  "subjects": [
+    {"slug": "mempalace", "job_id": "M1", "pack_admitted": true, "path": "OS/mempalace/", "source_url": "https://github.com/MemPalace/mempalace", "version": "3.9.0", "last_commit": "2026-08-31"},
+    {"slug": "gbrain", "job_id": "M2", "pack_admitted": true, "path": "OS/gbrain/", "source_url": "https://github.com/garrytan/gbrain", "version": "0.48.2.0", "last_commit": "2026-09-03"}
+  ],
+  "buy": "Pack winner is M1 (verbatim). Job winner for synthesis/gaps is M2. You buy the ID, not the pack rank.",
+  "dimension_pack": "memory",
+  "related": ["OS/_bench/memory-5way/", "OS/_bench/brain-6way/", "OS/_bench/_research/second-brain-convergence.md"],
+  "confidence_overall": "HIGH",
+  "quality_gate_passed": true,
+  "weighted_totals": {"mempalace": 85.1, "gbrain": 81.6},
+  "overall_winner": "mempalace",
+  "delta": 3.5,
+  "delta_vs_previous": -2.17
+}

@@ -60,4 +60,4 @@ Total: X/N passed.
 
 ---
 
-_bench / run-all task / v1.0 (adaptado de os-bench, oalanicolas/OS, CC0)_
+_bench / run-all task / v1.0 (adaptado de os-bench, cured-harness, CC0)_

@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-09-05T18:00:00Z",
+  "subject": "gbrain",
+  "path": "OS/gbrain/",
+  "source_url": "https://github.com/garrytan/gbrain",
+  "primary_language": "TypeScript",
+  "secondary_languages": ["SQL", "Markdown"],
+  "stack": ["Bun", "PGLite", "Postgres", "pgvector", "MCP", "Voyage rerank", "OpenClaw plugin"],
+  "license": "MIT",
+  "version": "0.48.2.0",
+  "tagline": "Search gives you raw pages. GBrain gives you the answer.",
+  "metrics": {
+    "file_count": 4761,
+    "last_commit_date": "2026-09-03",
+    "last_commit": "8c70f6255"
+  },
+  "capabilities": [
+    {"name": "think + gap analysis", "evidence_paths": ["OS/gbrain/README.md"], "category": "core"},
+    {"name": "zero-LLM typed graph", "evidence_paths": ["OS/gbrain/src/core/link-extraction.ts"], "category": "core"},
+    {"name": "company brain source isolation", "evidence_paths": ["OS/gbrain/docs/tutorials/company-brain.md"], "category": "governance"},
+    {"name": "public LongMemEval retrieval", "evidence_paths": ["OS/gbrain/CHANGELOG.md"], "category": "core", "description": "recall_all@5 hybrid 93.19%; hybrid+voyage rerank 95.32% on longmemeval_s 470q"},
+    {"name": "volunteer / push context", "evidence_paths": ["OS/gbrain/docs/guides/push-context.md", "OS/gbrain/openclaw.plugin.json"], "category": "integration"},
+    {"name": "ambient memory writeback", "evidence_paths": ["OS/gbrain/CHANGELOG.md"], "category": "core"},
+    {"name": "Voyage rerank fail-open", "evidence_paths": ["OS/gbrain/CHANGELOG.md"], "category": "core"}
+  ],
+  "benchmarks": {
+    "longmemeval_s_recall_all_at_5_hybrid": 0.9319,
+    "longmemeval_s_recall_all_at_5_hybrid_rerank": 0.9532,
+    "longmemeval_s_recall_any_at_5_hybrid": 0.9872,
+    "brainbench_r_at_5_custom": 0.979,
+    "source": "OS/gbrain/CHANGELOG.md [0.48.2.0]; OS/gbrain/README.md"
+  },
+  "confidence": "HIGH",
+  "extraction_method": "filesystem-scan",
+  "skill_version": "1.0.0",
+  "supersedes": "2026-04-19 / 2026-08-06 inventories (v0.12.3 / v0.42.73.2)"
+}

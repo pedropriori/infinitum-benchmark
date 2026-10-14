@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-08-12T18:00:00Z",
+  "subject": "hermes-agent",
+  "path": "OS/hermes-agent/",
+  "primary_language": "Python",
+  "secondary_languages": ["TypeScript"],
+  "stack": ["Python agent core", "desktop/TUI/web apps", "plugin.yaml"],
+  "license": "MIT",
+  "tagline": "Self-improving personal/coding agent with a cataloged skill library, skill bundles, and kinded plugins.",
+  "metrics": {
+    "loc_estimate": 500000,
+    "file_count": 8752,
+    "top_level_dirs": ["agent", "gateway", "plugins", "skills", "optional-skills", "tools"],
+    "readme_lines": 264,
+    "last_commit_date": "2026-08-12T20:19:26+05:30",
+    "github_stars": null,
+    "source_url": "https://github.com/NousResearch/hermes-agent",
+    "skill_md_count": 194
+  },
+  "modules": [
+    {"name": "agent", "path": "agent/", "type": "library", "loc_estimate": 0},
+    {"name": "skills", "path": "skills/", "type": "library", "loc_estimate": 0},
+    {"name": "plugins", "path": "plugins/", "type": "library", "loc_estimate": 0},
+    {"name": "gateway", "path": "gateway/", "type": "app", "loc_estimate": 0}
+  ],
+  "external_dependencies_top10": [
+    {"package": "python", "version": "3.x", "purpose": "runtime"}
+  ],
+  "entry_points": [
+    {"kind": "cli", "path": "cli.py", "command": "hermes"},
+    {"kind": "http", "path": "gateway/", "command": "hermes gateway"}
+  ],
+  "capabilities": [
+    {"name": "Hardline skill authoring", "evidence_paths": ["OS/hermes-agent/skills/software-development/hermes-agent-skill-authoring/SKILL.md"], "category": "core", "description": "≤60-char description, platforms, tests, docs generator; bundled vs optional tier."},
+    {"name": "Skill index + skill_view", "evidence_paths": ["OS/hermes-agent/agent/skill_utils.py", "OS/hermes-agent/agent/skill_bundles.py"], "category": "core", "description": "Compact index always; full body via skill_view or slash; YAML bundles load N skills."},
+    {"name": "Kinded plugins", "evidence_paths": ["OS/hermes-agent/plugins/"], "category": "extensibility", "description": "plugin.yaml under memory/, model-providers/, platforms/, context_engine/…"},
+    {"name": "Micro-compaction", "evidence_paths": ["OS/hermes-agent/docs/micro-compaction.md"], "category": "core", "description": "Compacts agent narration; never compact user messages. Prompt-cache stability is sacred."},
+    {"name": "Project context caps", "evidence_paths": ["OS/hermes-agent/skills/autonomous-ai-agents/hermes-agent/references/project-context-files.md"], "category": "core", "description": "First-match .hermes.md → AGENTS.md → CLAUDE.md, 20k cap."},
+    {"name": "No router skills", "evidence_paths": ["OS/hermes-agent/skills/software-development/hermes-agent-skill-authoring/SKILL.md"], "category": "governance", "description": "A skill whose only job is pointing at siblings is rejected."}
+  ],
+  "quality_signals": {
+    "test_framework": "pytest",
+    "test_file_count": 2800,
+    "linter": "ruff/eslint",
+    "ci_provider": "github-actions",
+    "ci_workflow_count": 1
+  },
+  "documentation": {
+    "readme_sections": ["Features"],
+    "has_contributing": true,
+    "has_architecture_doc": true,
+    "docs_page_count": 50
+  },
+  "extension_points": {
+    "plugins": {"mechanism": "plugin.yaml kinds + $HERMES_HOME/plugins", "path": "plugins/"},
+    "hooks": {"mechanism": "gateway builtin_hooks + cron", "events": ["cron", "gateway hooks"]},
+    "mcp": {"client": true, "server": true}
+  },
+  "unique_selling_points": [
+    "Largest in-repo skill library with a real validator/review bar",
+    "Skill bundles as first-class composition",
+    "User text is never compacted"
+  ],
+  "limitations": [
+    {"description": "Squad model is delegate_task, not a persistent org", "source": "OS/hermes-agent/agent/"},
+    {"description": "Description 60-char hardline trades trigger richness for listing budget", "source": "OS/hermes-agent/skills/software-development/hermes-agent-skill-authoring/SKILL.md"}
+  ],
+  "confidence": "HIGH",
+  "extraction_method": "filesystem-scan",
+  "skill_version": "1.0.0"
+}

@@ -170,4 +170,4 @@ Um item com `status=unverified` em `sources.tsv` **nunca** pode virar inventári
 
 ---
 
-_bench / inventory task / v1.1 — método A adaptado de os-bench (oalanicolas/OS, CC0), método B novo para subjects sem código_
+_bench / inventory task / v1.1 — método A adaptado de os-bench (cured-harness, CC0), método B novo para subjects sem código_

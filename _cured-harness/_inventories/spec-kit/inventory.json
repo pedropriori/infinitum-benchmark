@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-08-12T18:00:00Z",
+  "subject": "spec-kit",
+  "path": "OS/spec-kit/",
+  "primary_language": "Python",
+  "secondary_languages": ["Markdown", "YAML"],
+  "stack": ["specify CLI", "presets", "extensions", "workflows"],
+  "license": "MIT",
+  "tagline": "Specification-driven development: specs are the source of truth; commands + YAML workflows + gates generate the plan and the code.",
+  "metrics": {
+    "loc_estimate": 60000,
+    "file_count": 539,
+    "top_level_dirs": ["docs", "extensions", "presets", "src", "templates", "workflows"],
+    "readme_lines": 384,
+    "last_commit_date": "2026-08-12T11:36:12-05:00",
+    "github_stars": null,
+    "source_url": "https://github.com/github/spec-kit",
+    "skill_md_count": 1
+  },
+  "modules": [
+    {"name": "specify_cli", "path": "src/specify_cli/", "type": "app", "loc_estimate": 0},
+    {"name": "extensions", "path": "extensions/", "type": "library", "loc_estimate": 0},
+    {"name": "workflows", "path": "workflows/", "type": "library", "loc_estimate": 0},
+    {"name": "templates", "path": "templates/", "type": "library", "loc_estimate": 0}
+  ],
+  "external_dependencies_top10": [
+    {"package": "typer/click-class", "version": "pyproject", "purpose": "CLI"}
+  ],
+  "entry_points": [
+    {"kind": "cli", "path": "src/specify_cli/", "command": "specify init / specify workflow run"},
+    {"kind": "command", "path": "templates/commands/specify.md", "command": "/speckit.specify"}
+  ],
+  "capabilities": [
+    {"name": "SDD command spine", "evidence_paths": ["OS/spec-kit/spec-driven.md", "OS/spec-kit/templates/commands/specify.md"], "category": "core", "description": "specify → plan → tasks → implement as markdown commands, not SKILL.md."},
+    {"name": "YAML workflow + gates", "evidence_paths": ["OS/spec-kit/workflows/speckit/workflow.yml", "OS/spec-kit/workflows/README.md"], "category": "core", "description": "Steps can be commands or type: gate (approve/reject) with persisted state."},
+    {"name": "Extension system", "evidence_paths": ["OS/spec-kit/extensions/EXTENSION-DEVELOPMENT-GUIDE.md"], "category": "extensibility", "description": "extension.yml adds namespaced speckit.<ext>.<cmd> commands, hooks, catalogs."},
+    {"name": "Agent-context overlay", "evidence_paths": ["OS/spec-kit/extensions/agent-context/"], "category": "integration", "description": "Opt-in managed AGENTS.md/CLAUDE.md block — routing, not the encyclopedia."},
+    {"name": "Presets and bundles", "evidence_paths": ["OS/spec-kit/presets/", "OS/spec-kit/docs/community/bundles.md"], "category": "extensibility", "description": "Role stacks compose extensions+presets; community catalog is discovery-only."},
+    {"name": "Spec persistence models", "evidence_paths": ["OS/spec-kit/docs/concepts/spec-persistence.md"], "category": "core", "description": "Declares flow-back / flow-forward / living-spec instead of silent drift."}
+  ],
+  "quality_signals": {
+    "test_framework": "pytest",
+    "test_file_count": 80,
+    "linter": "unknown",
+    "ci_provider": "github-actions",
+    "ci_workflow_count": 1
+  },
+  "documentation": {
+    "readme_sections": ["Quickstart", "SDD"],
+    "has_contributing": true,
+    "has_architecture_doc": true,
+    "docs_page_count": 40
+  },
+  "extension_points": {
+    "plugins": {"mechanism": "extension.yml + catalogs", "path": "extensions/"},
+    "hooks": {"mechanism": "after_specify/plan/tasks/implement", "events": ["after_specify", "after_plan", "after_tasks", "after_implement"]},
+    "mcp": {"client": false, "server": false}
+  },
+  "unique_selling_points": [
+    "Specs invert power: code serves the spec",
+    "First-class workflow gates",
+    "Contrast case: structure without Agent Skills"
+  ],
+  "limitations": [
+    {"description": "Almost no SKILL.md surface (1 file); discovery is slash commands", "source": "OS/spec-kit/templates/commands/"},
+    {"description": "No personas, org-chart, or skill bootstrap", "source": "OS/spec-kit/spec-driven.md"}
+  ],
+  "confidence": "HIGH",
+  "extraction_method": "filesystem-scan",
+  "skill_version": "1.0.0"
+}

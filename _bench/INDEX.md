@@ -13,4 +13,6 @@ Regenerar automaticamente (depois que algum benchmark tiver `metadata.json`): `.
 
 ---
 
-Formato adaptado de `os-bench` (oalanicolas/OS, CC0-1.0).
+Formato adaptado de `os-bench` (cured-harness, CC0-1.0).
+
+Benchmarks copiados do cured-harness (não são nossos): [`../_cured-harness/INDEX.md`](../_cured-harness/INDEX.md).

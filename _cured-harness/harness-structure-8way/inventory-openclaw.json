@@ -1,0 +1,71 @@
+{
+  "generatedAt": "2026-08-12T18:00:00Z",
+  "subject": "openclaw",
+  "path": "OS/openclaw/",
+  "primary_language": "TypeScript",
+  "secondary_languages": ["Swift", "Kotlin", "Rust"],
+  "stack": ["gateway", "native apps", "plugin-sdk", "MCP"],
+  "license": "MIT",
+  "tagline": "Personal-agent OS: workspace identity files, multi-root skills, native plugins, and ClawHub.",
+  "metrics": {
+    "loc_estimate": 1500000,
+    "file_count": 31842,
+    "top_level_dirs": ["apps", "docs", "extensions", "packages", "skills", "src"],
+    "readme_lines": 310,
+    "last_commit_date": "2026-08-12T09:31:23-07:00",
+    "github_stars": null,
+    "source_url": "https://github.com/openclaw/openclaw",
+    "skill_md_count": 115
+  },
+  "modules": [
+    {"name": "plugin-sdk", "path": "packages/plugin-sdk/", "type": "package", "loc_estimate": 0},
+    {"name": "skills", "path": "skills/", "type": "library", "loc_estimate": 0},
+    {"name": "extensions", "path": "extensions/", "type": "library", "loc_estimate": 0},
+    {"name": "gateway", "path": "docs/gateway/", "type": "app", "loc_estimate": 0}
+  ],
+  "external_dependencies_top10": [
+    {"package": "typescript", "version": "workspace", "purpose": "monorepo language"}
+  ],
+  "entry_points": [
+    {"kind": "cli", "path": "openclaw.mjs", "command": "openclaw"},
+    {"kind": "http", "path": "docs/gateway/", "command": "gateway"}
+  ],
+  "capabilities": [
+    {"name": "Workspace constitution", "evidence_paths": ["OS/openclaw/AGENTS.md", "OS/clawd/AGENTS.md"], "category": "core", "description": "AGENTS/SOUL/USER/IDENTITY/MEMORY split; subagents get AGENTS.md only. clawd is the reference home."},
+    {"name": "Multi-root skill load", "evidence_paths": ["OS/openclaw/docs/tools/skills.md"], "category": "core", "description": "Workspace > .agents > ~/.agents > state > bundled > plugin; catalog capped (150 / 18k chars)."},
+    {"name": "Native plugin architecture", "evidence_paths": ["OS/openclaw/docs/plugins/architecture.md", "OS/openclaw/packages/plugin-sdk/"], "category": "extensibility", "description": "Manifest validated before executing plugin code; exclusive slots for memory/context-engine."},
+    {"name": "Skill Workshop + ClawHub", "evidence_paths": ["OS/openclaw/skills/skill-creator/SKILL.md", "OS/openclaw/docs/clawhub/"], "category": "extensibility", "description": "Human gate before agent-written skills go live; marketplace verify/scan."},
+    {"name": "TaskFlow durable jobs", "evidence_paths": ["OS/openclaw/skills/taskflow/SKILL.md"], "category": "core", "description": "stateJson + currentStep for multi-step work; business logic stays in the caller."},
+    {"name": "Requires gating", "evidence_paths": ["OS/openclaw/docs/tools/skills.md"], "category": "governance", "description": "metadata.openclaw.requires.bins/env/os so missing binaries do not pollute the catalog."}
+  ],
+  "quality_signals": {
+    "test_framework": "vitest",
+    "test_file_count": 800,
+    "linter": "oxlint/eslint",
+    "ci_provider": "github-actions",
+    "ci_workflow_count": 10
+  },
+  "documentation": {
+    "readme_sections": ["Docs", "Install"],
+    "has_contributing": true,
+    "has_architecture_doc": true,
+    "docs_page_count": 200
+  },
+  "extension_points": {
+    "plugins": {"mechanism": "openclaw.plugin.json + register(api)", "path": "packages/plugin-sdk/"},
+    "hooks": {"mechanism": "plugin hooks", "events": ["see docs/plugins"]},
+    "mcp": {"client": true, "server": true}
+  },
+  "unique_selling_points": [
+    "Richest native plugin model in the set",
+    "Identity files are not skills and not policy",
+    "Catalog budgets with truncation warnings"
+  ],
+  "limitations": [
+    {"description": "Not an SDLC methodology — standing orders + TaskFlow, not specify→plan→ship", "source": "OS/openclaw/docs/tools/skills.md"},
+    {"description": "No org-chart / company budget plane (that's Paperclip's job)", "source": "OS/paperclip/README.md"}
+  ],
+  "confidence": "HIGH",
+  "extraction_method": "filesystem-scan",
+  "skill_version": "1.0.0"
+}

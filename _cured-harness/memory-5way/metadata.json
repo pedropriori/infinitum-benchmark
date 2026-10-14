@@ -1,0 +1,36 @@
+{
+  "$schema": "os-bench metadata v1.0",
+  "generatedAt": "2026-09-05T18:00:00Z",
+  "supersedes": "OS/_bench/memory-5way/ (2026-08-06)",
+  "comparison_type": "nway",
+  "slug": "memory-5way",
+  "subject_count": 5,
+  "taxonomy_spec": "OS/_bench/_research/taxonomy.md §12",
+  "subjects": [
+    {"slug": "gbrain", "job_id": "M2", "pack_admitted": true, "path": "OS/gbrain/", "source_url": "https://github.com/garrytan/gbrain", "version": "0.48.2.0", "last_commit": "2026-09-03"},
+    {"slug": "mempalace", "job_id": "M1", "pack_admitted": true, "path": "OS/mempalace/", "source_url": "https://github.com/MemPalace/mempalace", "version": "3.9.0", "last_commit": "2026-08-31"},
+    {"slug": "mem0", "job_id": "M3", "pack_admitted": true, "path": "OS/mem0/", "source_url": "https://github.com/mem0ai/mem0", "version": "2.0.20", "last_commit": "2026-09-04"},
+    {"slug": "memori-labs", "job_id": "M4", "pack_admitted": true, "path": "OS/memori-labs/", "source_url": "https://github.com/MemoriLabs/Memori", "version": "3.3.7", "last_commit": "2026-09-03"},
+    {"slug": "gsd-2", "job_id": "process", "pack_admitted": false, "path": "OS/gsd-2/", "source_url": "https://github.com/gsd-build/gsd-2", "version": "3.0.0", "last_commit": "2026-05-22"}
+  ],
+  "dimension_pack": "memory",
+  "profile": "refresh-after-pull",
+  "skill_version": "1.0.0",
+  "confidence_overall": "HIGH",
+  "quality_gate_passed": true,
+  "weighted_totals_admitted": {
+    "mempalace": 85.1,
+    "gbrain": 81.6,
+    "mem0": 78.18,
+    "memori-labs": 76.43
+  },
+  "weighted_totals": {
+    "mempalace": 85.1,
+    "gbrain": 81.6,
+    "mem0": 78.18,
+    "memori-labs": 76.43
+  },
+  "overall_winner": "mempalace",
+  "buy": "You do not buy rank 1 of this pack. You buy a job ID (M1/M2/M3/M4).",
+  "headline_delta": "gbrain +3.04 on public LongMemEval; admitted ranking M1>M2>M3>M4; gsd-2 excluded from pack ranking (process)"
+}

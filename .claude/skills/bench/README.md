@@ -3,7 +3,7 @@
 Skill autocontida para benchmarkar qualquer coisa catalogada em `sources.tsv` (sites, marketplaces, ferramentas de IA) ou repos clonados em `sources/`.
 Produz um set canônico de 7 artefatos por comparação, comparando 2 ou mais itens.
 
-Adaptado de `os-bench` ([oalanicolas/OS](https://github.com/oalanicolas/OS), CC0-1.0) — o original só comparava repos de código; aqui o método de inventário também sabe extrair de um site ao vivo (ver `tasks/inventory.md`).
+Adaptado de `os-bench` (cured-harness, CC0-1.0) — o original só comparava repos de código; aqui o método de inventário também sabe extrair de um site ao vivo (ver `tasks/inventory.md`).
 
 ## Instalação
 

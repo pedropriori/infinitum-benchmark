@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # bench CLI orchestrator — standalone, sem deps de npm
-# Adaptado de os-bench (oalanicolas/OS, CC0-1.0)
+# Adaptado de os-bench (cured-harness, CC0-1.0)
 # Uso: ./bench.sh <command> [args]
 
 set -euo pipefail
@@ -330,7 +330,7 @@ cmd_index() {
     echo ""
     echo "---"
     echo ""
-    echo "Gerado por \`bench\` skill v1.1.0 (adaptado de os-bench, oalanicolas/OS, CC0-1.0)"
+    echo "Gerado por \`bench\` skill v1.1.0 (adaptado de os-bench, cured-harness, CC0-1.0)"
   } > "${idx}"
 
   ok "INDEX.md atualizado"
