@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR" data-mode="void">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore a pesquisa de arquitetura de agentes do Infinitum: relações, escolhas, autonomia, qualidade e fontes completas.">
+  <meta name="color-scheme" content="dark light">
+  <title>Arquitetura de agentes · Infinitum</title>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#content" class="skip">Ir para o conteúdo</a>
+  <aside class="rail" aria-label="Navegação principal">
+    <a class="brand" href="#/inicio" aria-label="Infinitum, início"><svg viewBox="0 0 40 24" fill="none" aria-hidden="true"><path d="M20 12C12-3 2 0 2 12s10 15 18 0S38 0 38 12 28 27 20 12Z" stroke="currentColor" stroke-width="1.6"/></svg><span>INFINITUM</span></a>
+    <div class="rail-title">Pesquisa de agentes</div>
+    <nav>
+      <a href="#/inicio" data-nav="inicio"><span data-icon="compass"></span>Começar</a>
+      <a href="#/mapa" data-nav="mapa"><span data-icon="network"></span>Entender o sistema</a>
+      <a href="#/escolhas" data-nav="escolhas"><span data-icon="columns"></span>Comparar escolhas</a>
+      <a href="#/autonomia" data-nav="autonomia"><span data-icon="steps"></span>Autonomia e qualidade</a>
+      <a href="#/biblioteca" data-nav="biblioteca"><span data-icon="book"></span>Consultar o acervo</a>
+    </nav>
+    <div class="rail-foot"><p>Pesquisa de 17 out 2026</p><p>Recomendações para análise.<br>Adoção depende de decisão.</p><button id="theme" class="quiet" type="button"><span data-icon="sun"></span><span id="theme-label">Usar fundo claro</span></button></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><span id="breadcrumb">Visão geral</span><a class="search-link" href="#/biblioteca"><span data-icon="search"></span>Buscar na pesquisa <kbd>/</kbd></a></header>
+    <main id="content" tabindex="-1"></main>
+    <footer class="page-foot">Síntese editorial derivada do acervo · As fontes mantêm a data e os limites da pesquisa original.</footer>
+  </div>
+  <div id="notice" class="notice" role="status" hidden></div>
+  <dialog id="reference-dialog"><form method="dialog"><h2>Referência ao acervo original</h2><p>Este destino fica fora do conjunto de documentos do leitor. Consulte o caminho no checkout ou na ferramenta indicada pela fonte.</p><pre id="reference-path"></pre><button type="submit" class="primary">Fechar referência</button></form></dialog>
+  <noscript>Ative JavaScript para explorar o mapa e o leitor. Os documentos Markdown continuam disponíveis na pasta pai deste navegador.</noscript>
+</body>
+</html>

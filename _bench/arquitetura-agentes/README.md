@@ -4,6 +4,8 @@
 
 **A pergunta central:** como transformar os recursos que você já tem numa operação que entrega trabalho útil, mantém contexto e permite trocar de ferramenta sem perder o conhecimento e o controle?
 
+**Prefere explorar visualmente?** O [navegador da pesquisa](navegador/README.md) oferece mapa clicável das responsabilidades, comparação por capacidade, critérios de autonomia e qualidade e leitor integral com busca. É uma interface derivada destes documentos.
+
 Organização de 17/10/2026 · «Consolidar pesquisas de agentes e orientar leitura no Benchmark» (d48d970c). A sessão anterior consultada foi `43b9bc05`, da conversa Codex `01a14a8d`. Este guia organiza as conclusões dos documentos; não refaz a pesquisa externa nem confirma novamente preços, versões ou implantação.
 
 ## 1. O que a pesquisa diz, em linguagem direta
