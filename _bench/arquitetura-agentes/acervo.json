@@ -1,0 +1,697 @@
+{
+  "organized_on": "2026-10-17",
+  "task": "d48d970c",
+  "conversation_id": "01a14b04-ead0-7521-bd14-4b79822f065e",
+  "previous_session": "43b9bc05",
+  "scope": "Consolidação documental; sem nova validação de fornecedores ou benchmark operacional.",
+  "snapshot": "historico/originais-antes-da-organizacao.zip",
+  "snapshot_sha256": "47f6de965cb4fd44cf9e80ea5ae049f17a345ebd2c06f56eaac3d5f1cb0be5d5",
+  "input_files": 74,
+  "codex_files": 55,
+  "core_files": 19,
+  "unique_destinations": 51,
+  "duplicates_collapsed": 23,
+  "markdown_links_rebased": 65,
+  "entries": [
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\contrato-copywriter.md",
+      "destination": "historico/contrato-copywriter.md",
+      "source_sha256": "c8649cb5906f232579b20234c1d5f32fe334c0c5b426529616bf7511e3b245bb",
+      "source_bytes": 13642,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/contrato-copywriter.md",
+      "destination_sha256": "78ad7681b69283764a21d8371235dc29a700c46af614a4f1b6215e7a7a3156fc"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\00-leia-primeiro.md",
+      "destination": "fundamentos/00-leia-primeiro.md",
+      "source_sha256": "9f59342f0dc8e8214093821848fb4cde15c7665c1201af88c926ecada6251363",
+      "source_bytes": 5361,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/00-leia-primeiro.md",
+      "destination_sha256": "9f59342f0dc8e8214093821848fb4cde15c7665c1201af88c926ecada6251363"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\01-metodo-e-escopo.md",
+      "destination": "fundamentos/01-metodo-e-escopo.md",
+      "source_sha256": "a8d6d74e53dd2af091aac0dc047648fa945b0b0385b17a847fcb36cc936df90c",
+      "source_bytes": 4381,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/01-metodo-e-escopo.md",
+      "destination_sha256": "a8d6d74e53dd2af091aac0dc047648fa945b0b0385b17a847fcb36cc936df90c"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\02-fundamentos-e-evidencias.md",
+      "destination": "fundamentos/02-fundamentos-e-evidencias.md",
+      "source_sha256": "1a4efaf4999f024876d7171e03b752c866f244c8906de55da0165daab5074cf9",
+      "source_bytes": 6641,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/02-fundamentos-e-evidencias.md",
+      "destination_sha256": "1a4efaf4999f024876d7171e03b752c866f244c8906de55da0165daab5074cf9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\03-memoria-e-contexto.md",
+      "destination": "fundamentos/03-memoria-e-contexto.md",
+      "source_sha256": "409b002a79e64410a0426b44e872d78597a85eeaaac6cfc0af88315dc2d295b6",
+      "source_bytes": 9206,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/03-memoria-e-contexto.md",
+      "destination_sha256": "409b002a79e64410a0426b44e872d78597a85eeaaac6cfc0af88315dc2d295b6"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\04-decisoes-arquivos-e-armazenamento.md",
+      "destination": "fundamentos/04-decisoes-arquivos-e-armazenamento.md",
+      "source_sha256": "f203c5f027f2c2497a4bfbe3992d233331dab55f599ad6c9ed73449a9cdd0b7c",
+      "source_bytes": 9916,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/04-decisoes-arquivos-e-armazenamento.md",
+      "destination_sha256": "f203c5f027f2c2497a4bfbe3992d233331dab55f599ad6c9ed73449a9cdd0b7c"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\05-execucao-e-multiplos-agentes.md",
+      "destination": "fundamentos/05-execucao-e-multiplos-agentes.md",
+      "source_sha256": "66b98bf58a9b4e4dca50e094a8a76e6af5c4051faed390a014b214fa84a2b7c9",
+      "source_bytes": 12221,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/05-execucao-e-multiplos-agentes.md",
+      "destination_sha256": "66b98bf58a9b4e4dca50e094a8a76e6af5c4051faed390a014b214fa84a2b7c9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\06-modelos-acesso-e-portabilidade.md",
+      "destination": "fundamentos/06-modelos-acesso-e-portabilidade.md",
+      "source_sha256": "71ff627d80e2f4ca625db3b2b35865d1e7c6152b5fc70271cce09056339a94f0",
+      "source_bytes": 8376,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/06-modelos-acesso-e-portabilidade.md",
+      "destination_sha256": "71ff627d80e2f4ca625db3b2b35865d1e7c6152b5fc70271cce09056339a94f0"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\07-hardware-eficiencia-e-custos.md",
+      "destination": "fundamentos/07-hardware-eficiencia-e-custos.md",
+      "source_sha256": "6b171679c950d81b1a19c4fc6c5b7770daaecec0e4e656054faa41150321afc9",
+      "source_bytes": 9793,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/07-hardware-eficiencia-e-custos.md",
+      "destination_sha256": "6b171679c950d81b1a19c4fc6c5b7770daaecec0e4e656054faa41150321afc9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\08-arquitetura-de-referencia.md",
+      "destination": "fundamentos/08-arquitetura-de-referencia.md",
+      "source_sha256": "d6bd5b091cf5bef94d3c2490b342c4c3da264e7fc4d2fdedd47e8c67d79f97b8",
+      "source_bytes": 10604,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/08-arquitetura-de-referencia.md",
+      "destination_sha256": "d6bd5b091cf5bef94d3c2490b342c4c3da264e7fc4d2fdedd47e8c67d79f97b8"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\09-workflows-para-suas-areas.md",
+      "destination": "fundamentos/09-workflows-para-suas-areas.md",
+      "source_sha256": "9bf3d696a250974616e5ee40381acd3c39d661d3a7687f259cfae61e8872ac70",
+      "source_bytes": 6463,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/09-workflows-para-suas-areas.md",
+      "destination_sha256": "9bf3d696a250974616e5ee40381acd3c39d661d3a7687f259cfae61e8872ac70"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\10-avaliacao-e-plano-de-evolucao.md",
+      "destination": "fundamentos/10-avaliacao-e-plano-de-evolucao.md",
+      "source_sha256": "e9592d97134b07e9eb5fbc03a4bdb473a42fc9105361ffe6cd9a4b186df430dc",
+      "source_bytes": 8516,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/10-avaliacao-e-plano-de-evolucao.md",
+      "destination_sha256": "e9592d97134b07e9eb5fbc03a4bdb473a42fc9105361ffe6cd9a4b186df430dc"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\11-roteiro-para-comparar-seu-sistema.md",
+      "destination": "fundamentos/11-roteiro-para-comparar-seu-sistema.md",
+      "source_sha256": "cdad904016935817ed44698a38550a8922ec73fd5d47dea2858afc859c25fd8a",
+      "source_bytes": 4513,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/11-roteiro-para-comparar-seu-sistema.md",
+      "destination_sha256": "cdad904016935817ed44698a38550a8922ec73fd5d47dea2858afc859c25fd8a"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\12-matriz-de-escolha.md",
+      "destination": "fundamentos/12-matriz-de-escolha.md",
+      "source_sha256": "2c098f79aac82598a1e03e5a0f92396e19a116af4e6fe53415a494047e1c6868",
+      "source_bytes": 6122,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/12-matriz-de-escolha.md",
+      "destination_sha256": "2c098f79aac82598a1e03e5a0f92396e19a116af4e6fe53415a494047e1c6868"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\13-registro-da-pesquisa.md",
+      "destination": "fundamentos/13-registro-da-pesquisa.md",
+      "source_sha256": "168102e40e43eb4f313e57f82026edf5323d711c35caf1c578395fb590f7127e",
+      "source_bytes": 3529,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/13-registro-da-pesquisa.md",
+      "destination_sha256": "168102e40e43eb4f313e57f82026edf5323d711c35caf1c578395fb590f7127e"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\01-fundamentos.md",
+      "destination": "fundamentos/fontes/01-fundamentos.md",
+      "source_sha256": "67dadddb61baa5480002897de58d86c1e4ecab1d978103f3e92a81673bb2a1e6",
+      "source_bytes": 3237,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/01-fundamentos.md",
+      "destination_sha256": "67dadddb61baa5480002897de58d86c1e4ecab1d978103f3e92a81673bb2a1e6"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\02-memoria-e-dados.md",
+      "destination": "fundamentos/fontes/02-memoria-e-dados.md",
+      "source_sha256": "13bee5c3b64c164b7ba20ee02c9ef3e6c61379562b2736e077a0b5d9e0e444a3",
+      "source_bytes": 3447,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/02-memoria-e-dados.md",
+      "destination_sha256": "13bee5c3b64c164b7ba20ee02c9ef3e6c61379562b2736e077a0b5d9e0e444a3"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\03-execucao-e-portabilidade.md",
+      "destination": "fundamentos/fontes/03-execucao-e-portabilidade.md",
+      "source_sha256": "3a7deb759a028a3f9b6b1a519dbab7a1705ceccd28d03fe4cdde9a87ff3bcde4",
+      "source_bytes": 6024,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/03-execucao-e-portabilidade.md",
+      "destination_sha256": "3a7deb759a028a3f9b6b1a519dbab7a1705ceccd28d03fe4cdde9a87ff3bcde4"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\04-hardware-e-avaliacao.md",
+      "destination": "fundamentos/fontes/04-hardware-e-avaliacao.md",
+      "source_sha256": "b79c8d1af089ec249efeed7957011ba4e6bdde4c3302425befb26d1b4e4fbf32",
+      "source_bytes": 4358,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/04-hardware-e-avaliacao.md",
+      "destination_sha256": "b79c8d1af089ec249efeed7957011ba4e6bdde4c3302425befb26d1b4e4fbf32"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\05-leitura-critica.md",
+      "destination": "fundamentos/fontes/05-leitura-critica.md",
+      "source_sha256": "7edca1a1b3ff3f3529417775c199b92c2750dc8ddacb1816ee91c0c98dee4599",
+      "source_bytes": 4124,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/05-leitura-critica.md",
+      "destination_sha256": "7edca1a1b3ff3f3529417775c199b92c2750dc8ddacb1816ee91c0c98dee4599"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\06-busca-documental.md",
+      "destination": "fundamentos/fontes/06-busca-documental.md",
+      "source_sha256": "e28a63a163a70a70b2eded7b93251009d4a8ac9547ee89b934f6c99c70f579ae",
+      "source_bytes": 820,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/06-busca-documental.md",
+      "destination_sha256": "e28a63a163a70a70b2eded7b93251009d4a8ac9547ee89b934f6c99c70f579ae"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\catalogo.json",
+      "destination": "fundamentos/fontes/catalogo.json",
+      "source_sha256": "3ffe44cb84f98d4e1e99171cedc64834bb0f4fe4d6a95b9d08eeff9d0cc11316",
+      "source_bytes": 33200,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/catalogo.json",
+      "destination_sha256": "3ffe44cb84f98d4e1e99171cedc64834bb0f4fe4d6a95b9d08eeff9d0cc11316"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\fontes-localizadas.json",
+      "destination": "fundamentos/fontes/fontes-localizadas.json",
+      "source_sha256": "74c843adc6dd6f5edec13293cda41fb2c009044b2ffa2c0ee77563454b1f7cf9",
+      "source_bytes": 117315,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/fontes-localizadas.json",
+      "destination_sha256": "74c843adc6dd6f5edec13293cda41fb2c009044b2ffa2c0ee77563454b1f7cf9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\pesquisa-agentes\\fontes\\verificacao.json",
+      "destination": "fundamentos/fontes/verificacao.json",
+      "source_sha256": "2f869544ffd92b9381e64115ce306d89c716e4460b3c247a8664e779d99b49d1",
+      "source_bytes": 689,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/pesquisa-agentes/fontes/verificacao.json",
+      "destination_sha256": "2f869544ffd92b9381e64115ce306d89c716e4460b3c247a8664e779d99b49d1"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\retomada-pesquisa-agentes.md",
+      "destination": "historico/retomada-apos-revisao.md",
+      "source_sha256": "bf20cd4b7e68d2110950145a64a81479d0275c5475162b1d7128a9c713111b39",
+      "source_bytes": 6653,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/retomada-pesquisa-agentes.md",
+      "destination_sha256": "63dd2f463e79cfd59aba5d6b94dd7c7e7103c885a9cb4031605006e79e105920"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\con\\outputs\\revisao-arquitetura-agentes.md",
+      "destination": "historico/revisao-arquitetura-agentes.md",
+      "source_sha256": "9637087d9c3b6ff6816d72e4f336f8b79b91d0a2d02dc4e286e2ad1fcbdda961",
+      "source_bytes": 12663,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/con/outputs/revisao-arquitetura-agentes.md",
+      "destination_sha256": "0f1ba3e5b3c0ecfb1961bd0bdd02c07d754cdaa5db764ff353a85e2cee8e4237"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\continue-a-partir-de-c-users\\outputs\\base-evidencias-agentes.md",
+      "destination": "comparacao/base-evidencias-agentes.md",
+      "source_sha256": "70917789a2f9673e28f9bd37876022aa44cad4920dc913044c1d5a7bdd8cc5f8",
+      "source_bytes": 18250,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/continue-a-partir-de-c-users/outputs/base-evidencias-agentes.md",
+      "destination_sha256": "1c1553e6032045cc8f7becef1333504122d5c65780df16344082c8532ad79a0f"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\continue-a-partir-de-c-users\\outputs\\comparacao-arquitetura-agentes.md",
+      "destination": "comparacao/comparacao-arquitetura-agentes.md",
+      "source_sha256": "68a34287e51e9384ff4d5fdbd07471ddb9735fa9c5a0c2d7478641d0d258f41f",
+      "source_bytes": 53791,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/continue-a-partir-de-c-users/outputs/comparacao-arquitetura-agentes.md",
+      "destination_sha256": "68a34287e51e9384ff4d5fdbd07471ddb9735fa9c5a0c2d7478641d0d258f41f"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\continue-a-partir-de-c-users\\outputs\\evidencias-inspecao.json",
+      "destination": "comparacao/evidencias-inspecao.json",
+      "source_sha256": "1cca6ed433674eaed87c760c45377b2926e70d2dfc64c85f419638c6b3c025cb",
+      "source_bytes": 3304,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/continue-a-partir-de-c-users/outputs/evidencias-inspecao.json",
+      "destination_sha256": "1cca6ed433674eaed87c760c45377b2926e70d2dfc64c85f419638c6b3c025cb"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\continue-a-partir-de-c-users\\work\\plataformas.md",
+      "destination": "comparacao/plataformas.md",
+      "source_sha256": "d899f9e5db6b5929c54846141c7209a01331774ba2b1b2bc81c818597600091d",
+      "source_bytes": 12156,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/continue-a-partir-de-c-users/work/plataformas.md",
+      "destination_sha256": "d899f9e5db6b5929c54846141c7209a01331774ba2b1b2bc81c818597600091d"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\00-leia-primeiro.md",
+      "destination": "fundamentos/00-leia-primeiro.md",
+      "source_sha256": "9f59342f0dc8e8214093821848fb4cde15c7665c1201af88c926ecada6251363",
+      "source_bytes": 5361,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/00-leia-primeiro.md",
+      "destination_sha256": "9f59342f0dc8e8214093821848fb4cde15c7665c1201af88c926ecada6251363"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\01-metodo-e-escopo.md",
+      "destination": "fundamentos/01-metodo-e-escopo.md",
+      "source_sha256": "a8d6d74e53dd2af091aac0dc047648fa945b0b0385b17a847fcb36cc936df90c",
+      "source_bytes": 4381,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/01-metodo-e-escopo.md",
+      "destination_sha256": "a8d6d74e53dd2af091aac0dc047648fa945b0b0385b17a847fcb36cc936df90c"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\02-fundamentos-e-evidencias.md",
+      "destination": "fundamentos/02-fundamentos-e-evidencias.md",
+      "source_sha256": "1a4efaf4999f024876d7171e03b752c866f244c8906de55da0165daab5074cf9",
+      "source_bytes": 6641,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/02-fundamentos-e-evidencias.md",
+      "destination_sha256": "1a4efaf4999f024876d7171e03b752c866f244c8906de55da0165daab5074cf9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\03-memoria-e-contexto.md",
+      "destination": "fundamentos/03-memoria-e-contexto.md",
+      "source_sha256": "409b002a79e64410a0426b44e872d78597a85eeaaac6cfc0af88315dc2d295b6",
+      "source_bytes": 9206,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/03-memoria-e-contexto.md",
+      "destination_sha256": "409b002a79e64410a0426b44e872d78597a85eeaaac6cfc0af88315dc2d295b6"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\04-decisoes-arquivos-e-armazenamento.md",
+      "destination": "fundamentos/04-decisoes-arquivos-e-armazenamento.md",
+      "source_sha256": "f203c5f027f2c2497a4bfbe3992d233331dab55f599ad6c9ed73449a9cdd0b7c",
+      "source_bytes": 9916,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/04-decisoes-arquivos-e-armazenamento.md",
+      "destination_sha256": "f203c5f027f2c2497a4bfbe3992d233331dab55f599ad6c9ed73449a9cdd0b7c"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\05-execucao-e-multiplos-agentes.md",
+      "destination": "fundamentos/05-execucao-e-multiplos-agentes.md",
+      "source_sha256": "66b98bf58a9b4e4dca50e094a8a76e6af5c4051faed390a014b214fa84a2b7c9",
+      "source_bytes": 12221,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/05-execucao-e-multiplos-agentes.md",
+      "destination_sha256": "66b98bf58a9b4e4dca50e094a8a76e6af5c4051faed390a014b214fa84a2b7c9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\06-modelos-acesso-e-portabilidade.md",
+      "destination": "fundamentos/06-modelos-acesso-e-portabilidade.md",
+      "source_sha256": "71ff627d80e2f4ca625db3b2b35865d1e7c6152b5fc70271cce09056339a94f0",
+      "source_bytes": 8376,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/06-modelos-acesso-e-portabilidade.md",
+      "destination_sha256": "71ff627d80e2f4ca625db3b2b35865d1e7c6152b5fc70271cce09056339a94f0"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\07-hardware-eficiencia-e-custos.md",
+      "destination": "fundamentos/07-hardware-eficiencia-e-custos.md",
+      "source_sha256": "6b171679c950d81b1a19c4fc6c5b7770daaecec0e4e656054faa41150321afc9",
+      "source_bytes": 9793,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/07-hardware-eficiencia-e-custos.md",
+      "destination_sha256": "6b171679c950d81b1a19c4fc6c5b7770daaecec0e4e656054faa41150321afc9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\08-arquitetura-de-referencia.md",
+      "destination": "fundamentos/08-arquitetura-de-referencia.md",
+      "source_sha256": "d6bd5b091cf5bef94d3c2490b342c4c3da264e7fc4d2fdedd47e8c67d79f97b8",
+      "source_bytes": 10604,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/08-arquitetura-de-referencia.md",
+      "destination_sha256": "d6bd5b091cf5bef94d3c2490b342c4c3da264e7fc4d2fdedd47e8c67d79f97b8"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\09-workflows-para-suas-areas.md",
+      "destination": "fundamentos/09-workflows-para-suas-areas.md",
+      "source_sha256": "9bf3d696a250974616e5ee40381acd3c39d661d3a7687f259cfae61e8872ac70",
+      "source_bytes": 6463,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/09-workflows-para-suas-areas.md",
+      "destination_sha256": "9bf3d696a250974616e5ee40381acd3c39d661d3a7687f259cfae61e8872ac70"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\10-avaliacao-e-plano-de-evolucao.md",
+      "destination": "fundamentos/10-avaliacao-e-plano-de-evolucao.md",
+      "source_sha256": "e9592d97134b07e9eb5fbc03a4bdb473a42fc9105361ffe6cd9a4b186df430dc",
+      "source_bytes": 8516,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/10-avaliacao-e-plano-de-evolucao.md",
+      "destination_sha256": "e9592d97134b07e9eb5fbc03a4bdb473a42fc9105361ffe6cd9a4b186df430dc"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\11-roteiro-para-comparar-seu-sistema.md",
+      "destination": "fundamentos/11-roteiro-para-comparar-seu-sistema.md",
+      "source_sha256": "cdad904016935817ed44698a38550a8922ec73fd5d47dea2858afc859c25fd8a",
+      "source_bytes": 4513,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/11-roteiro-para-comparar-seu-sistema.md",
+      "destination_sha256": "cdad904016935817ed44698a38550a8922ec73fd5d47dea2858afc859c25fd8a"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\12-matriz-de-escolha.md",
+      "destination": "fundamentos/12-matriz-de-escolha.md",
+      "source_sha256": "2c098f79aac82598a1e03e5a0f92396e19a116af4e6fe53415a494047e1c6868",
+      "source_bytes": 6122,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/12-matriz-de-escolha.md",
+      "destination_sha256": "2c098f79aac82598a1e03e5a0f92396e19a116af4e6fe53415a494047e1c6868"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\13-registro-da-pesquisa.md",
+      "destination": "fundamentos/13-registro-da-pesquisa.md",
+      "source_sha256": "168102e40e43eb4f313e57f82026edf5323d711c35caf1c578395fb590f7127e",
+      "source_bytes": 3529,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/13-registro-da-pesquisa.md",
+      "destination_sha256": "168102e40e43eb4f313e57f82026edf5323d711c35caf1c578395fb590f7127e"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\01-fundamentos.md",
+      "destination": "fundamentos/fontes/01-fundamentos.md",
+      "source_sha256": "67dadddb61baa5480002897de58d86c1e4ecab1d978103f3e92a81673bb2a1e6",
+      "source_bytes": 3237,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/01-fundamentos.md",
+      "destination_sha256": "67dadddb61baa5480002897de58d86c1e4ecab1d978103f3e92a81673bb2a1e6"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\02-memoria-e-dados.md",
+      "destination": "fundamentos/fontes/02-memoria-e-dados.md",
+      "source_sha256": "13bee5c3b64c164b7ba20ee02c9ef3e6c61379562b2736e077a0b5d9e0e444a3",
+      "source_bytes": 3447,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/02-memoria-e-dados.md",
+      "destination_sha256": "13bee5c3b64c164b7ba20ee02c9ef3e6c61379562b2736e077a0b5d9e0e444a3"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\03-execucao-e-portabilidade.md",
+      "destination": "fundamentos/fontes/03-execucao-e-portabilidade.md",
+      "source_sha256": "3a7deb759a028a3f9b6b1a519dbab7a1705ceccd28d03fe4cdde9a87ff3bcde4",
+      "source_bytes": 6024,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/03-execucao-e-portabilidade.md",
+      "destination_sha256": "3a7deb759a028a3f9b6b1a519dbab7a1705ceccd28d03fe4cdde9a87ff3bcde4"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\04-hardware-e-avaliacao.md",
+      "destination": "fundamentos/fontes/04-hardware-e-avaliacao.md",
+      "source_sha256": "b79c8d1af089ec249efeed7957011ba4e6bdde4c3302425befb26d1b4e4fbf32",
+      "source_bytes": 4358,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/04-hardware-e-avaliacao.md",
+      "destination_sha256": "b79c8d1af089ec249efeed7957011ba4e6bdde4c3302425befb26d1b4e4fbf32"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\05-leitura-critica.md",
+      "destination": "fundamentos/fontes/05-leitura-critica.md",
+      "source_sha256": "7edca1a1b3ff3f3529417775c199b92c2750dc8ddacb1816ee91c0c98dee4599",
+      "source_bytes": 4124,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/05-leitura-critica.md",
+      "destination_sha256": "7edca1a1b3ff3f3529417775c199b92c2750dc8ddacb1816ee91c0c98dee4599"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\06-busca-documental.md",
+      "destination": "fundamentos/fontes/06-busca-documental.md",
+      "source_sha256": "e28a63a163a70a70b2eded7b93251009d4a8ac9547ee89b934f6c99c70f579ae",
+      "source_bytes": 820,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/06-busca-documental.md",
+      "destination_sha256": "e28a63a163a70a70b2eded7b93251009d4a8ac9547ee89b934f6c99c70f579ae"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\catalogo.json",
+      "destination": "fundamentos/fontes/catalogo.json",
+      "source_sha256": "3ffe44cb84f98d4e1e99171cedc64834bb0f4fe4d6a95b9d08eeff9d0cc11316",
+      "source_bytes": 33200,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/catalogo.json",
+      "destination_sha256": "3ffe44cb84f98d4e1e99171cedc64834bb0f4fe4d6a95b9d08eeff9d0cc11316"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\fontes-localizadas.json",
+      "destination": "fundamentos/fontes/fontes-localizadas.json",
+      "source_sha256": "74c843adc6dd6f5edec13293cda41fb2c009044b2ffa2c0ee77563454b1f7cf9",
+      "source_bytes": 117315,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/fontes-localizadas.json",
+      "destination_sha256": "74c843adc6dd6f5edec13293cda41fb2c009044b2ffa2c0ee77563454b1f7cf9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes\\fontes\\verificacao.json",
+      "destination": "fundamentos/fontes/verificacao.json",
+      "source_sha256": "2f869544ffd92b9381e64115ce306d89c716e4460b3c247a8664e779d99b49d1",
+      "source_bytes": 689,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes/fontes/verificacao.json",
+      "destination_sha256": "2f869544ffd92b9381e64115ce306d89c716e4460b3c247a8664e779d99b49d1"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\arquitetura-agentes-2026-10-17.zip",
+      "destination": "historico/arquitetura-agentes-2026-10-17.zip",
+      "source_sha256": "9257ce5070bdd508c8c5cd6fb97c4128281a469954de834854eb19b33e77e6fa",
+      "source_bytes": 86752,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/arquitetura-agentes-2026-10-17.zip",
+      "destination_sha256": "9257ce5070bdd508c8c5cd6fb97c4128281a469954de834854eb19b33e77e6fa"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Codex\\2026-10-17\\ol-eu-quero-com\\outputs\\retomada-pesquisa-agentes.md",
+      "destination": "historico/retomada-pesquisa-original.md",
+      "source_sha256": "10c4ef7c87d0f23efee4e85ba6953e088ae3ad51046fb3decd44fd3a02ece31f",
+      "source_bytes": 2974,
+      "group": "codex",
+      "snapshot_entry": "codex-2026-10-17/ol-eu-quero-com/outputs/retomada-pesquisa-agentes.md",
+      "destination_sha256": "6d3aa2b4fa8f270aa23a0409b7862069c526796f2ed9754a19888bde060d0ecf"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\ARQUITETURA-control-plane.md",
+      "destination": "contexto-infinitum/ARQUITETURA-control-plane.md",
+      "source_sha256": "c0efe7c1a0d6826ffec5893d57fad0f2bcd834897b78e69228588d3f6cb13ce4",
+      "source_bytes": 32750,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/ARQUITETURA-control-plane.md",
+      "destination_sha256": "832a774c934a3295cb5c51ebed187479fd4d5639785c5bfbda8523455c426141"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\control-plane-execution-plan-2026-10-01.md",
+      "destination": "contexto-infinitum/control-plane-execution-plan-2026-10-01.md",
+      "source_sha256": "94d31c6ef3a0806b930858f59493b899c5a02054ce0d0351ca573a214725b3a2",
+      "source_bytes": 37914,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/control-plane-execution-plan-2026-10-01.md",
+      "destination_sha256": "0d802b2c4ca427ec00b3184aaa30af194ff65d27ad616f20e7f67835ffaf822d"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\control-plane-run-evidence-spec-v0.1.md",
+      "destination": "contexto-infinitum/control-plane-run-evidence-spec-v0.1.md",
+      "source_sha256": "87cc954e0074dde5ac1c26557ecc211f9f6558689f78c79d1b3f58b7e055d234",
+      "source_bytes": 29688,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/control-plane-run-evidence-spec-v0.1.md",
+      "destination_sha256": "1dcb0c2afc7c58fcaa94f78ab529395d68b9b701b1fc40118f9424ac4ea01f68"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\control-plane-follow-on-specs-v0.1.md",
+      "destination": "contexto-infinitum/control-plane-follow-on-specs-v0.1.md",
+      "source_sha256": "819cb205b321aca7f3444089018988b0c7ea237e59143374d72d14c4b3071b5e",
+      "source_bytes": 42838,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/control-plane-follow-on-specs-v0.1.md",
+      "destination_sha256": "87aad71e15286ef78c44a890c115244fc201482e0954642fdef41d5f90940b3d"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\core-control-plane-architecture-review-2026-10-01.md",
+      "destination": "contexto-infinitum/core-control-plane-architecture-review-2026-10-01.md",
+      "source_sha256": "bd19d385a78bd8e96df97444e9992c7e92263635a92d90e9f2d1b9c16b239962",
+      "source_bytes": 69846,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/core-control-plane-architecture-review-2026-10-01.md",
+      "destination_sha256": "c510ba29b9c492937a4fb5d0f408c7c11fd4df4fb4bbb7ba4ba8625096a6d9e1"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\ecosystem-control-plane-deep-dive-phase-2-2026-10-01.md",
+      "destination": "contexto-infinitum/ecosystem-control-plane-deep-dive-phase-2-2026-10-01.md",
+      "source_sha256": "7815b70070846a4030bd0f2d708ce282981ed5647e0ae8d79a92c4783687e3d5",
+      "source_bytes": 61998,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/ecosystem-control-plane-deep-dive-phase-2-2026-10-01.md",
+      "destination_sha256": "416a7f9b3b3e1b6e0670861a851edb81453b227e8050a7ec297a71a9b2e986d9"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\model-router-handbook-v1-2026-10-01.md",
+      "destination": "contexto-infinitum/model-router-handbook-v1-2026-10-01.md",
+      "source_sha256": "ae0c07c6b1b98f83b3fb8d776d4877c6f9863f0af7f3ff0da452b7b72484da7e",
+      "source_bytes": 34143,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/model-router-handbook-v1-2026-10-01.md",
+      "destination_sha256": "80a351587653885e74d57cda03d2aaeac54af595775316c4443611eb2d81cb93"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\analise-desperdicio-contexto-custo-2026-10-06.md",
+      "destination": "contexto-infinitum/analise-desperdicio-contexto-custo-2026-10-06.md",
+      "source_sha256": "c4f8393a51e7cc648e9496d39fc41bffee410971b221862952b41dc396b35b67",
+      "source_bytes": 30934,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/analise-desperdicio-contexto-custo-2026-10-06.md",
+      "destination_sha256": "c4f8393a51e7cc648e9496d39fc41bffee410971b221862952b41dc396b35b67"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\otimizacao-custo-qualidade-dados-2026-10-06.md",
+      "destination": "contexto-infinitum/otimizacao-custo-qualidade-dados-2026-10-06.md",
+      "source_sha256": "2ebfa5a45b07e7d6b97ed1380bb53c8507addcaedaddbfb7828bcbe5d66f8913",
+      "source_bytes": 6811,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/otimizacao-custo-qualidade-dados-2026-10-06.md",
+      "destination_sha256": "2ebfa5a45b07e7d6b97ed1380bb53c8507addcaedaddbfb7828bcbe5d66f8913"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\agents-autonomy-diagnosis-2026-10-11.md",
+      "destination": "contexto-infinitum/agents-autonomy-diagnosis-2026-10-11.md",
+      "source_sha256": "0604f8e08cd99c5f8a04357a74eeda71d86c6413ef6a4b0edb2eb9dc3418250f",
+      "source_bytes": 15382,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/agents-autonomy-diagnosis-2026-10-11.md",
+      "destination_sha256": "0604f8e08cd99c5f8a04357a74eeda71d86c6413ef6a4b0edb2eb9dc3418250f"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\ruflo-and-agent-runtime-options-2026-10-11.md",
+      "destination": "contexto-infinitum/ruflo-and-agent-runtime-options-2026-10-11.md",
+      "source_sha256": "86748225dce538111e49115264939abd492d6171d3f2109e9dace7159c148ea1",
+      "source_bytes": 20364,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/ruflo-and-agent-runtime-options-2026-10-11.md",
+      "destination_sha256": "86748225dce538111e49115264939abd492d6171d3f2109e9dace7159c148ea1"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\open-agent-systems-reuse-2026-10-11.md",
+      "destination": "contexto-infinitum/open-agent-systems-reuse-2026-10-11.md",
+      "source_sha256": "73d6dcc330d5a0d61f3266b8d15a307a607bf89fcd9bcc482948678f98ed25c3",
+      "source_bytes": 36893,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/open-agent-systems-reuse-2026-10-11.md",
+      "destination_sha256": "4640e686e71b0455e7e08169b96ab084d2ed7aee95bb704c02d3e87da566adce"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\research-memory-pilot-spec-2026-10-11.md",
+      "destination": "contexto-infinitum/research-memory-pilot-spec-2026-10-11.md",
+      "source_sha256": "7036ceab2d2b08c5754a7c48c9791e988d36f793be1c01ed43dc4571f07477dc",
+      "source_bytes": 33396,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/research-memory-pilot-spec-2026-10-11.md",
+      "destination_sha256": "8ee25f52b12a4b04f981ed803d49e77543904a7c32461054f5722c783f743e69"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\memory-agents-cost-estimate-2026-10-12.md",
+      "destination": "contexto-infinitum/memory-agents-cost-estimate-2026-10-12.md",
+      "source_sha256": "5ded980b3bddd6558485ec33a1288bbb4ee6c4a7aaa314e7ac8c62de727b8316",
+      "source_bytes": 13995,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/memory-agents-cost-estimate-2026-10-12.md",
+      "destination_sha256": "5ded980b3bddd6558485ec33a1288bbb4ee6c4a7aaa314e7ac8c62de727b8316"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\claude-memory-agents-review-prompt-2026-10-12.md",
+      "destination": "contexto-infinitum/claude-memory-agents-review-prompt-2026-10-12.md",
+      "source_sha256": "3e2940e87b29e13dbdfaa16a66aab44dce7aa9b6884e610f6e4f233074782cfa",
+      "source_bytes": 11201,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/claude-memory-agents-review-prompt-2026-10-12.md",
+      "destination_sha256": "3e2940e87b29e13dbdfaa16a66aab44dce7aa9b6884e610f6e4f233074782cfa"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\diagnostico-segundo-cerebro-2026-10-12.md",
+      "destination": "contexto-infinitum/diagnostico-segundo-cerebro-2026-10-12.md",
+      "source_sha256": "3210235bca95e50641a2fad8169d6cebc901d27aea0bd06b1f27909254e4d851",
+      "source_bytes": 19879,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/diagnostico-segundo-cerebro-2026-10-12.md",
+      "destination_sha256": "3210235bca95e50641a2fad8169d6cebc901d27aea0bd06b1f27909254e4d851"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\diagnostico-ecossistema-core-2026-10-13.md",
+      "destination": "contexto-infinitum/diagnostico-ecossistema-core-2026-10-13.md",
+      "source_sha256": "fff13bf5495fc64792adcad134a95d8ee715e463b93943bd09d8558862640511",
+      "source_bytes": 18171,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/diagnostico-ecossistema-core-2026-10-13.md",
+      "destination_sha256": "fff13bf5495fc64792adcad134a95d8ee715e463b93943bd09d8558862640511"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\auditoria-independente-ecossistema-2026-10-13.md",
+      "destination": "contexto-infinitum/auditoria-independente-ecossistema-2026-10-13.md",
+      "source_sha256": "27c00d8daa487cde34bbab31de0c4e13a1e716f73fa483d6da84a60d10f7de4b",
+      "source_bytes": 49018,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/auditoria-independente-ecossistema-2026-10-13.md",
+      "destination_sha256": "0fb6d1bbf3201f2a6984bb7971fae208874e1b6703d60ba58571b6c73d94eb99"
+    },
+    {
+      "origin": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\prompt-auditoria-ecossistema-2026-10-13.md",
+      "destination": "contexto-infinitum/prompt-auditoria-ecossistema-2026-10-13.md",
+      "source_sha256": "c5d0acaa31618cd4c70736bafc30954752bdd48652e4340ea60489a822662ab0",
+      "source_bytes": 9705,
+      "group": "core",
+      "snapshot_entry": "infinitum-core-docs/prompt-auditoria-ecossistema-2026-10-13.md",
+      "destination_sha256": "c5d0acaa31618cd4c70736bafc30954752bdd48652e4340ea60489a822662ab0"
+    }
+  ],
+  "preexisting_unresolved_references": [
+    {
+      "document": "contexto-infinitum/ecosystem-control-plane-deep-dive-phase-2-2026-10-01.md",
+      "occurrences": 3,
+      "paths": [
+        "C:/Users/kadil/Documents/Projects/Infinitum/ventures/infinitum-creator/pyproject.toml",
+        "C:/Users/kadil/Documents/Projects/Infinitum/ventures/infinitum-creator/creator/interfaces/cli.py"
+      ],
+      "reason": "Referências históricas de 01/10 a caminhos que deixaram de existir após a migração Creator/Mantic; preservadas sem atribuir a evidência ao código atual."
+    }
+  ],
+  "source_codex_retained": true,
+  "source_notice": "C:/Users/kadil/Documents/Codex/2026-10-17/README.md",
+  "core_legacy_files": "19 encaminhamentos para o conteúdo canônico no Benchmark"
+}

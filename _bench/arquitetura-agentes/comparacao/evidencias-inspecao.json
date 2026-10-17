@@ -1,0 +1,72 @@
+{
+  "verified_at": "2026-10-17T15:58:49.4820005Z",
+  "method": "Leitura de arquivos e buscas de simbolos; nao valida runtime nem schema implantado",
+  "git_commit": "unknown: Git retornou Permission denied no sandbox",
+  "files": [
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\AGENTS.md",
+      "sha256": "9513fe6d536cfb02e648d4f082275ceb0c04ba6694ffa8c8333856b971c0a25c",
+      "bytes": 12948
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\machine\\manifest.json",
+      "sha256": "70be8136accf3d04578228276ca895f3dd80f8a60c5b1dd2a67776c5620635dd",
+      "bytes": 14736
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\mcp\\src\\harness\\validate.ts",
+      "sha256": "4d133f192271b407e2cab199a3ba13e9a898e0a54a2d39a07a7f4eb91d11e3c2",
+      "bytes": 9012
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\mcp\\src\\harness\\owner.ts",
+      "sha256": "259dc36a67d44306fcb477b56ba5ada83ad5292ab841f5c1fe84cc805dad70dd",
+      "bytes": 19725
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\mcp\\src\\harness\\session-cost.ts",
+      "sha256": "bd86e5e7fdfef73fb5766dfb08d36eb0abede30423f80604732aee9b436236ad",
+      "bytes": 1968
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\mcp\\src\\server.ts",
+      "sha256": "c4a20b9fe4c33c054df93dc1d616a3b17cb4aa36b0ebbc32e2c420491a32c3ba",
+      "bytes": 37055
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\mcp\\package.json",
+      "sha256": "296dc8ff7a86b7d3aaea04c247d77bceed6bdfe25de3d55758f6d334e260ca68",
+      "bytes": 1323
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-core\\docs\\control-plane-run-evidence-spec-v0.1.md",
+      "sha256": "87cc954e0074dde5ac1c26557ecc211f9f6558689f78c79d1b3f58b7e055d234",
+      "bytes": 29688
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-prism\\pyproject.toml",
+      "sha256": "5699c00e204a93c9ae619680c41264ed97ec16756a88de2739ae7a95269dd836",
+      "bytes": 1120
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-prism\\prism\\models.py",
+      "sha256": "c0a3280cf63bb0ad7b8e6f4522ed9236265ad03ba11b4cfee60149a5535ac38d",
+      "bytes": 1408
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-prism\\prism\\skills\\infinitum-watch\\SKILL.md",
+      "sha256": "66df990f5dfa957bfee56d9feb2f5d5569e04a0c31b8548e32818222ec51be28",
+      "bytes": 21845
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\ventures\\mantic\\mantic\\tools\\artifacts.py",
+      "sha256": "a9d9d53d6b9a4146030563b41bf7cf624cd96c89bb9e2f016c47f8f4d95e937e",
+      "bytes": 6028
+    },
+    {
+      "path": "C:\\Users\\kadil\\Documents\\Projects\\Infinitum\\systems\\infinitum-atlas\\package.json",
+      "sha256": "5b0379a6195441b15c389faa567be479ac998225c6a899c971ae2c3016f696dd",
+      "bytes": 1005
+    }
+  ]
+}

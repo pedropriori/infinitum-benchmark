@@ -21,6 +21,8 @@
 
 > **33 projetos. 11 categorias. Curadoria opinativa.** Não contém código próprio — todos os repos são forks/clones para análise. Veja [Espelho local](#-espelho-local) para reproduzir o bench.
 
+> **Pesquisa de agentes para o Infinitum — [comece pelo guia de leitura e decisão](_bench/arquitetura-agentes/README.md).** Reúne a comparação de 17/10, os fundamentos e os estudos anteriores do Core. O guia indica o que ler agora e o que consultar depois.
+
 ---
 
 ## Conteúdo

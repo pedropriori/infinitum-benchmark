@@ -1,0 +1,21 @@
+{
+  "checked_on": "2026-10-17",
+  "scope": "Integridade documental local; nao equivale a benchmark ou validacao operacional das ferramentas",
+  "markdown_files": 20,
+  "selected_sources": 78,
+  "discovered_references": 351,
+  "approximate_markdown_words": 17171,
+  "checks": {
+    "local_markdown_links": "passed",
+    "balanced_code_fences": "passed",
+    "source_ids_resolve_in_catalog": "passed",
+    "json_catalogs_parse": "passed"
+  },
+  "not_performed": [
+    "Benchmark de modelos ou memoria",
+    "Instalacao de frameworks",
+    "Teste de inferencia na RX 6750 XT",
+    "Auditoria operacional do Infinitum",
+    "Confirmacao de elegibilidade comercial de conta ou aplicacao"
+  ]
+}

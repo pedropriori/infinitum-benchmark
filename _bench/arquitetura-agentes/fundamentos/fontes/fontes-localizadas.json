@@ -1,0 +1,3758 @@
+{
+  "title": "Referências localizadas nas buscas",
+  "accessed_on": "2026-10-17",
+  "note": "Lista de descoberta, não lista de fontes validadas. Algumas entradas são apenas resultados de busca. Sínteses e limites das fontes selecionadas estão nos cadernos de fontes e no catalogo.json. Material integral de terceiros não é reproduzido.",
+  "count": 351,
+  "references": [
+    {
+      "title": "Self-hosted sandboxes | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/self-hosted",
+      "batches": [
+        "01-openai-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Context Engineering - Short-Term Memory Management with Sessions",
+      "url": "https://developers.openai.com/cookbook/examples/agents_sdk/session_memory",
+      "batches": [
+        "01-openai-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Agents | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents",
+      "batches": [
+        "01-openai-discovery",
+        "02-openai-runtime"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F06"
+      ]
+    },
+    {
+      "title": "Sandbox Agents | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents/sandboxes",
+      "batches": [
+        "01-openai-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Agents API | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/overview",
+      "batches": [
+        "01-openai-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Codex as a platform: build on the open agent harness | OpenAI Developers",
+      "url": "https://developers.openai.com/blog/codex-as-a-platform",
+      "batches": [
+        "01-openai-discovery",
+        "02-openai-runtime"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F10"
+      ]
+    },
+    {
+      "title": "Building Reliable Agents with Memory and Compaction",
+      "url": "https://developers.openai.com/cookbook/examples/agents_sdk/building_reliable_agents_memory_compaction",
+      "batches": [
+        "01-openai-discovery",
+        "15-memory-records-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F19"
+      ]
+    },
+    {
+      "title": "Modal | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/providers/modal",
+      "batches": [
+        "01-openai-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Local shell | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/tools-local-shell",
+      "batches": [
+        "01-openai-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Architecture | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/architecture",
+      "batches": [
+        "01-openai-discovery",
+        "02-openai-runtime"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F07"
+      ]
+    },
+    {
+      "title": "OpenAI Developers plugin",
+      "url": "https://developers.openai.com/learn/developers-codex-plugin",
+      "batches": [
+        "01-openai-discovery",
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Agents SDK | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents/sdk",
+      "batches": [
+        "01-openai-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Engineering \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering",
+      "batches": [
+        "03-agent-principles-discovery",
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "How we built our multi-agent research system \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F03"
+      ]
+    },
+    {
+      "title": "Building Effective AI Agents",
+      "url": "https://resources.anthropic.com/building-effective-ai-agents",
+      "batches": [
+        "03-agent-principles-discovery",
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Effective context engineering for AI agents \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents?_bhlid=1ba3bf95247bd689b5d1b76ed18f996f167a8d63",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F05"
+      ]
+    },
+    {
+      "title": "Andrej Karpathy: Software Is Changing (Again) - YouTube",
+      "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Harness design for long-running application development \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps?text=1",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Example: Single-agent research agent",
+      "url": "https://resources.anthropic.com/hubfs/Building%20Effective%20AI%20Agents-%20Architecture%20Patterns%20and%20Implementation%20Frameworks.pdf",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Towards a science of scaling agent systems: When and why agent systems work",
+      "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/?trk=public_post_comment-text",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/managed-agents?lid=8orHBY9s2fwFg2gZ",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F08"
+      ]
+    },
+    {
+      "title": "Demystifying evals for AI agents \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "batches": [
+        "03-agent-principles-discovery",
+        "24-evals",
+        "34-evals-observability-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F59"
+      ]
+    },
+    {
+      "title": "Software in the Era of AI",
+      "url": "https://blog.andrasp.com/content/andrej-karpathy-software-in-the-ai-era/index.html",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Towards a Science of Scaling Agent Systems",
+      "url": "https://arxiv.org/abs/2512.08296",
+      "batches": [
+        "03-agent-principles-discovery",
+        "04-principles-read",
+        "10-foundation-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F02"
+      ]
+    },
+    {
+      "title": "AI Organizations Can Be More Effective but Less Aligned than Individual Agents",
+      "url": "https://alignment.anthropic.com/2026/ai-organizations/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "How agents can delegate better | Google Cloud Blog",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-agents-can-delegate-better/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Software 3.0: notes on Karpathy's YC talk | Montana Research Foundation",
+      "url": "https://montanaresearch.org/blog/software-3-0-notes-on-karpathy-yc-talk/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Engineering at Anthropic",
+      "url": "https://media.licdn.com/dms/document/media/v2/D4D1FAQEbNSM-ncrWIg/feedshare-document-pdf-analyzed/B4DZmciK2AJUAY-/0/1759267833439?e=1759968000&t=E4nj6rtioAw4XDq4tscaqQDATjam1H_71IVmdQSls9Y&v=beta",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Andrej Karpathy: Software Is Changing",
+      "url": "https://www.luyanzhi.com/export/81.pdf",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Context Engineering: From Prompts to Corporate Multi-Agent Architecture",
+      "url": "https://arxiv.org/abs/2603.09619",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Under review as a conference paper at ICLR 2026",
+      "url": "https://openreview.net/pdf/3c640d5bae18f3e89a9c949482fc40e7e9764422.pdf",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Topic3-AgentEngineering",
+      "url": "https://cseweb.ucsd.edu/classes/sp26/cse234-a/downloads/Topic3-AgentEngineering.pdf",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "How Anthropic built a multi-agent AI system that researches just like humans do",
+      "url": "https://www.reddit.com/r/AgentsOfAI/comments/1myy2ij",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Context Engineering for Multi-Agent LLM Code Assistants Using Elicit, NotebookLM, ChatGPT, and Claude Code",
+      "url": "https://arxiv.org/abs/2508.08322",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Developing, Evaluating and Scaling Learning Agents in Multi-Agent Environments",
+      "url": "https://arxiv.org/abs/2209.10958",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "How Anthropic built a multi-agent AI system that researches just like humans do",
+      "url": "https://www.reddit.com/r/Buildathon/comments/1n3urzw",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Context Engineering: Why AI Agents Need More Than Prompts",
+      "url": "https://www.reddit.com/r/AIPractitioner/comments/1oo1cxz",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "I just read Anthropic's blog on 'Building effective agents', I love it. Is there a way to subscribe to Anthropic articles?",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1hiww4y",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Build your Agentic System, Simplified version of Anthropic's guide",
+      "url": "https://www.reddit.com/r/PromptEngineering/comments/1k8frdk",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Andrej Karpathy's Newest Development - Autonomously Improving Agentic Swarm Is Now Operational",
+      "url": "https://www.reddit.com/r/singularity/comments/1rq5vlw/andrej_karpathys_newest_development_autonomously/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Why I started putting my AI agents on a leash. Down boy!",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1m7can3",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "The Anthropic Agentic Stack: Building Production AI Agents with Claude, MCP, Harnesses, and Managed Systems",
+      "url": "https://www.reddit.com/r/AgentContext_dev/comments/1vjlgbk/the_anthropic_agentic_stack_building_production/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Andrej Karpathy's Newest Development - Autonomously Improving Agentic Swarm Is Now Operating",
+      "url": "https://www.reddit.com/r/accelerate/comments/1rq5rmq/andrej_karpathys_newest_development_autonomously/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "How we built Agents for hard engineering",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1qorqoa/how_we_built_agents_for_hard_engineering/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Everyone's building AI agents wrong. Here's what actually happens inside a multi-agent system.",
+      "url": "https://www.reddit.com/r/PromptEngineering/comments/1rgfg8l/everyones_building_ai_agents_wrong_heres_what/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Towards a science of scaling agent systems",
+      "url": "https://www.reddit.com/r/PracticalAgenticDev/comments/1u93jmh/towards_a_science_of_scaling_agent_systems/",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Software 3.0 is speeding up coding - but delivery is a different story",
+      "url": "https://www.techradar.com/pro/software-3-0-is-speeding-up-coding-but-delivery-is-a-different-story",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "AI is transforming how software engineers do their jobs. Just don't call it 'vibe-coding'",
+      "url": "https://apnews.com/article/09f35ccc7545ac92447a19565322f13d",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "'The gap between AI ambition and infrastructure reality is widening' Google Cloud report finds 83% of organizations must overhaul their infrastructure in order to maximize the agentic AI opportunity",
+      "url": "https://www.techradar.com/pro/the-gap-between-ai-ambition-and-infrastructure-reality-is-widening-google-cloud-report-finds-83-percent-of-organizations-must-overhaul-their-infrastructure-in-order-to-maximize-the-agentic-ai-opportunity",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Google DeepMind prepares for rogue AI agents",
+      "url": "https://www.axios.com/2026/06/18/google-deepmind-prepares-for-rogue-ai-agents",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Anthropic says its model Claude is helping to build the next version of itself",
+      "url": "https://apnews.com/article/4d3a7430f57cbc7c39e1c5f2b7d7e132",
+      "batches": [
+        "03-agent-principles-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Building Effective AI Agents \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "batches": [
+        "04-principles-read",
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F01"
+      ]
+    },
+    {
+      "title": "How we built our multi-agent research system \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "batches": [
+        "04-principles-read",
+        "10-foundation-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F03"
+      ]
+    },
+    {
+      "title": "Effective context engineering for AI agents \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "batches": [
+        "04-principles-read",
+        "10-foundation-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F05"
+      ]
+    },
+    {
+      "title": "Effective harnesses for long-running agents \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "batches": [
+        "04-principles-read",
+        "10-foundation-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F04"
+      ]
+    },
+    {
+      "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+      "url": "https://arxiv.org/abs/2410.10813",
+      "batches": [
+        "05-memory-discovery",
+        "07-context-memory-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F11"
+      ]
+    },
+    {
+      "title": "GitHub - snap-research/locomo · GitHub",
+      "url": "https://github.com/snap-research/locomo",
+      "batches": [
+        "05-memory-discovery",
+        "07-context-memory-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F12"
+      ]
+    },
+    {
+      "title": "Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects",
+      "url": "https://arxiv.org/abs/2512.12818",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Published as a conference paper at ICLR 2025",
+      "url": "https://openreview.net/pdf?id=pZiyCaVuti",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "MemX: A Local-First Long-Term Memory System for AI Assistants",
+      "url": "https://arxiv.org/abs/2603.16171",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+      "url": "https://arxiv.org/abs/2501.13956",
+      "batches": [
+        "05-memory-discovery",
+        "07-context-memory-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F16"
+      ]
+    },
+    {
+      "title": "LoCoMo benchmark — Hanzo AI",
+      "url": "https://hanzo.ai/benchmarks/locomo",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Hindsight: Structured Agent Memory that Retains, Recalls, and Reflects - ACL Anthology",
+      "url": "https://aclanthology.org/2026.acl-demo.27/",
+      "batches": [
+        "05-memory-discovery",
+        "07-context-memory-read",
+        "19-memory-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F13"
+      ]
+    },
+    {
+      "title": "[2501.13956] Zep: A Temporal Knowledge Graph Architecture for Agent Memory",
+      "url": "https://doi.org/10.48550/arXiv.2501.13956",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "LoCoMo | Touchstone Research",
+      "url": "https://touchstoneai.org/locomo.html?v=locomo-paper-v7-20260802",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "LoCoMo：如何评测超长对话记忆 · Jinkun Wang",
+      "url": "https://wangjinkun333.me/blog/locomo-long-term-conversational-memory",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "LoCoMo benchmark – Long Context Window",
+      "url": "https://longcontextwindow.com/benchmarks/benchmarks-memory/locomo-benchmark/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "LoCoMo — Long-Term Conversational Memory | Mnemoverse Docs",
+      "url": "https://mnemoverse.com/docs/technology/benchmarks/locomo",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "LongMemEval: the benchmark | MemVerdict",
+      "url": "https://memverdict.com/benchmarks/longmemeval/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "LoCoMo Benchmark & Dataset (Long-Term Conversational Memory)",
+      "url": "https://memorypapers.org/benchmarks/locomo",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Benchmarks: widemem on LoCoMo | widemem.ai",
+      "url": "https://widemem.ai/benchmarks",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "LongMemEval-V2",
+      "url": "https://xiaowu0162.github.io/longmemeval-v2/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "ZEP: A TEMPORAL KNOWLEDGE GRAPH ARCHITECTURE FOR AGENT MEMORY",
+      "url": "https://blog.getzep.com/content/files/2025/01/ZEP__USING_KNOWLEDGE_GRAPHS_TO_POWER_LLM_AGENT_MEMORY_2025011700.pdf",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework",
+      "url": "https://aclanthology.org/2026.acl-long.1150.pdf",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Published as a workshop paper in Lifelong Agent @ ICLR 2026",
+      "url": "https://openreview.net/pdf?id=MSXbrNExax",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Mem2ActBench: A Benchmark for Evaluating Long-Term Memory",
+      "url": "https://aclanthology.org/2026.acl-long.370.pdf",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Benchmarking agent memory retrieval on LongMemEval‑S — 98% Recall@5, 100% recall by R@23, local embeddings only (all-MiniLM-L6-v2), no LLM, no API key",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ta2ses/benchmarking_agent_memory_retrieval_on/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Benchmarking agent memory retrieval on LongMemEval‑S — 98% Recall@5, 100% recall by R@23, local embeddings only (all-MiniLM-L6-v2), no LLM, no API key",
+      "url": "https://www.reddit.com/r/LangChain/comments/1ta42fo/benchmarking_agent_memory_retrieval_on/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Benchmarking agent memory retrieval on LongMemEval‑S — 98% Recall@5, 100% recall by R@23, local embeddings only (all-MiniLM-L6-v2), no LLM, no API key",
+      "url": "https://www.reddit.com/r/OpenSourceeAI/comments/1tgh6b3/benchmarking_agent_memory_retrieval_on/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Hitting #1 on the leading memory benchmark (LongMemEval) with a smaller model (Gemini Flash)",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1tgm63n/hitting_1_on_the_leading_memory_benchmark/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "A local attention-based retrieval with SOTA results on LongMemEval, LoCoMo, and code search benchmarks",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1u77r92/a_local_attentionbased_retrieval_with_sota/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "  ~$3.50 to reproduce",
+      "url": "https://www.reddit.com/r/machinelearningnews/comments/1waarav/we_beat_mem0_on_longmemevals_retrieval_116pt_p1/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Orion scored 51.6% on LongMemEval-S with no LLM calls",
+      "url": "https://www.reddit.com/r/u_AuraCoreCF/comments/1udeqcr/orion_scored_516_on_longmemevals_with_no_llm_calls/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Serious flaws in two popular AI Memory Benchmarks (LoCoMo/LoCoMo-Plus and LongMemEval-S)",
+      "url": "https://www.reddit.com/r/AIMemory/comments/1s1jlnd/serious_flaws_in_two_popular_ai_memory_benchmarks/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "I tried to make LLM agents truly “understand me” using Mem0, Zep, and Supermemory. Here’s what worked, what broke, and what we're building next.",
+      "url": "https://www.reddit.com/r/AIMemory/comments/1qbmffy/i_tried_to_make_llm_agents_truly_understand_me/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "CogniCore LongMemEval results: 98.2% STRICT R@5 local, plus +6.4% / +5.6% small-window multi-hop gains",
+      "url": "https://www.reddit.com/r/reinforcementlearning/comments/1ucb1wo/cognicore_longmemeval_results_982_strict_r5_local/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Getting SOTA LongMemEval scores (80%) with RAG",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1m2hplv",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Milla Jovovich's MemPalace claims 100% on LoCoMo. The repo's own BENCHMARKS.md file disagrees.",
+      "url": "https://www.reddit.com/r/AIMemory/comments/1setiud/milla_jovovichs_mempalace_claims_100_on_locomo/",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Hierarchical temporal memory",
+      "url": "https://en.wikipedia.org/wiki/Hierarchical_temporal_memory",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Retroactive learning",
+      "url": "https://en.wikipedia.org/wiki/Retroactive_learning",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "MMLU",
+      "url": "https://en.wikipedia.org/wiki/MMLU",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Language model benchmark",
+      "url": "https://en.wikipedia.org/wiki/Language_model_benchmark",
+      "batches": [
+        "05-memory-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Thinking in LangGraph - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/javascript/langgraph/thinking-in-langgraph",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Workflows | DBOS Docs",
+      "url": "https://docs.dbos.dev/typescript/tutorials/workflow-tutorial",
+      "batches": [
+        "06-runtime-discovery",
+        "11-runtime-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F29"
+      ]
+    },
+    {
+      "title": "Why DBOS? | DBOS Docs",
+      "url": "https://docs.dbos.dev/why-dbos",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Agent memory and state | Temporal Documentation",
+      "url": "https://docs.temporal.io/ai/featured/memory-state-stripe",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Workflows & Steps | DBOS Docs",
+      "url": "https://docs.dbos.dev/typescript/reference/workflows-steps",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Deep Agents overview - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/javascript/deepagents/overview",
+      "batches": [
+        "06-runtime-discovery",
+        "11-runtime-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F27"
+      ]
+    },
+    {
+      "title": "Durable AI | Temporal Documentation",
+      "url": "https://docs.temporal.io/ai?trk=article-ssr-frontend-pulse_little-text-block",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F30"
+      ]
+    },
+    {
+      "title": "Welcome to DBOS! | DBOS Docs",
+      "url": "https://docs.dbos.dev/",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "DBOS Methods & Variables | DBOS Docs",
+      "url": "https://docs.dbos.dev/typescript/reference/methods",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "About Mastra | Mastra Docs v0.x",
+      "url": "https://mastra.ai/docs/v0",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Queue Worker | DBOS Docs",
+      "url": "https://docs.dbos.dev/typescript/examples/queue-worker",
+      "batches": [
+        "06-runtime-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Upgrading Workflow Code | DBOS Docs",
+      "url": "https://docs.dbos.dev/typescript/tutorials/upgrading-workflows",
+      "batches": [
+        "06-runtime-discovery",
+        "39-retrieval-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F75"
+      ]
+    },
+    {
+      "title": "Persistence - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/python/langgraph/durable-execution",
+      "batches": [
+        "07-context-memory-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/tools/server/README.md at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "batches": [
+        "08-hardware-discovery",
+        "26-hardware-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F48"
+      ]
+    },
+    {
+      "title": "llama.cpp/tools/server/README-dev.md at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README-dev.md",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/tools/server/tests/utils.py at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/tests/utils.py",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Model memory estimator · Hugging Face",
+      "url": "https://huggingface.co/docs/accelerate/usage_guides/model_size_estimator",
+      "batches": [
+        "08-hardware-discovery",
+        "25-hardware-read",
+        "26-hardware-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F50"
+      ]
+    },
+    {
+      "title": "mlx/docs/src/usage/unified_memory.rst at main · ml-explore/mlx · GitHub",
+      "url": "https://github.com/ml-explore/mlx/blob/main/docs/src/usage/unified_memory.rst",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Accelerate · Hugging Face",
+      "url": "https://huggingface.co/docs/accelerate/en/index",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "The Command Line · Hugging Face",
+      "url": "https://huggingface.co/docs/accelerate/package_reference/cli",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Model quantization · Hugging Face",
+      "url": "https://huggingface.co/docs/accelerate/usage_guides/quantization",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/tools/server/server-context.cpp at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/server-context.cpp",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/tools/server/README.md at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md?plain=1",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F48"
+      ]
+    },
+    {
+      "title": "Parallelization / Batching Explanation · ggml-org llama.cpp · Discussion #4130 · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/discussions/4130",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "mlx-lm/mlx_lm/quant/gptq.py at main · ml-explore/mlx-lm · GitHub",
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/quant/gptq.py",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "vLLM",
+      "url": "https://docs.vllm.ai/_/downloads/en/v0.4.1/pdf/",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "vLLM",
+      "url": "https://docs.vllm.ai/_/downloads/en/v0.5.1/pdf/",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "vLLM",
+      "url": "https://docs.vllm.ai/_/downloads/en/v0.5.5/pdf/",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "mistral_llama_large",
+      "url": "https://github.com/ggerganov/llama.cpp/files/15192723/mistral_llama_large-gpu.pdf",
+      "batches": [
+        "08-hardware-discovery",
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "An Evaluation of Qwopus3.6-27B v1-preview — Hessling, 2026",
+      "url": "https://huggingface.co/api/resolve-cache/spaces/Jackrong/qwopus36-eval/380005f0adce8bc23e631798df6b04f522d1fa13/report.pdf?download=true&etag=%22ac076f663557aac2d05481e969cb4ffac5ec7cf1%22",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "MP3 Diffusion",
+      "url": "https://huggingface.co/api/resolve-cache/datasets/danjacobellis/MDCT-1k/4f47606e4d88ccba2087cf978e08e1b9bd6c0370/MP3_diffusion.pdf?%2Fdatasets%2Fdanjacobellis%2FMDCT-1k%2Fresolve%2Fmain%2FMP3_diffusion.pdf=&etag=%22e63240b72c04c3b55dd403304219b3db5ba32c83%22",
+      "batches": [
+        "08-hardware-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "The 2026-07-28 MCP Specification Release Candidate | Model Context Protocol Blog",
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Authorization | MCP Apps",
+      "url": "https://apps.extensions.modelcontextprotocol.io/api/documents/authorization.html",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Community Providers: Writing a Custom Provider",
+      "url": "https://ai-sdk.dev/providers/community-providers/custom-providers",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Tool Annotations as Risk Vocabulary: What Hints Can and Can't Do | Model Context Protocol Blog",
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/",
+      "batches": [
+        "09-gateways-protocols-discovery",
+        "38-licensing-protocol-security"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F72"
+      ]
+    },
+    {
+      "title": "Router - Load Balancing | liteLLM",
+      "url": "https://docs.litellm.ai/docs/routing",
+      "batches": [
+        "09-gateways-protocols-discovery",
+        "17-frameworks-routing-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F40"
+      ]
+    },
+    {
+      "title": "Foundations: Providers and Models",
+      "url": "https://ai-sdk.dev/docs/foundations/providers-and-models",
+      "batches": [
+        "09-gateways-protocols-discovery",
+        "17-frameworks-routing-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F41"
+      ]
+    },
+    {
+      "title": "Community Providers",
+      "url": "https://ai-sdk.dev/providers/community-providers",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Update on the Next MCP Protocol Release | Model Context Protocol Blog",
+      "url": "https://blog.modelcontextprotocol.io/posts/2025-09-26-mcp-next-version-update/",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Manage Routing Groups | liteLLM",
+      "url": "https://docs.litellm.ai/docs/proxy/ui/routing_groups",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "MCP Spec TPM",
+      "url": "https://plan.modelcontextprotocol.io/seps",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Overview - MCP Go SDK",
+      "url": "https://go.sdk.modelcontextprotocol.io/",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "1.106.0rc1 - Claude Haiku 5.5, Lens Rust Service, Admin Home Page & MCP Rate Limits | liteLLM",
+      "url": "https://docs.litellm.ai/release_notes/v1.106.0rc1/v1-106-0-rc-1",
+      "batches": [
+        "09-gateways-protocols-discovery"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Persistence - Docs by LangChain",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "batches": [
+        "11-runtime-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F26"
+      ]
+    },
+    {
+      "title": "Durable AI | Temporal Documentation",
+      "url": "https://docs.temporal.io/ai",
+      "batches": [
+        "11-runtime-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F30"
+      ]
+    },
+    {
+      "title": "Workflows | Mastra Docs",
+      "url": "https://mastra.ai/docs/workflows/overview",
+      "batches": [
+        "11-runtime-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F28"
+      ]
+    },
+    {
+      "title": "mem0/skills/mem0-integrate/LICENSE at main · mem0ai/mem0 · GitHub",
+      "url": "https://github.com/mem0ai/mem0/blob/main/skills/mem0-integrate/LICENSE",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "graphiti/pyproject.toml at main · getzep/graphiti · GitHub",
+      "url": "https://github.com/getzep/graphiti/blob/main/pyproject.toml",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub - mem0ai/mem0: The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. · GitHub",
+      "url": "https://github.com/mem0ai/mem0",
+      "batches": [
+        "12-memory-implementations",
+        "15-memory-records-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F15"
+      ]
+    },
+    {
+      "title": "hindsight/skills/hindsight-docs/references/developer/installation.md at main · vectorize-io/hindsight · GitHub",
+      "url": "https://github.com/vectorize-io/hindsight/blob/main/skills/hindsight-docs/references/developer/installation.md",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub - getzep/graphiti: Build Real-Time Knowledge Graphs for AI Agents · GitHub",
+      "url": "https://github.com/getzep/graphiti",
+      "batches": [
+        "12-memory-implementations",
+        "15-memory-records-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F17"
+      ]
+    },
+    {
+      "title": "hindsight/hindsight-docs/blog/2026-06-12-cursor-persistent-memory.md at main · vectorize-io/hindsight · GitHub",
+      "url": "https://github.com/vectorize-io/hindsight/blob/main/hindsight-docs/blog/2026-06-12-cursor-persistent-memory.md",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "hindsight/hindsight-integrations/codex/README.md at main · vectorize-io/hindsight · GitHub",
+      "url": "https://github.com/vectorize-io/hindsight/blob/main/hindsight-integrations/codex/README.md",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "mem0/docs/open-source/overview.mdx at main · mem0ai/mem0 · GitHub",
+      "url": "https://github.com/mem0ai/mem0/blob/main/docs/open-source/overview.mdx",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub - vectorize-io/hindsight: Hindsight: Agent Memory That Learns · GitHub",
+      "url": "https://github.com/vectorize-io/hindsight?via=ailibricom",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F14"
+      ]
+    },
+    {
+      "title": "hindsight/hindsight-docs/docs-integrations/opencode.md at main · vectorize-io/hindsight · GitHub",
+      "url": "https://github.com/vectorize-io/hindsight/blob/main/hindsight-docs/docs-integrations/opencode.md",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub - iggue/getzep-graphiti: Build Real-Time Knowledge Graphs for AI Agents · GitHub",
+      "url": "https://github.com/iggue/getzep-graphiti",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "vectorize-io · GitHub",
+      "url": "https://github.com/vectorize-io",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Enhanced Universal DDR  Memory Controller (uMCTL2) Databook",
+      "url": "https://github.com/jsvine/pdfplumber/files/8342262/Table_Example_ori.pdf",
+      "batches": [
+        "12-memory-implementations"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Architecture Decision Record",
+      "url": "https://martinfowler.com/bliki/ArchitectureDecisionRecord.html",
+      "batches": [
+        "13-hardware-evals-records",
+        "15-memory-records-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F20"
+      ]
+    },
+    {
+      "title": "Blocks | Letta Docs",
+      "url": "https://docs.letta.com/api/typescript/resources/agents/subresources/blocks",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity - METR",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/?facet=app&mode=light",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F57"
+      ]
+    },
+    {
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+      "url": "https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf",
+      "batches": [
+        "13-hardware-evals-records",
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Multi-turn conversations | Letta",
+      "url": "https://docs.letta.com/guides/development-tools/testing-evals/advanced/multi-turn-conversations",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Building Infrastructure Platforms",
+      "url": "https://martinfowler.com/articles/building-infrastructure-platform.html",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Quickstart | Letta Docs",
+      "url": "https://docs.letta.com/quickstart",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Scaling the Practice of Architecture, Conversationally",
+      "url": "https://martinfowler.com/articles/scaling-architecture-conversationally.html",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Attaching and detaching memory blocks | Letta Docs",
+      "url": "https://docs.letta.com/tutorials/attaching-detaching-blocks/",
+      "batches": [
+        "13-hardware-evals-records",
+        "15-memory-records-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Parallel execution with shared memory | Letta Docs",
+      "url": "https://docs.letta.com/guides/agents/multi-agent-parallel-execution/",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Client tools | Letta Docs",
+      "url": "https://docs.letta.com/guides/agents/tool-execution-client-side/",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Decentralizing the Practice of Architecture at Xapo Bank",
+      "url": "https://martinfowler.com/articles/xapo-architecture-experience.html",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Context Anchoring",
+      "url": "https://martinfowler.com/articles/reduce-friction-ai/context-anchoring.html",
+      "batches": [
+        "13-hardware-evals-records"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "[ext] Frontier Risk Report (February to March 2026)",
+      "url": "https://metr.org/risk-report-feb-mar-2026.pdf",
+      "batches": [
+        "13-hardware-evals-records",
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Agent Framework documentation | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Microsoft Agent Framework Overview | Microsoft Learn",
+      "url": "https://learn.microsoft.com/agent-framework/overview/agent-framework-overview?trk=article-ssr-frontend-pulse_little-text-block",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Agent concepts | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/concepts/agents",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "AutoGen to Microsoft Agent Framework Migration Guide | Microsoft Learn",
+      "url": "https://learn.microsoft.com/agent-framework/migration-guide/from-autogen",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Semantic Kernel Agent Architecture | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-architecture",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Información general sobre Microsoft Agent Framework | Microsoft Learn",
+      "url": "https://learn.microsoft.com/es-es/agent-framework/overview/",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Code with AI - Agent Development Kit (ADK)",
+      "url": "https://google.github.io/adk-docs/tutorials/coding-with-ai/",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Agent Runtime Code Execution tool for ADK - Agent Development Kit (ADK)",
+      "url": "https://google.github.io/adk-docs/tools/google-cloud/code-exec-agent-engine/",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Community Resources - Agent Development Kit (ADK)",
+      "url": "https://google.github.io/adk-docs/community/",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Omówienie platformy agentów Microsoft | Microsoft Learn",
+      "url": "https://learn.microsoft.com/pl-pl/agent-framework/overview/",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Freeplay observability for ADK - Agent Development Kit (ADK)",
+      "url": "https://google.github.io/adk-docs/integrations/freeplay/",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Uses of Package com.google.adk.agents (Google Agent Development Kit Maven Parent POM 0.2.1-SNAPSHOT API)",
+      "url": "https://google.github.io/adk-docs/api-reference/java/com/google/adk/agents/package-use.html",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "5 Gen AI: Agents",
+      "url": "https://learn.microsoft.com/de-at/azure/databricks/_extras/documents/reference-use-case-gen-ai-agent-for-azure.pdf",
+      "batches": [
+        "16-framework-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Durable Execution | Pydantic Docs",
+      "url": "https://ai.pydantic.dev/durable_execution/overview/",
+      "batches": [
+        "17-frameworks-routing-read",
+        "35-counterchecks"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Redirecting...",
+      "url": "https://google.github.io/adk-docs/agents/multi-agents/",
+      "batches": [
+        "17-frameworks-routing-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Flows - CrewAI",
+      "url": "https://docs.crewai.com/en/concepts/flows",
+      "batches": [
+        "17-frameworks-routing-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F74"
+      ]
+    },
+    {
+      "title": "Microsoft Agent Framework Overview | Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "batches": [
+        "17-frameworks-routing-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F33"
+      ]
+    },
+    {
+      "title": "GitHub - pgvector/pgvector: Open-source vector similarity search for Postgres · GitHub",
+      "url": "https://github.com/pgvector/pgvector",
+      "batches": [
+        "18-storage-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F21"
+      ]
+    },
+    {
+      "title": "Appropriate Uses For SQLite",
+      "url": "https://www.sqlite.org/whentouse.html",
+      "batches": [
+        "18-storage-read",
+        "19-memory-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F22"
+      ]
+    },
+    {
+      "title": "PostgreSQL: Documentation: 18: 13.3. Explicit Locking",
+      "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+      "batches": [
+        "18-storage-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F23"
+      ]
+    },
+    {
+      "title": "Transactional outbox pattern - AWS Prescriptive Guidance",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+      "batches": [
+        "18-storage-read",
+        "19-memory-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F24"
+      ]
+    },
+    {
+      "title": "Memory & dreaming | Letta Docs",
+      "url": "https://docs.letta.com/configuration/memory",
+      "batches": [
+        "18-storage-read",
+        "19-memory-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F18"
+      ]
+    },
+    {
+      "title": "[2504.19413] Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "url": "https://arxiv.org/abs/2504.19413",
+      "batches": [
+        "19-memory-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F25"
+      ]
+    },
+    {
+      "title": "Feature matrix · ggml-org/llama.cpp Wiki · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/wiki/Feature-matrix/288767490fe2d2f68d54425e12e8bd21b1d8f6fa",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/ggml/CMakeLists.txt at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/ggml/CMakeLists.txt",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/docs/ops.md at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/docs/ops.md",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/ggml/include/ggml-metal.h at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/ggml/include/ggml-metal.h",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/docs/build.md at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md?plain=1",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama.cpp/docs/build.md at master · ggml-org/llama.cpp · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Feature matrix · ggml-org/llama.cpp Wiki · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp/wiki/Feature-matrix/b1c6785367b8469e28f2ccab7cf14c2d81800fb8",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "config - vLLM",
+      "url": "https://docs.vllm.ai/en/latest/api/vllm/config/index.html",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub - ggml-org/llama.cpp at ai-galaxy · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp?ref=ai-galaxy",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F47"
+      ]
+    },
+    {
+      "title": "GitHub - Raudbjorn/ggml-llama.cpp: LLM inference in C/C++ · GitHub",
+      "url": "https://github.com/Raudbjorn/ggml-llama.cpp",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "config - vLLM",
+      "url": "https://docs.vllm.ai/en/stable/api/vllm/config/index.html",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "llama-install.sh/REQUIREMENTS.md at master · ggml-org/llama-install.sh · GitHub",
+      "url": "https://github.com/ggml-org/llama-install.sh/blob/master/REQUIREMENTS.md",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "vLLM",
+      "url": "https://docs.vllm.ai/_/downloads/en/v0.4.0.post1/pdf/",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "vLLM",
+      "url": "https://docs.vllm.ai/_/downloads/en/v0.5.0/pdf/",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "vLLM",
+      "url": "https://docs.vllm.ai/_/downloads/en/v0.5.2/pdf/",
+      "batches": [
+        "20-serving-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "hermes-agent/website/docs/user-guide/features/memory.md at main · NousResearch/hermes-agent · GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/memory.md",
+      "batches": [
+        "21-assistants",
+        "30-auth-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F36"
+      ]
+    },
+    {
+      "title": "hermes-agent/website/docs/guides/work-with-skills.md at main · NousResearch/hermes-agent · GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent/blob/main/website/docs/guides/work-with-skills.md",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "NousResearch-hermes-agent/website/docs/user-guide/features/overview.md at main · dqfront/NousResearch-hermes-agent · GitHub",
+      "url": "https://github.com/dqfront/NousResearch-hermes-agent/blob/main/website/docs/user-guide/features/overview.md",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Feature: Durable Feedback Routing — More Consistent Use of Memory, Skills, and Follow-Up Planning · Issue #3506 · NousResearch/hermes-agent · GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/3506",
+      "batches": [
+        "21-assistants",
+        "35-counterchecks"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F65"
+      ]
+    },
+    {
+      "title": "hermes/website/docs/index.md at main · hermes-agent-org/hermes · GitHub",
+      "url": "https://github.com/hermes-agent-org/hermes/blob/main/website/docs/index.md",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "hermes-agent/agent/learning_graph.py at main · NousResearch/hermes-agent · GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent/blob/main/agent/learning_graph.py",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "[Feature / Architecture Question]: Persistent Specialized Subagents with Private Skill Lifecycle · Issue #21303 · NousResearch/hermes-agent · GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/21303",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "NousResearch-hermes-agent/website/docs/reference/skills-catalog.md at main · sg-evals/NousResearch-hermes-agent · GitHub",
+      "url": "https://github.com/sg-evals/NousResearch-hermes-agent/blob/main/website/docs/reference/skills-catalog.md",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "feat(memory): Add lifecycle management and maintenance UX for built-in memory · Issue #78307 · NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/78307",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Feature: Post-Task Reflection & Missing Affordance Detection (inspired by Cognitive Workbench) · Issue #483 · NousResearch/hermes-agent · GitHub",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/483",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "hermes-agent-NousResearch/website/docs/user-guide/configuration.md at main · xgaisystems/hermes-agent-NousResearch · GitHub",
+      "url": "https://github.com/xgaisystems/hermes-agent-NousResearch/blob/main/website/docs/user-guide/configuration.md",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub - Mohamedhasbini/hermes: Self-improving AI agent: streaming tool-calling loop, persistent SQLite+FTS5 memory, and a skill library it writes and refines itself. Core-MVP reimplementation of NousResearch/hermes-agent. · GitHub",
+      "url": "https://github.com/Mohamedhasbini/hermes",
+      "batches": [
+        "21-assistants"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "30-Minute Quick Start - Dify Docs",
+      "url": "https://docs.dify.ai/en/guides/application-orchestrate/creating-an-application",
+      "batches": [
+        "22-automation",
+        "38-licensing-protocol-security"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Sharing | n8n Docs",
+      "url": "https://docs.n8n.io/workflows/sharing/",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "External storage for binary data | n8n Docs",
+      "url": "https://docs.n8n.io/hosting/scaling/external-storage/",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "レッスン 5：ワークフローの分岐点（分類と実行） - Dify Docs",
+      "url": "https://docs.dify.ai/ja/use-dify/tutorials/workflow-101/lesson-05",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Explore n8n Docs: Your Resource for Workflow Automation and Integrations | n8n Docs",
+      "url": "https://docs.n8n.io/",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Introduction - Dify Docs",
+      "url": "https://docs.dify.ai/ja-jp/getting-started/install-self-hosted/start-the-frontend-docker-container/getting-started/cloud?fallback=true",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Security audit | n8n Docs",
+      "url": "https://docs.n8n.io/hosting/securing/security-audit/",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "LangSmithの統合 - Dify Docs",
+      "url": "https://docs.dify.ai/ja-jp/guides/monitoring/integrate-external-ops-tools/integrate-langsmith",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Xata credentials | n8n Docs",
+      "url": "https://docs.n8n.io/integrations/builtin/credentials/xata/",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "集成 Opik - Dify Docs",
+      "url": "https://docs.dify.ai/versions/3-0-x/zh/user-guide/monitoring/integrate-external-ops-tools/integrate-opik",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "集成 W&B Weave - Dify Docs",
+      "url": "https://docs.dify.ai/versions/3-0-x/zh/user-guide/monitoring/integrate-external-ops-tools/integrate-weave",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "集成 LangSmith - Dify Docs",
+      "url": "https://docs.dify.ai/versions/3-0-x/zh/user-guide/monitoring/integrate-external-ops-tools/integrate-langsmith",
+      "batches": [
+        "22-automation"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "SDKs, CLI, and libraries - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/overview?ch=1&nis=6",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Browser and computer use with the SDK toolsets - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "SDKs, CLI, and libraries - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/cli-sdks-libraries/overview?course=conversation-design",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "API overview - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/api/overview",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Claude API skill - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/claude-api-skill",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Documentation - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/home?trk=keyword-landing-page-text",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Hosting your agent | Claude Cookbook",
+      "url": "https://platform.claude.com/cookbook/claude-agent-sdk-07-hosting-the-agent",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Guides to common use cases - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/about-claude/use-case-guides/overview?trk=article-ssr-frontend-pulse_little-text-block",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Intro to Claude - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/overview",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Define your agent - Claude Platform Docs",
+      "url": "https://platform.claude.com/docs/en/managed-agents/agent-setup",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "The site reliability agent | Claude Cookbook",
+      "url": "https://platform.claude.com/cookbook/claude-agent-sdk-03-the-site-reliability-agent",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "The one-liner research agent | Claude Cookbook",
+      "url": "https://platform.claude.com/cookbook/claude-agent-sdk-00-the-one-liner-research-agent",
+      "batches": [
+        "23-executors"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Anthropic at Google Cloud Next 2026 \\ Anthropic",
+      "url": "https://www.anthropic.com/events/anthropic-at-google-cloud-next-2026",
+      "batches": [
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "We are Changing our Developer Productivity Experiment Design - METR",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "batches": [
+        "24-evals",
+        "33-production-counterevidence-read",
+        "35-counterchecks"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F58"
+      ]
+    },
+    {
+      "title": "Frontier Risk Report (February to March 2026) - METR",
+      "url": "https://metr.org/blog/2026-05-19-frontier-risk-report/",
+      "batches": [
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity - METR",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "batches": [
+        "24-evals",
+        "34-evals-observability-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F57"
+      ]
+    },
+    {
+      "title": "How we built our multi-agent research system \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system?trk=article-ssr-frontend-pulse_little-text-block",
+      "batches": [
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F03"
+      ]
+    },
+    {
+      "title": "Lindy empowers teams to scale with AI Agents powered by Claude \\ Anthropic",
+      "url": "https://www.anthropic.com/customers/lindy",
+      "batches": [
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Eval awareness in Claude Opus 4.6’s BrowseComp performance \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/eval-awareness-browsecomp?trk=public_post_comment-text",
+      "batches": [
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Quantifying infrastructure noise in agentic coding evals \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+      "batches": [
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Claude Opus 4.5 System Card",
+      "url": "https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf",
+      "batches": [
+        "24-evals"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Optimization and Tuning - vLLM",
+      "url": "https://docs.vllm.ai/en/latest/configuration/optimization/",
+      "batches": [
+        "25-hardware-read",
+        "26-hardware-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F46"
+      ]
+    },
+    {
+      "title": "GitHub - ggml-org/llama.cpp: LLM inference in C/C++ · GitHub",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "batches": [
+        "25-hardware-read",
+        "26-hardware-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F47"
+      ]
+    },
+    {
+      "title": "GitHub - ml-explore/mlx-lm: Run LLMs with MLX · GitHub",
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "batches": [
+        "25-hardware-read",
+        "26-hardware-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F49"
+      ]
+    },
+    {
+      "title": "Welcome to SGLang - SGLang Documentation",
+      "url": "https://docs.sglang.ai/",
+      "batches": [
+        "25-hardware-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Welcome to SGLang - SGLang Documentation",
+      "url": "https://docs.sglang.io/",
+      "batches": [
+        "26-hardware-details"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F51"
+      ]
+    },
+    {
+      "title": "Agent SDK overview - Claude Code Docs",
+      "url": "https://platform.claude.com/docs/en/agent-sdk/overview",
+      "batches": [
+        "27-runtime-options-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Software Agent SDK - OpenHands Docs",
+      "url": "https://docs.openhands.dev/sdk",
+      "batches": [
+        "27-runtime-options-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F35"
+      ]
+    },
+    {
+      "title": "Gateway architecture - OpenClaw",
+      "url": "https://docs.openclaw.ai/concepts/architecture",
+      "batches": [
+        "27-runtime-options-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F37"
+      ]
+    },
+    {
+      "title": "Redirecting...",
+      "url": "https://adk.dev/agents/multi-agents/",
+      "batches": [
+        "27-runtime-options-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Radeon™ RX 6750 XT Graphics Card",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6750-xt.html",
+      "batches": [
+        "28-user-hardware-access",
+        "29-access-and-amd-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F52"
+      ]
+    },
+    {
+      "title": "Graphics Card Specifications",
+      "url": "https://www.amd.com/en/partner/about-partners/graphics-card-specifications.html",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "AMD Radeon™ VRAM Gives More Control Over Your Gaming Experience.",
+      "url": "https://www.amd.com/en/products/graphics/gaming/vram.html",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Hell is Us",
+      "url": "https://www.amd.com/en/gaming/featured-games/hell-is-us.html",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "AMD RADEON™ GRAPHICS FOR DESKTOPS",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/ryzen/amd-consumer-pocket-guide-ryzen-radeon-july-2024.pdf",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Integrating Sign in with ChatGPT in your Opensource App",
+      "url": "https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "AMD Radeon™ RX 6000 Graphics Cards",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series.html",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "System requirements for Windows — HIP SDK for Windows 7.2.0 documentation",
+      "url": "https://rocm.docs.amd.com/projects/install-on-windows/en/docs-7.2/reference/system-requirements.html",
+      "batches": [
+        "28-user-hardware-access",
+        "29-access-and-amd-read",
+        "30-auth-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F53"
+      ]
+    },
+    {
+      "title": "Quickstart – Sign in with ChatGPT | OpenAI Developers",
+      "url": "https://developers.openai.com/siwc/quickstart",
+      "batches": [
+        "28-user-hardware-access",
+        "29-access-and-amd-read",
+        "30-auth-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F56"
+      ]
+    },
+    {
+      "title": "Codex app-server – Sign in with ChatGPT | OpenAI Developers",
+      "url": "https://developers.openai.com/siwc/token-sharing-open-source/codex-app-server",
+      "batches": [
+        "28-user-hardware-access",
+        "30-auth-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Authentication – Plugins | OpenAI Developers",
+      "url": "https://developers.openai.com/plugins/build/auth",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Preview limitations – Sign in with ChatGPT | OpenAI Developers",
+      "url": "https://developers.openai.com/siwc/token-sharing-open-source/preview-limitations",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "AMD Radeon RX 6000 Series Graphics Cards",
+      "url": "https://www.amd.com/content/dam/amd/en/documents/partner-hub/radeon/amd-radeon-rx-6000-series-quick-reference-competitive.pdf",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Use ROCm™ on Radeon™ GPUs Documentation",
+      "url": "https://rocm.docs.amd.com/_/downloads/radeon-ryzen/en/docs-6.1.3/pdf/",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "HIP SDK for Windows",
+      "url": "https://rocm.docs.amd.com/_/downloads/install-on-windows/en/develop/pdf/",
+      "batches": [
+        "28-user-hardware-access"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Authentication | ChatGPT Learn",
+      "url": "https://developers.openai.com/codex/auth",
+      "batches": [
+        "29-access-and-amd-read",
+        "30-auth-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Codex SDK | ChatGPT Learn",
+      "url": "https://developers.openai.com/codex/sdk",
+      "batches": [
+        "29-access-and-amd-read",
+        "30-auth-evidence"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Agent SDK overview - Claude Code Docs",
+      "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "batches": [
+        "29-access-and-amd-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F34"
+      ]
+    },
+    {
+      "title": "GitHub - dbos-inc/dbos-transact-ts: Database-Backed Durable TypeScript Workflows · GitHub",
+      "url": "https://github.com/dbos-inc/dbos-transact-ts",
+      "batches": [
+        "31-license-check",
+        "38-licensing-protocol-security"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F70"
+      ]
+    },
+    {
+      "title": "litellm/enterprise/LICENSE.md at litellm_internal_staging · BerriAI/litellm · GitHub",
+      "url": "https://github.com/BerriAI/litellm/blob/litellm_internal_staging/enterprise/LICENSE.md",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub - mastra-ai/mastra: Mastra is the modern TypeScript framework for AI-powered applications and agents. · GitHub",
+      "url": "https://github.com/mastra-ai/mastra",
+      "batches": [
+        "31-license-check",
+        "38-licensing-protocol-security"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F69"
+      ]
+    },
+    {
+      "title": "dbos-transact-ts/package.json at main · dbos-inc/dbos-transact-ts · GitHub",
+      "url": "https://github.com/dbos-inc/dbos-transact-ts/blob/main/package.json",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "litellm-docs/docs/proxy/multi_region.md at main · BerriAI/litellm-docs · GitHub",
+      "url": "https://github.com/BerriAI/litellm-docs/blob/main/docs/proxy/multi_region.md",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub - langchain-ai/deepagents: The batteries-included agent harness. · GitHub",
+      "url": "https://github.com/langchain-ai/deepagents",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "DBOS, Inc. · GitHub",
+      "url": "https://github.com/dbos-inc",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "mastra-ai/LICENSE.md at main · alexkit/mastra-ai · GitHub",
+      "url": "https://github.com/alexkit/mastra-ai/blob/main/LICENSE.md",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "mastra/CONTRIBUTING.md at main · mastra-ai/mastra · GitHub",
+      "url": "https://github.com/mastra-ai/mastra/blob/main/CONTRIBUTING.md",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "BerriAI_litellm-docs/docs/enterprise.md at main · kurhula/BerriAI_litellm-docs · GitHub",
+      "url": "https://github.com/kurhula/BerriAI_litellm-docs/blob/main/docs/enterprise.md",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Clear license boundaries between MIT and Enterprise features · Issue #34241 · BerriAI/litellm · GitHub",
+      "url": "https://github.com/BerriAI/litellm/issues/34241",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "dbos-transact-ts/CONTRIBUTING.md at main · dbos-inc/dbos-transact-ts · GitHub",
+      "url": "https://github.com/dbos-inc/dbos-transact-ts/blob/main/CONTRIBUTING.md",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Customer agreements · GitHub",
+      "url": "https://github.com/customer-terms/github-enterprise-server-product-specific-terms",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub Reseller and Distribution Terms",
+      "url": "https://partner.github.com/assets/legal/reseller.and.distribution.terms_20210413_locked.pdf",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GITHUB INDIRECT CHANNEL PARTNER AGREEMENT",
+      "url": "https://partner.github.com/assets/channel-partner-agreement.pdf",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub and Government",
+      "url": "https://government.github.com/assets/img/govandgithub.pdf",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "GitHub Enterpriseは世界中で広く使",
+      "url": "https://resources.github.com/downloads/1811_GitHub_wp_part1.pdf",
+      "batches": [
+        "31-license-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "url": "https://arxiv.org/abs/2503.13657",
+      "batches": [
+        "32-protocols-and-production",
+        "33-production-counterevidence-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F68"
+      ]
+    },
+    {
+      "title": "Minions: Stripe’s one-shot, end-to-end coding agents—Part 2 | Stripe Dot Dev Blog",
+      "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+      "batches": [
+        "32-protocols-and-production",
+        "33-production-counterevidence-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F66"
+      ]
+    },
+    {
+      "title": "Scaling long-running autonomous coding · Cursor",
+      "url": "https://cursor.com/blog/scaling-agents?trk=article-ssr-frontend-pulse_little-text-block",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": [
+        "F67"
+      ]
+    },
+    {
+      "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2507.19457",
+      "batches": [
+        "32-protocols-and-production",
+        "33-production-counterevidence-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F60"
+      ]
+    },
+    {
+      "title": "Multi-Agent LLMs Fail to Explore Each Other",
+      "url": "https://arxiv.org/abs/2607.11250",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration",
+      "url": "https://arxiv.org/abs/2604.07821",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Towards self-driving codebases · Cursor",
+      "url": "https://prod.cursor.com/blog/self-driving-codebases",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Recommendations for long running agents - #5 by kevinn - Discussions - Cursor - Community Forum",
+      "url": "https://forum.cursor.com/t/recommendations-for-long-running-agents/168050/5",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Expanding our long-running agents research preview · Cursor",
+      "url": "https://cursor.com/blog/long-running-agents",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Long Running Agent(s)? - Discussions - Cursor - Community Forum",
+      "url": "https://forum.cursor.com/t/long-running-agent-s/157639",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Why Do Multi-Agent LLM Systems Fail? · ArXivSignals",
+      "url": "https://arxivsignals.io/papers/2503.13657",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "url": "https://www.znakschoola.ru/?_=%2Fpdf%2F2503.13657%23UE7DkG0PaBHZOakR54g1Wl8%3D",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "(PDF) Why Do Multi-Agent LLM Systems Fail?",
+      "url": "https://www.researchgate.net/publication/389947144_Why_Do_Multi-Agent_LLM_Systems_Fail",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Paper page - Why Do Multi-Agent LLM Systems Fail?",
+      "url": "https://huggingface.co/papers/2503.13657?trk=article-ssr-frontend-pulse_little-text-block",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Firetiger joins Cursor · Cursor",
+      "url": "https://cursor.com/blog/firetiger",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Faire doubles PR throughput with Cursor Cloud Agents · Cursor",
+      "url": "https://cursor.com/blog/faire",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Escalar la programación autónoma de larga duración · Cursor",
+      "url": "https://cursor.com/es/blog/scaling-agents",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "latency to the quantization and GEMM epilogue, per-token scaling thus proved to be the more effective scheme.",
+      "url": "https://cursor.com/resources/Composer2.pdf",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "In practice, our multi-agent failures were almost never the model - they were the handoffs. Does the MAST data match what you see?",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ulcleg/in_practice_our_multiagent_failures_were_almost/",
+      "batches": [
+        "32-protocols-and-production",
+        "35-counterchecks"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F64"
+      ]
+    },
+    {
+      "title": "Mert Cemri, Melissa Z Pan, Shuyi Yang, Lakshya A Agrawal, Bhavya Chopra, Rishabh Tiwari, Kurt Keutzer, Aditya Parameswaran, Dan Klein, Kannan Ramchandran, et al. 2025. Why do multi-agent llm systems fail? *arXiv preprint arXiv:2503.13657*.",
+      "url": "https://aclanthology.org/2025.findings-emnlp.1250.pdf",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "The multi-agent debate papers found 5 specific failure modes. Here's the guard for each, and what happens if you skip them.",
+      "url": "https://www.reddit.com/r/LLMDevs/comments/1uwree5/the_multiagent_debate_papers_found_5_specific/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Composer 2 Technical Report",
+      "url": "https://cursor.com/resources/Composer2.pdf?curius=526",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Parallel vs Sequential Agent Systems (Research links inside)",
+      "url": "https://www.reddit.com/r/claude/comments/1w7k9au/parallel_vs_sequential_agent_systems_research/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Parallel vs Sequential Agent Systems (Research links inside)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1w7kgzl/parallel_vs_sequential_agent_systems_research/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Multi-agent AI systems are mathematically incapable of matching centralized planning",
+      "url": "https://www.reddit.com/r/u_obliq_news/comments/1s8gaug/multiagent_ai_systems_are_mathematically/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Multi-agent system",
+      "url": "https://en.wikipedia.org/wiki/Multi-agent_system",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Parallel vs Sequential Agent Systems (Research links inside)",
+      "url": "https://www.reddit.com/r/codex/comments/1w7kgbb/parallel_vs_sequential_agent_systems_research/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "After 60+ sessions with a 7-agent system, the failure mode I kept hitting wasn't model quality — it was governance. Here's the draft spec I built.",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1u72i3l/after_60_sessions_with_a_7agent_system_the/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "url": "https://openreview.net/pdf/e5dfd95c87e815f4c3773cfb5e9ffc17220fd006.pdf",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Built and measured a fix for the \"wrong agent advice\" problem in multi-agent LLM systems — open source",
+      "url": "https://www.reddit.com/r/LLMDevs/comments/1sk8j0x/built_and_measured_a_fix_for_the_wrong_agent/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "10 Agent Papers You Should Read from March 2025",
+      "url": "https://www.reddit.com/r/LangChain/comments/1jq0dyi",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "10 Agent Papers You Should Read from March 2025",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1jq0f1q",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "The biggest mistake I see in multi-agent systems",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1rdmrfu/the_biggest_mistake_i_see_in_multiagent_systems/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "When multi-agent systems scale, memory becomes a distributed systems problem",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1rrlbva/when_multiagent_systems_scale_memory_becomes_a/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Why most agentic AI projects fail, and how to avoid being one of them",
+      "url": "https://www.techradar.com/pro/why-most-agentic-ai-projects-fail-and-how-to-avoid-being-one-of-them",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Why AI coding agents keep stalling before production and the governance controls that fix it",
+      "url": "https://www.techradar.com/pro/why-ai-coding-agents-keep-stalling-before-production-and-the-governance-controls-that-fix-it",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Why AI pilots fail when the technology works",
+      "url": "https://www.itpro.com/technology/artificial-intelligence/why-ai-pilots-fail-when-the-technology-works",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Inside the AI Village Where Top Chatbots Collaborate-and Compete",
+      "url": "https://time.com/7330795/ai-village-chatgpt-gemini-claude/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "The hidden cost of AI agents is memory",
+      "url": "https://www.techradar.com/pro/the-hidden-cost-of-ai-agents-is-memory",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": false,
+      "selected_ids": []
+    },
+    {
+      "title": "Seeing double - increasing trust in agentic AI",
+      "url": "https://www.techradar.com/pro/seeing-double-increasing-trust-in-agentic-ai",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Specification - Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/specification/latest",
+      "batches": [
+        "32-protocols-and-production",
+        "35-counterchecks"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Overview - A2A Protocol",
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "batches": [
+        "32-protocols-and-production",
+        "35-counterchecks"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F43"
+      ]
+    },
+    {
+      "title": "Git - git-worktree Documentation",
+      "url": "https://git-scm.com/docs/git-worktree",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F44"
+      ]
+    },
+    {
+      "title": "Docker Engine security | Docker Docs",
+      "url": "https://docs.docker.com/engine/security/",
+      "batches": [
+        "32-protocols-and-production"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F45"
+      ]
+    },
+    {
+      "title": "Scaling long-running autonomous coding · Cursor",
+      "url": "https://cursor.com/blog/scaling-agents",
+      "batches": [
+        "33-production-counterevidence-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F67"
+      ]
+    },
+    {
+      "title": "Moved: Generative AI semantic conventions | OpenTelemetry",
+      "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+      "batches": [
+        "34-evals-observability-read",
+        "40-final-source-clarity"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F62"
+      ]
+    },
+    {
+      "title": "Open Source AI Engineering Platform - Langfuse",
+      "url": "https://langfuse.com/docs",
+      "batches": [
+        "34-evals-observability-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F63"
+      ]
+    },
+    {
+      "title": "Workflows: multi-agent, multi-node applications - Agent Development Kit (ADK)",
+      "url": "https://adk.dev/workflows/",
+      "batches": [
+        "34-evals-observability-read"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F32"
+      ]
+    },
+    {
+      "title": "[2604.02460] Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets",
+      "url": "https://arxiv.org/abs/2604.02460",
+      "batches": [
+        "35-counterchecks",
+        "37-methods-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F61"
+      ]
+    },
+    {
+      "title": "Towards a Science of Scaling Agent Systems",
+      "url": "https://arxiv.org/html/2512.08296v3",
+      "batches": [
+        "36-papers-fulltext",
+        "37-methods-check",
+        "41-final-verifications"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F02"
+      ]
+    },
+    {
+      "title": "LongMemEval: Benchmarking Chat Assist-ants on Long-Term Interactive Memory",
+      "url": "https://arxiv.org/html/2410.10813v2",
+      "batches": [
+        "36-papers-fulltext",
+        "37-methods-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F11"
+      ]
+    },
+    {
+      "title": "Why Do Multi-Agent LLM Systems Fail?",
+      "url": "https://arxiv.org/html/2503.13657v3",
+      "batches": [
+        "36-papers-fulltext",
+        "37-methods-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F68"
+      ]
+    },
+    {
+      "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      "url": "https://arxiv.org/html/2504.19413v1",
+      "batches": [
+        "36-papers-fulltext",
+        "37-methods-check"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F25"
+      ]
+    },
+    {
+      "title": "litellm/LICENSE at main · BerriAI/litellm · GitHub",
+      "url": "https://github.com/BerriAI/litellm/blob/main/LICENSE",
+      "batches": [
+        "38-licensing-protocol-security",
+        "41-final-verifications"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F71"
+      ]
+    },
+    {
+      "title": "Security Best Practices - Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/basic/security_best_practices",
+      "batches": [
+        "38-licensing-protocol-security"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    },
+    {
+      "title": "Introduction to Haystack | Haystack Documentation",
+      "url": "https://docs.haystack.deepset.ai/docs/intro",
+      "batches": [
+        "39-retrieval-map"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F76"
+      ]
+    },
+    {
+      "title": "LlamaIndex Framework, by the makers of LlamaParse | Developer Documentation",
+      "url": "https://developers.llamaindex.ai/python/framework/",
+      "batches": [
+        "39-retrieval-map",
+        "40-final-source-clarity",
+        "41-final-verifications"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F77"
+      ]
+    },
+    {
+      "title": "Overview - Qdrant",
+      "url": "https://qdrant.tech/documentation/overview/",
+      "batches": [
+        "39-retrieval-map",
+        "40-final-source-clarity"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": [
+        "F78"
+      ]
+    },
+    {
+      "title": "GitHub - open-telemetry/semantic-conventions-genai · GitHub",
+      "url": "https://github.com/open-telemetry/semantic-conventions-genai",
+      "batches": [
+        "41-final-verifications"
+      ],
+      "accessed_on": "2026-10-17",
+      "page_opened": true,
+      "selected_ids": []
+    }
+  ]
+}

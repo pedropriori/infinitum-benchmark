@@ -21,6 +21,8 @@
 
 > **33 projects. 11 categories. Opinionated curation.** Contains no original code — all repos are forks/clones for analysis. See [Local mirror](#-local-mirror) to reproduce the bench.
 
+> **Infinitum agent architecture research — [start with the reading and decision guide (Portuguese)](_bench/arquitetura-agentes/README.md).** Includes the October 17 comparison, its evidence, and earlier Core research, with a clear reading order.
+
 ---
 
 ## Contents

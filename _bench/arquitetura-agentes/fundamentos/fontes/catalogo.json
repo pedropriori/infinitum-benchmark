@@ -1,0 +1,709 @@
+{
+  "title": "Fontes selecionadas da pesquisa de arquitetura de agentes",
+  "accessed_on": "2026-10-17",
+  "count": 78,
+  "sources": [
+    {
+      "id": "F01",
+      "title": "Anthropic — Building effective agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Workflows, roteamento, paralelismo e agentes são padrões distintos / O texto reconhece evolução posterior do ferramental",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F02",
+      "title": "Kim et al. — Scaling Agent Systems v3",
+      "url": "https://arxiv.org/abs/2512.08296v3",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Estrutura da tarefa altera o resultado da coordenação / Benchmarks e modelos delimitados; não transportar os percentuais",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F03",
+      "title": "Anthropic — Multi-agent research",
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Delegação precisa, pesquisa em paralelo, custos e dificuldades / Avaliação interna e interesse do fornecedor",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F04",
+      "title": "Anthropic — Effective harnesses",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Progresso explícito e incrementos verificáveis entre sessões / Caso de desenvolvimento de aplicação",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F05",
+      "title": "Anthropic — Context engineering",
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Contexto seletivo, consulta sob demanda e ferramentas claras / Orientação técnica; exige avaliação por tarefa",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F06",
+      "title": "OpenAI — Agents",
+      "url": "https://developers.openai.com/api/docs/guides/agents",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Distinção entre API gerenciada, SDK e Responses / Contrato documentado; acesso real não verificado nesta conta",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F07",
+      "title": "OpenAI — Agents API Architecture",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/architecture",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Harness, ambiente e servidor da aplicação / Não é arquitetura completa do negócio",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F08",
+      "title": "Anthropic — Scaling Managed Agents",
+      "url": "https://www.anthropic.com/engineering/managed-agents",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Desacoplamento de sessão, harness e sandbox / Relato do construtor",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F09",
+      "title": "Karpathy — autoresearch",
+      "url": "https://github.com/karpathy/autoresearch",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Experimentos delimitados por tempo, arquivo e métrica / Exemplo de treinamento; não generalizar autonomia empresarial",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F10",
+      "title": "OpenAI — Codex as a platform",
+      "url": "https://developers.openai.com/blog/codex-as-a-platform",
+      "accessed_on": "2026-10-17",
+      "notes_file": "01-fundamentos.md",
+      "reading_note": "Alternativas exec, SDK e app-server / Recursos dependem da superfície e versão",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F11",
+      "title": "Wu et al. — LongMemEval",
+      "url": "https://arxiv.org/abs/2410.10813",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Benchmark de memória entre sessões; orienta dimensões de avaliação, não autonomia operacional",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F12",
+      "title": "Snap Research — LoCoMo",
+      "url": "https://github.com/snap-research/locomo",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Dataset e código dos autores; é preciso preservar protocolo e categorias para comparar resultados",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F13",
+      "title": "Latimer et al. — Hindsight",
+      "url": "https://aclanthology.org/2026.acl-demo.27/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Memória estruturada e resultados relatados pelos autores; não reproduzidos nesta pesquisa",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F14",
+      "title": "Vectorize — Hindsight",
+      "url": "https://github.com/vectorize-io/hindsight",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Implementação e MIT declarada; marketing de liderança não equivale a comparação independente",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F15",
+      "title": "Mem0 — repositório",
+      "url": "https://github.com/mem0ai/mem0",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Biblioteca/serviço e Apache 2.0 declarada; requer extração e modelos configurados",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F16",
+      "title": "Rasmussen et al. — Zep",
+      "url": "https://arxiv.org/abs/2501.13956",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Memória em grafo temporal; avaliação dos autores e baselines da época",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F17",
+      "title": "Zep — Graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Biblioteca de grafo, Apache 2.0; distinta dos termos do produto hospedado",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F18",
+      "title": "Letta — Memory & dreaming",
+      "url": "https://docs.letta.com/configuration/memory",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "MemFS apoiado em Git e consolidação em segundo plano; documentação atual difere de tutoriais antigos",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F19",
+      "title": "OpenAI — Reliable agents, memory and compaction",
+      "url": "https://developers.openai.com/cookbook/examples/agents_sdk/building_reliable_agents_memory_compaction",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Exemplo de investigação sintética; distingue continuidade, lições e artefato revisado",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F20",
+      "title": "Martin Fowler — Architecture Decision Record",
+      "url": "https://martinfowler.com/bliki/ArchitectureDecisionRecord.html",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Forma e valor de registros de decisão; não prescreve o lifecycle de uma plataforma de agentes",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F21",
+      "title": "pgvector — repositório",
+      "url": "https://github.com/pgvector/pgvector",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Busca vetorial no PostgreSQL e combinação com texto; não é serviço completo de memória",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F22",
+      "title": "SQLite — Appropriate Uses",
+      "url": "https://www.sqlite.org/whentouse.html",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Aplicação local e limites de escrita/rede; não significa inadequação a todo servidor",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F23",
+      "title": "PostgreSQL — Explicit Locking",
+      "url": "https://www.postgresql.org/docs/current/explicit-locking.html",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Primitivas de locking; a correção do protocolo de trabalho é da aplicação",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F24",
+      "title": "AWS — Transactional outbox",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Consistência entre alteração e evento, com consumidores idempotentes; não torna qualquer efeito externo exatamente uma vez",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F25",
+      "title": "Chhikara et al. — Mem0",
+      "url": "https://arxiv.org/abs/2504.19413",
+      "accessed_on": "2026-10-17",
+      "notes_file": "02-memoria-e-dados.md",
+      "reading_note": "Extração/consolidação e avaliação LoCoMo; métricas não intercambiáveis com outros papers",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F26",
+      "title": "LangGraph — Persistence",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Checkpointers de thread e stores entre threads; backend em RAM não é persistência de produção.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F27",
+      "title": "Deep Agents — Overview",
+      "url": "https://docs.langchain.com/oss/javascript/deepagents/overview",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Harness com filesystem, contexto e delegação; capacidades anunciadas ainda exigem validação no workload.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F28",
+      "title": "Mastra — Workflows",
+      "url": "https://mastra.ai/docs/workflows/overview",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Workflows TypeScript e estado; verificar suspend/resume, storage e versões antes de depender da retomada.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F29",
+      "title": "DBOS — Workflows",
+      "url": "https://docs.dbos.dev/typescript/tutorials/workflow-tutorial",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Steps duráveis, IDs e determinismo; efeitos externos exigem desenho próprio de idempotência.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F30",
+      "title": "Temporal — Durable AI",
+      "url": "https://docs.temporal.io/ai",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Recuperação, filas e esperas duráveis; mais infraestrutura não garante qualidade do agente.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F31",
+      "title": "Pydantic AI — Durable Execution",
+      "url": "https://pydantic.dev/docs/ai/capabilities/durable_execution/overview/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Integrações de execução durável; tipagem e persistência são responsabilidades diferentes da correção semântica.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F32",
+      "title": "Google ADK — Workflows",
+      "url": "https://adk.dev/workflows/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Composição de aplicações com agentes e nós; confirmar diferenças entre linguagens.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F33",
+      "title": "Microsoft Agent Framework — Overview",
+      "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Agentes e workflows atuais; documentação apresenta sucessão de AutoGen e Semantic Kernel.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F34",
+      "title": "Claude Agent SDK — Overview",
+      "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Harness como biblioteca e limites de autenticação para produtos de terceiros.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F35",
+      "title": "OpenHands — Software Agent SDK",
+      "url": "https://docs.openhands.dev/sdk",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "SDK e servidor para agentes de software; desempenho anunciado não foi reproduzido.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F36",
+      "title": "Hermes — Persistent Memory",
+      "url": "https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/memory.md",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Memória compacta, busca de sessões e separação de perfis; não usar dois escritores no mesmo home.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F37",
+      "title": "OpenClaw — Gateway Architecture",
+      "url": "https://docs.openclaw.ai/concepts/architecture",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Arquitetura de gateway e sessões; encaixe em assistente não prova adequação a controle de negócios.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F38",
+      "title": "n8n — Queue Mode",
+      "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode.md",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Modo com workers e fila; avaliar recursos e licença da implantação escolhida.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F39",
+      "title": "Dify — Quick Start",
+      "url": "https://docs.dify.ai/en/quick-start",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Aplicações e workflows visuais; tutorial não é avaliação de falha, retomada ou escala.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F40",
+      "title": "LiteLLM — Routing",
+      "url": "https://docs.litellm.ai/docs/routing",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Rotas, deployments e fallbacks; não transfere sozinho estado de tarefa nem desfaz efeitos.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F41",
+      "title": "AI SDK — Providers and Models",
+      "url": "https://ai-sdk.dev/docs/foundations/providers-and-models",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Interface comum de modelos; capacidades e semântica continuam variando.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F42",
+      "title": "MCP — Specification 2026-07-28",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Protocolo de ferramentas e recursos; não substitui estado, autorização de negócio ou scheduler.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F43",
+      "title": "A2A — Specification",
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Interação entre agentes com tarefas, status e artefatos; custos de interoperabilidade precisam se justificar.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F44",
+      "title": "Git — git-worktree",
+      "url": "https://git-scm.com/docs/git-worktree",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Checkouts separados compartilham o repositório; não isolam serviços externos.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F45",
+      "title": "Docker — Engine Security",
+      "url": "https://docs.docker.com/engine/security/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Isolamento e riscos do daemon/montagens; containers não equivalem a fronteira absoluta.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F46",
+      "title": "vLLM — Optimization and Tuning",
+      "url": "https://docs.vllm.ai/en/latest/configuration/optimization/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "KV cache, preempção, prefill e paralelismo têm trade-offs de throughput e latência.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F47",
+      "title": "llama.cpp — Repository",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Inferência em vários backends; suporte genérico não certifica uma placa/driver específicos.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F48",
+      "title": "llama.cpp — Server",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Servidor, slots e batching; capacidade deve ser medida por modelo/contexto.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F49",
+      "title": "MLX-LM — Repository",
+      "url": "https://github.com/ml-explore/mlx-lm",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Modelos e cache no ecossistema MLX; pressão da memória compartilhada continua relevante.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F50",
+      "title": "Hugging Face — Model Memory Estimator",
+      "url": "https://huggingface.co/docs/accelerate/usage_guides/model_size_estimator",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Estimativa de pesos não cobre toda inferência; não adotar overhead fixo para qualquer workload.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F51",
+      "title": "SGLang — Overview",
+      "url": "https://docs.sglang.io/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Serving e prefix caching; alegações de escala são do próprio projeto.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F52",
+      "title": "AMD — RX 6750 XT",
+      "url": "https://www.amd.com/en/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6750-xt.html",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Especificação da placa, incluindo 12 GB; não é benchmark de agentes.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F53",
+      "title": "AMD — HIP Windows 7.2 Requirements",
+      "url": "https://rocm.docs.amd.com/projects/install-on-windows/en/docs-7.2/reference/system-requirements.html",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Matriz específica sem suporte para RX 6750 XT; não extrapolar para todos os backends.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F54",
+      "title": "OpenAI — Authentication",
+      "url": "https://learn.chatgpt.com/docs/auth",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Distingue assinatura e API; guia recomenda API key para workflows programáticos como CI.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F55",
+      "title": "OpenAI — Codex SDK",
+      "url": "https://learn.chatgpt.com/docs/codex-sdk",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Controle programático e app-server; integração antiga codex mcp-server foi removida na documentação atual.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F56",
+      "title": "OpenAI — Sign in with ChatGPT",
+      "url": "https://developers.openai.com/siwc/quickstart",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Uso elegível de plano tem fluxo, registro e escopos; elegibilidade da conta/aplicação não foi testada.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F57",
+      "title": "METR — Developer Productivity 2025",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "RCT antigo e específico; não prova o efeito de ferramentas atuais em qualquer desenvolvedor.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F58",
+      "title": "METR — Experiment Design Update 2026",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Discute resultados novos e viés de seleção; magnitude do ganho permanece incerta.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F59",
+      "title": "Anthropic — Demystifying Evals",
+      "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Distingue tentativas, graders, transcritos e estado final do ambiente.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F60",
+      "title": "GEPA — Reflective Prompt Evolution",
+      "url": "https://arxiv.org/abs/2507.19457",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Otimização de prompts com avaliação; resumo consultado, não tratado como garantia universal.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F61",
+      "title": "Tran e Kiela — Equal Thinking Token Budgets",
+      "url": "https://arxiv.org/abs/2604.02460",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Estudo de multi-hop com orçamento equiparado; não mede todos os trabalhos e vantagens de paralelismo.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F62",
+      "title": "OpenTelemetry — GenAI Semantic Conventions",
+      "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Convenções de telemetria; URL abriu página de mudança, não foi auditado schema atual de cada atributo.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F63",
+      "title": "Langfuse — Documentation",
+      "url": "https://langfuse.com/docs",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Plataforma de traces e avaliação; recursos/edições precisam ser confirmados antes de adoção.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F64",
+      "title": "Reddit — Multi-agent handoffs",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ulcleg/in_practice_our_multiagent_failures_were_almost/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Relato comunitário sobre handoffs; não usado para estimar frequência ou provar causalidade.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F65",
+      "title": "Hermes — Issue 3506, Feedback Routing",
+      "url": "https://github.com/NousResearch/hermes-agent/issues/3506",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Solicitação de melhoria sobre persistência consistente de feedback; issue não prova estado atual do produto.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F66",
+      "title": "Stripe — Minions Part 2",
+      "url": "https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents-part-2",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Workflows misturam nós determinísticos e agentes; relato do próprio operador em infraestrutura particular.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F67",
+      "title": "Cursor — Scaling Agents",
+      "url": "https://cursor.com/blog/scaling-agents",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Experimento com planners/workers e limites admitidos; volume de código não equivale a qualidade aceita.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F68",
+      "title": "MAST — Why Multi-Agent Systems Fail",
+      "url": "https://arxiv.org/abs/2503.13657",
+      "accessed_on": "2026-10-17",
+      "notes_file": "04-hardware-e-avaliacao.md",
+      "reading_note": "Taxonomia de falhas de sistemas; frequências do dataset não são probabilidades universais.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F69",
+      "title": "Mastra — Repository Licensing",
+      "url": "https://github.com/mastra-ai/mastra",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Núcleo Apache 2.0 e diretórios ee sob termos próprios; não chamar toda a oferta de Apache.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F70",
+      "title": "DBOS TypeScript — Repository",
+      "url": "https://github.com/dbos-inc/dbos-transact-ts",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Repositório declara MIT; hospedagem/serviços têm termos separados.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F71",
+      "title": "LiteLLM — License",
+      "url": "https://github.com/BerriAI/litellm/blob/main/LICENSE",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Licença deve ser lida com exceções enterprise e dependências; não presumir que tudo é gratuito.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F72",
+      "title": "MCP — Tool Annotations",
+      "url": "https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Annotations são hints; aplicação precisa aplicar as garantias na fronteira real.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F73",
+      "title": "MCP — Security Best Practices",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Autorização e fronteiras de confiança; não conceder acesso pela descrição de uma tool.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F74",
+      "title": "CrewAI — Flows",
+      "url": "https://docs.crewai.com/en/concepts/flows",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Composição de flows com estado; conferir contrato da versão instalada.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F75",
+      "title": "DBOS — Upgrading Workflow Code",
+      "url": "https://docs.dbos.dev/typescript/tutorials/upgrading-workflows",
+      "accessed_on": "2026-10-17",
+      "notes_file": "03-execucao-e-portabilidade.md",
+      "reading_note": "Mudanças de etapas exigem patching ou versionamento para não quebrar replay.",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F76",
+      "title": "Haystack — Introduction",
+      "url": "https://docs.haystack.deepset.ai/docs/intro",
+      "accessed_on": "2026-10-17",
+      "notes_file": "06-busca-documental.md",
+      "reading_note": "Framework para agentes, pipelines e recuperação; descrição de produto não prova adequação ao seu acervo",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F77",
+      "title": "LlamaIndex — Framework",
+      "url": "https://developers.llamaindex.ai/python/framework/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "06-busca-documental.md",
+      "reading_note": "Framework e catálogo de componentes sobre dados; leitura de orientação, sem comparar retrievers experimentalmente",
+      "validation": "documental; sem reproducao operacional"
+    },
+    {
+      "id": "F78",
+      "title": "Qdrant — Overview",
+      "url": "https://qdrant.tech/documentation/overview/",
+      "accessed_on": "2026-10-17",
+      "notes_file": "06-busca-documental.md",
+      "reading_note": "Recuperação com vetores, metadados e busca híbrida; não substitui lifecycle de tarefas/decisões",
+      "validation": "documental; sem reproducao operacional"
+    }
+  ]
+}
