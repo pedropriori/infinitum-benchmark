@@ -1,198 +1,165 @@
-# Próximos passos: autonomia, ingestão e memória
+# Próximos passos: ingestão, memória e autonomia
 
-**Recomendação:** usar o fluxo de uma referência real até uma folha de copy revisável para provar a ligação entre captura, conhecimento, retomada e execução. Primeiro estabilizar a ingestão e a passagem entre sessões; depois conectar um canal e ampliar a autonomia. A edição audiovisual completa fica como expansão, com contrato próprio.
+**Recomendação atual: corrigir o extrator, entregar uma referência analisada de ponta a ponta e provar que outra sessão consegue continuar o trabalho. Depois conectar um canal móvel e automatizar a execução validada.** Core permanece autoridade de trabalho e autorização; Behmerli guarda conhecimento; executores continuam substituíveis.
 
-Pesquisa de 17/10/2026 · «Confrontar próximos passos de agentes com backlog e jornada de reels» (c99e6d95). Este documento é aconselhamento e retrato das consultas desta data, não fila operacional. Status e próximas ações continuam no Core. Nenhuma prioridade, dependência ou decisão de adoção foi alterada.
+Atualizado em **18/10/2026**, retomando «Definir próximos passos do harness» (conversa `01a14bb0`, sessão `12013c4b`). Revisão: «Definir sequência verificável para ingestão, memória e autonomia» (e397dbbb). O caminho original deste documento foi mantido para preservar links; a recomendação vigente está em cima e o histórico no final.
 
-## 1. O que a conversa anterior deixou
+**[FATO]** Há base suficiente para escolher a próxima correção e preparar o ensaio. Ainda não há verificação de ponta a ponta para prometer confiabilidade geral, recuperação automática ou processamento com o PC desligado.
 
-**[FATO — Core]** A sessão `4931e9b1`, conversa Codex `01a14b5f`, encerrou com `outcome=done`, sem perguntas abertas. Sua única task, «Criar navegador visual da pesquisa de arquitetura de agentes» (09376d82), está `done`. O estado da sessão ainda aparece como aberta; isso não torna a task uma implementação pendente. Não havia task dela em andamento para assumir.
+## 1. O que está confirmado agora
 
-A entrega foi o navegador local do acervo, com mapa, comparação, busca e leitura integral; o outcome aponta o commit `d5c2ddc` e a [verificação do navegador](navegador/VERIFICACAO.md). Não foi adoção de runtime ou implementação da arquitetura pesquisada.
-
-O aconselhamento anterior está na [comparação de arquitetura, especialmente §§8–10](comparacao/comparacao-arquitetura-agentes.md#9-caminho-de-implementação):
-
-1. Aproveitar Core, Behmerli, skills e ferramentas existentes; começar pelo executor disponível.
-2. Tornar uma entrega portátil: entradas identificadas, resultado verificável, revisão e retomada por outra sessão.
-3. Comparar executores sobre as mesmas entradas e corrigir a falha de contexto observada.
-4. Automatizar um fluxo delimitado que já passou pela execução assistida e por um ensaio de interrupção.
-
-**[FATO — decisão vigente]** «Validar o control plane com piloto assistido de execução e evidência antes de adotar runtime persistente» (7ebfa39d) continua `decided`. A decisão preserva Core para trabalho e governança, e o runtime para execução. Ela exige escolher trabalho e unidade de aceite e não autoriza migration, instalação ou custo recorrente por consequência.
-
-**[INFERÊNCIA]** O exemplo do reels oferece um caso mais concreto para aplicar essa direção. Ele justifica priorizar uma jornada; não comprova que algum framework ou banco de memória seja necessário.
-
-## 2. O que sabemos e o que ainda é hipótese
-
-| Frente | Evidência consultada agora | Limite e consequência |
+| Evidência de 18/10 | O que demonstra | Limite |
 |---|---|---|
-| Ingestão | A skill `infinitum-watch` já descreve extração, original, evidências, página no destino v5 e registro opcional no Mantic. «Piloto ingest 1» (0c518ee9) e «Gerar o índice da wiki» (bec63223) estão concluídas no Core. | Procedimento e pilotos anteriores não provam extração confiável para todo link atual ou utilidade editorial aceita. |
-| Download no Windows | A task «Fazer o extract_content.py baixar vídeo no Windows sem o executável yt-dlp» (71e8fa09) está aberta. O código local de `_download_video` ainda monta o comando começando por `yt-dlp`. | Confirma que a adaptação proposta não está nesse trecho. A falha precisa ser reproduzida no ambiente atual antes de corrigir; não rodei download. |
-| Confiança na wiki | «Rodar o experimento de 14 dias da wiki» (4b8c899e) permanece `in_progress`, com próxima ação dizendo que está pausado por pilotos, incluindo os dois já concluídos. | O registro requer conciliação; não significa que todos os critérios do experimento foram atendidos. Lint não prova que Pedro encontra e reutiliza o conteúdo. |
-| Pendência editorial | «Pedro: refazer as 19 fontes e os 10 frameworks ou só os que valem» (006d6f9f) permanece humana/aberta, embora a próxima ação registre uma escolha do Pedro em 05/10. | Há diferença entre decisão registrada e execução/fechamento. Não se deve pedir a mesma decisão outra vez sem verificar o residual. |
-| Evidência | `assertTaskDone`, em `systems/infinitum-core/mcp/src/harness/validate.ts`, exige outcome e reconhece padrões de ponteiro. «Exigir evidência verificável no done: commit que existe» (606d1bb1) está aberta. | O trecho não resolve existência do commit nem conteúdo/qualidade da entrega. Mesmo um commit existente não prova aceite. |
-| Discord | «Bot do Discord no Echo: ler o #inbox na triagem e rota de Interactions» (9ff26e1b) está aberta. A MEMORY-SPEC §12 prevê leitura periódica do inbox e comandos por HTTP. | Esse escopo captura mensagens; sozinho não executa extração, autópsia e geração. A leitura diária também não entrega a expectativa de processamento imediato. |
-| Fluxo Mantic | Há tasks distintas para captura, autópsias, blueprints, voz, revisão e resultados. | Parte espera contrato, outras implementações ou revisão humana. Existência de backlog não comprova integração operacional. |
-| Execução autônoma | Core fornece claim, checkpoint e estado. A pesquisa anterior não demonstrou dispatcher, recuperação e cancelamento global operacionais. | Não testei workers ou deploy nesta retomada. Claim não é trava que impeça qualquer escritor concorrente. |
+| Sessão `12013c4b`: outcome `done`, sem perguntas abertas; tocou apenas «Confrontar próximos passos de agentes com backlog e jornada de reels» (c99e6d95), também `done`. | Nenhuma task daquela sessão em andamento para assumir. | Sessão com `state=aberta` não significa task em execução. |
+| `_download_video` do extrator instalado ainda usa `cmd = ["yt-dlp", ...]`. O módulo Python existe; o executável não está no PATH. | A incompatibilidade registrada continua no código e no ambiente. | Não mede todos os caminhos de extração. |
+| Probe sem rede: `python -m yt_dlp --version` retorna código 0, versão `2026.08.19`; subprocesso com `yt-dlp --version` gera `FileNotFoundError`, WinError 2. | Reproduz a falha de inicialização e confirma alternativa disponível. | Não é download, transcrição nem extração de frames. |
+| `assertTaskDone` usa `hasEvidence`, baseado em padrões de texto. | A função exige ponteiro, sem conferir existência/qualidade do artefato. | Não audita todos os caminhos de escrita do Core. |
+| Echo faz upload R2 antes do INSERT Core; o caminho usa UUID aleatório e não apresenta chave de idempotência nessa operação. | Há fronteira de recuperação/deduplicação a tratar antes de retries automáticos. | Não comprova perda ou duplicação em produção. |
+| A task Discord exige captura no Core e reação/comando. | Existe escopo para uma porta de entrada. | Não inclui, por si, despacho imediato e análise completa. |
+| O piloto E1/P1 continua aberto com gatilhos explícitos e proposta de schema. | A evolução do contrato de execução está prevista e condicionada. | Não autoriza migration nem dispensa pré-requisitos. |
 
-**[RELATO DE PEDRO]** Há pouca confiança na ingestão, perdas percebidas de memória, troca de contexto estranha e supervisão excessiva das tasks. O relato define o problema a investigar; não atribui sozinho a causa a modelo, busca, pipeline ou organização.
+**[INFERÊNCIA]** As dores atravessam três fronteiras: obter material fiel; recuperar o contexto certo; executar e comprovar o resultado. Instalar um coordenador ou memória especializada não resolve automaticamente as três.
 
-**[INFERÊNCIA]** O gargalo central parece ser a continuidade verificável entre peças já existentes. As tasks também misturam trabalho executável, portas condicionais, conteúdo legado e pendências de aceite. Isso dificulta delegar apenas olhando prioridade ou status.
+**[ABERTO]** Falta diagnóstico causal de cada esquecimento: dado nunca salvo, busca falha, registro desatualizado, contexto não carregado e informação ignorada são problemas diferentes.
 
-## 3. A primeira jornada que eu implementaria
+## 2. As três opções reais
 
-**[RECOMENDAÇÃO]** O primeiro resultado útil é: enviar uma referência com intenção de modelar e receber uma folha de copy com análise persuasiva e evidência do que foi observado. A criação na sua voz entra na expansão seguinte; edição e métricas ampliam o mesmo fluxo depois.
+Avaliação de encaixe e manutenção abaixo é **[RECOMENDAÇÃO/INFERÊNCIA]**, não benchmark de produtividade. Custo total inclui integração, operação, inferência e atenção de Pedro. Preços e acesso programático não foram comprovados nesta revisão.
+
+| Caminho | Ganho | Custo e limite | Julgamento |
+|---|---|---|---|
+| **A. Evoluir Core + Behmerli + skills + executores oficiais** | Corrigir defeito reproduzido, medir entrega e transportar artefatos entre sessões; integração programática pequena depois. | Retomada inicial assistida; não oferece 24/7 por existir. | **Escolher agora:** menor mudança estrutural para uma entrega real e evidência útil. |
+| **B. Adicionar já execução durável** | DBOS ou outro motor pode persistir etapas e recuperar execução após reinício. | Backend, versionamento e reconciliação de efeitos; não melhora fidelidade ou julgamento editorial. | **Primeiro teste quando recuperação automática for requisito demonstrado.** |
+| **C. Migrar para plataforma de agentes/framework amplo** | Grafo, infraestrutura gerenciada ou ferramentas integradas, conforme produto. | Integração de autorização, exportação, custo e aceite permanece; risco de duplicar estado. | **Condicional:** precisa superar A no mesmo trabalho ou atender requisito bloqueador de disponibilidade. |
+
+A opção A respeita a decisão vigente «Validar o control plane com piloto assistido de execução e evidência antes de adotar runtime persistente» (7ebfa39d), relida no MCP. Não é uma nova decisão de adoção.
+
+## 3. Escolhas concretas por camada
+
+Todas as escolhas desta tabela são **[RECOMENDAÇÃO]**.
+
+| Camada | Escolha inicial | Alternativa e gatilho |
+|---|---|---|
+| Trabalho/autorização | Core existente, task e checkpoint por conversa. | Sem substituição proposta; medir lacuna antes de redesenhar. |
+| Executor | Codex assistido; depois `codex exec` para unidade delimitada. | Claude Code/Agent SDK no mesmo fixture se reduzir revisão ou melhorar qualidade aceita. |
+| Integração | Contrato pequeno de entrada/resultado, reaproveitando a harness. | Codex SDK quando facilitar iniciar/retomar/observar; app-server quando a interface precisar de sessões, eventos e aprovações. |
+| Conhecimento | Behmerli/Git e skills, com origem localizável. | Índice textual/híbrido derivado se o teste demonstrar falha de busca. |
+| Memória especializada | Classificar falhas e medir baseline antes de instalar. | Hindsight como candidato a experimento, sem virar autoridade de decisões/backlog. |
+| Recuperação automática | Primeiro interromper e retomar assistidamente. | DBOS como primeiro teste de serviço TS pequeno; LangGraph se grafo/checkpoints forem centrais; Temporal se coordenação distribuída justificar sua operação. |
+| Entrada móvel | Discord pela continuidade com o backlog existente. | Telegram se for o canal efetivamente usado, mantendo o núcleo de processamento. |
+| Integrações | Adaptador curto ou ferramenta atual para o primeiro evento. | n8n quando vários conectores justificarem operá-lo. |
+
+**[FATO DOCUMENTAL]** OpenAI distingue exec para jobs delimitados, SDK para controle programático e app-server para ciclo de conversa/eventos/aprovações. O modo não interativo documenta JSONL, resposta com JSON Schema e retomada por ID. Isso não comprova os hooks/MCP locais funcionando nesse modo. [Codex como plataforma](https://developers.openai.com/blog/codex-as-a-platform), [execução não interativa](https://learn.chatgpt.com/docs/non-interactive-mode).
+
+**[FATO DOCUMENTAL]** Claude Agent SDK oferece o loop e ferramentas do Claude Code em Python/TypeScript, com sessões, hooks e MCP. Autenticação deve ser conferida no modo escolhido; não presumir que assinatura interativa autoriza qualquer produto via SDK. [Claude Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview).
+
+**[FATO DOCUMENTAL]** DBOS retoma workflows pelos steps persistidos e exige determinismo na coordenação. LangGraph distingue checkpoints de uma thread e stores entre threads; backend em RAM não sobrevive a restart. Essas capacidades não eliminam teste de efeitos externos e subprocessos. [DBOS workflows](https://docs.dbos.dev/typescript/tutorials/workflow-tutorial), [LangGraph persistence](https://docs.langchain.com/oss/python/langgraph/persistence).
+
+**[FATO DOCUMENTAL]** Hindsight expõe retenção, recuperação e reflexão; não foi demonstrado ganho no acervo do Pedro. n8n documenta operação por fila, com infraestrutura própria. [Hindsight](https://github.com/vectorize-io/hindsight), [n8n queue mode](https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/enable-queue-mode.md).
+
+**[RECOMENDAÇÃO]** Manter saída exportável em Markdown/JSON, fonte, versão e identidade do artefato. Não instalar DBOS, LangGraph, n8n e Hindsight juntos para o primeiro ensaio. A [comparação ampla por camada](comparacao/comparacao-arquitetura-agentes.md) permanece referência histórica; suas alegações comerciais/versões mantêm datas e limites próprios.
+
+## 4. A entrega que deve guiar as correções
+
+**[RECOMENDAÇÃO]** Usar uma referência de vídeo com intenção explícita, preservá-la e entregar uma análise útil. Conhecimento para aprender segue a wiki; referência persuasiva para modelar segue swipe/autópsia. O mesmo material pode alimentar ambos com artefatos identificados.
 
 ```mermaid
 flowchart TD
-    A[Link ou arquivo + intenção] --> B[Recibo e identificação da captura]
-    B --> C[Preservar fonte, transcrição e evidência visual]
-    C --> D[Organizar como referência reencontrável]
-    D --> E[Folha de copy e análise da estrutura persuasiva]
-    E --> R[Revisão da fidelidade e utilidade]
-    R --> F[Brief + referências + corpus de voz]
-    F --> G[Roteiro e direção visual em conjunto]
-    G --> H[Revisão de qualidade e aprovação de Pedro]
-    H --> I[Produção e edição audiovisual]
-    I --> J[Uso e resultados medidos]
-    J --> F
-    C --> K[Conhecimento na wiki quando a intenção for aprender]
+  A[Link ou arquivo + intenção] --> B[Identificar e preservar a fonte]
+  B --> C[Extrair texto e evidências visuais disponíveis]
+  C --> D{Intenção}
+  D -->|Aprender| E[Nota de conhecimento com fonte]
+  D -->|Modelar| F[Folha de copy e análise persuasiva]
+  E --> G[Revisar fidelidade, utilidade e recuperação]
+  F --> G
+  G --> H[Outra sessão continua pelos mesmos artefatos]
+  H --> I[Canal móvel aciona o fluxo validado]
+  I --> J[Execução com limites e recuperação testada]
+  J --> K[Brief + voz → roteiro e direção visual]
+  K --> L[Edição → aprovação → uso e métricas]
 ```
 
-Um reel pode ensinar e também servir de referência, mas a análise precisa seguir a intenção. “Quero modelar” aponta para swipe e persuasão; “quero aprender” aponta para conhecimento. Uma transcrição não permite afirmar que foram vistos cortes, tipografia, movimento, trilha ou composição. Frames ajudam com estados visuais; ritmo, transições e sincronização exigem observação temporal adequada.
+Original, transcrição e análise são distintos. Transcrição não prova observação de ritmo/edição; frames mostram estados, mas cortes, movimento, trilha e sincronização exigem evidência temporal adequada. Declarar uma vez o que foi efetivamente acessado.
 
-### Entregas incrementais
+Bytes seguem a política existente: Drive para documentos humanos e R2 para mídia processada, quando aplicável; Markdown/Git para prosa e referências. Pasta temporária não é preservação definitiva. Abrir ou recuperar o original pelo ponteiro final é parte do ensaio.
 
-| Ordem proposta | Resultado que Pedro vê | Critério de passagem |
+## 5. Sequência por entrega e critério de passagem
+
+Critérios abaixo são **[RECOMENDAÇÃO]** para piloto, não resultados obtidos nem promessa estatística. Não alteram os critérios das tasks sem revisão do escopo.
+
+| Ordem | Ação e motivo | Resultado observável | Backlog existente |
+|---|---|---|---|
+| **1. Remover defeito reproduzido** | Corrigir seleção de yt-dlp no Python usado e manter erro explícito. | Caso `8-q3ClOYoyA` entrega raw e frames; dependência ausente gera erro acionável; sem substituir o extrator manualmente. | «Fazer o extract_content.py baixar vídeo no Windows sem o executável yt-dlp» (71e8fa09). |
+| **2. Medir qualidade** | Fixture aceito + pequena amostra real distinguem falha técnica de nota ruim. | Fonte acessível, conteúdo fiel, destino correto, análise útil e reencontro; medir tempo, correções e intervenção humana. | «Comparar Codex e Claude no fixture da rubrica do infinitum-watch» (3bd9b31a); conciliar rubrica histórica e skill atual. |
+| **3. Provar continuidade** | Interromper após extração e abrir sessão nova; depois ensaio com outro executor. | Recupera objetivo, restrições, versões e pendências; continua sem reconstituir o contexto com Pedro. | Ensaio precisa de escopo; «Pilotar tentativa, resultado e aceite assistidos (E1 + P1)» (fcf6abd1) cobre evolução formal, condicionada aos gatilhos. |
+| **4. Confiar mais no fechamento** | Verificar existência do artefato; separar teste, revisão e aceite. | Ref inexistente não vira prova; repo indisponível fica explícito; conteúdo ainda passa por revisão. | «Exigir evidência verificável no done: commit que existe» (606d1bb1), que pede proposta do mecanismo antes da implementação. |
+| **5. Ligar uma entrada móvel** | Link + intenção + recibo + acionamento/enfileiramento definido. | Reenvio não duplica trabalho acidentalmente; erro visível; captura preservada durante indisponibilidade do worker. | «Bot do Discord no Echo: ler o #inbox na triagem e rota de Interactions» (9ff26e1b) cobre captura; despacho/recovery exigem delta explícito. |
+| **6. Ampliar autonomia** | Executor recebe task pronta, artefatos, checks e limites; pesquisa, produz, revisa e corrige. | Entrega completa ou bloqueio explícito; cancelamento/interrupção testados; custo conhecido ou marcado parcial. | E1/P1 após gatilhos; dispatcher geral não foi comprovado nesta revisão. |
+| **7. Expandir criação** | Brief, referência, voz e direção visual; depois edição e métricas. | Peça revisável/rastreável; resultado real informa próxima hipótese. | Tasks Mantic da seção 8. |
+
+A ordem descreve dependências da demonstração; não exige terminar toda a fundação para testar um vídeo. Evidência no Core pode avançar em frente própria quando autorizada. Retomada assistida não exige antecipar schema E1; implementação E1 deve respeitar seus gatilhos.
+
+**Amostra proposta:** cinco casos — YouTube já registrado, reel acessível, vídeo local com transcrição disponível, documento/texto do PC e link indisponível. Busca modos de falha distintos, não taxa populacional de sucesso. Caso inacessível termina com limitação e alternativa de fornecer arquivo, sem análise inventada.
+
+Além dos itens: reenviar um input, interromper após extração, retirar uma dependência e reencontrar a fonte em sessão nova. Na comparação de modelos, preservar inputs/critérios e registrar influência de uma análise sobre a outra. Medir qualidade aceita, minutos de intervenção de Pedro, tempo total, custo/cobertura e retrabalho. Score ou schema válido sozinho não aprova entrega.
+
+## 6. Memória e contexto: corrigir a causa observada
+
+| Sintoma | Verificação | Correção candidata |
 |---|---|---|
-| 1. Ingestão assistida confiável | Original acessível, transcrição, observações visuais delimitadas, destino correto e análise fiel. | Reencontrar e usar; falha visível; nenhuma atribuição inventada. |
-| 2. Continuidade entre executores | Outra sessão/modelo abre a mesma referência e continua a análise. | Recupera objetivo, restrições, versões e pendências sem reconstrução manual por Pedro. |
-| 3. Uma entrada pelo celular | Um canal recebe o link, confirma recebimento e permite acompanhar o processamento. | Reenvio não cria duplicata acidental; interrupção não perde a captura; latência combinada. |
-| 4. Criação assistida | Roteiro e direção visual coerentes, usando brief e corpus de voz. | Peça rastreável e utilizável; voz julgada pelo texto real, não por adjetivos. |
-| 5. Execução com menos supervisão | Etapas autorizadas rodam, revisam e corrigem antes de apresentar. | Limite de tentativas, custo e tempo; retomada após falha; intervenção somente por bloqueio real. |
-| 6. Edição e aprendizado | Vídeo revisável e resultados que alimentam novas hipóteses. | Contrato audiovisual e métricas com janela, denominador e contexto. |
+| Esquece decisão/próximo passo | Registro existe, está atual e foi recuperado? | Core + checkpoint correto + leitura pertinente. |
+| Não acha material salvo | Fonte preservada e busca encontra pelas palavras de Pedro? | Organização/referências; depois índice textual/híbrido. |
+| Ignora preferência | Caderno correto entrou no contexto e regra é aplicável? | Seleção de contexto e teste do executor. |
+| Troca de modelo perde o fio | Objetivo, limites, fontes e versões foram entregues? | Pacote legível por etapa e artefatos portáveis. |
+| Conversa longa fica confusa | Qual etapa terminou e o que precisa seguir? | Contexto novo em marco coerente; compactação na continuidade; separar subproblemas independentes. |
+| Processo cai e ninguém continua | Estado foi persistido e há host responsável por retomar? | Recuperação técnica e dono dos retries. |
 
-Essas são passagens de escopo. Não é necessário construir uma nova plataforma para realizar o primeiro ensaio. Captura e consulta básicas também não precisam esperar o design de todas as telas do Mantic.
+**[RECOMENDAÇÃO]** Usar dez perguntas reais de recuperação sobre material salvo, com resposta esperada e fonte; classificar falhas antes de instalar busca híbrida/Hindsight. Complementa o experimento da wiki; não requer despejar todo histórico numa memória nova.
 
-### Contrato mínimo entre etapas
+O pacote por etapa identifica objetivo, restrições/autorizações, inputs/revisões, artefatos, checks e limitações. Progresso/próxima ação ficam no Core. Manifesto descreve artefatos; não vira backlog paralelo ou arquivo HANDOFF.
 
-**[RECOMENDAÇÃO]** Cada etapa recebe objetivo, intenção, entradas identificadas, procedimento e critérios de pronto; devolve artefatos identificados, verificações, limitações e referência de continuidade. Estado e próxima ação ficam no Core; documentação e artefatos não viram backlog paralelo.
+## 7. Autonomia e disponibilidade
 
-No primeiro ensaio, um manifesto de artefatos versionado pode registrar fontes, versões e hashes. Tentativa, progresso e autorização continuam no Core. A implantação de entidades próprias de execução/aceite só entra pelo piloto E1 e pelo delta aprovado quando necessário. Evitar criar um segundo sistema de estado em JSON.
+**[RECOMENDAÇÃO]** Delegar uma entrega verificável. Dentro do escopo aprovado, executor investiga, implementa, testa, revisa e corrige sem confirmação para cada ação reversível. Apresenta resultado com julgamento técnico, evidência e limitações.
 
-**Teste decisivo:** interromper após a extração. Uma sessão nova deve achar a captura, conferir o material já produzido e continuar a análise sem baixar tudo de novo nem perguntar a Pedro o que já estava registrado. Trocar de fornecedor deve transportar material legível e verificável; não depender do estado privado do modelo.
+Antes de automatizar, configurar caminhos/ferramentas permitidos, resultado, critérios, limite de tentativas/duração/custo, comportamento na interrupção e condições de intervenção. Esses limites serão definidos no piloto; não estão implicitamente autorizados por esta pesquisa.
 
-## 4. Como aproveitar as tasks que já existem
+Um responsável integra cada entrega. Pesquisa factual e observação visual podem ser unidades independentes depois de preservar a mesma fonte. Roteiro e direção convergem no brief. Em código, concorrência exige regiões de escrita/worktrees e integração explícitas; claim no Core não trava filesystem.
 
-Consulta das listas ativas: Core 64, Mantic 39, Atlas 12 e Prism 2. São 117 registros nesses quatro projetos, antes da criação da task desta síntese; não é inventário completo do ecossistema nem quantidade de tarefas prontas. Foram lidos corpos e critérios das tasks centrais abaixo.
+**[ABERTO]** O primeiro fluxo móvel precisa apenas capturar com PC desligado ou também concluir a análise nesse estado? Qual atraso é aceitável? Captura remota + processamento local posterior é a hipótese inicial de menor escopo; processamento sem PC exige executor disponível em outro ambiente. Isso altera infraestrutura, sem bloquear correção local do extrator.
 
-| Frente | Task existente | Encaixe recomendado e ressalva |
-|---|---|---|
-| Falha concreta de extração | «Fazer o extract_content.py baixar vídeo no Windows sem o executável yt-dlp» (71e8fa09) | Primeiro trabalho pequeno: reproduzir o caso registrado, corrigir e verificar. Não ampliar para suportar toda plataforma. |
-| Qualidade da ingestão | «Comparar Codex e Claude no fixture da rubrica do infinitum-watch» (3bd9b31a) | Usar o fixture aceito; registrar fidelidade, utilidade, correções e esforço humano. A skill atual trata o teste de ensino como opcional; conciliar esse critério antes de avaliar. |
-| Retomada do experimento | «Rodar o experimento de 14 dias da wiki» (4b8c899e) e «Pedro: refazer as 19 fontes e os 10 frameworks ou só os que valem» (006d6f9f) | Conferir o residual da decisão já registrada e reconciliar as dependências antigas. Não repetir o experimento inteiro por reflexo. |
-| Fechamento confiável | «Exigir evidência verificável no done: commit que existe» (606d1bb1) | Avançar no escopo existente. Não confundir essa checagem com uma avaliação editorial. |
-| Execução e aceite | «Pilotar tentativa, resultado e aceite assistidos (E1 + P1)» (fcf6abd1) | Revalidar necessidade e gatilhos; o próprio body pede isso. Não exige implementar todo o schema antes do ensaio documental de retomada. |
-| Entrada móvel | «Bot do Discord no Echo: ler o #inbox na triagem e rota de Interactions» (9ff26e1b) | Primeiro canal recomendado por já haver escopo e base descritos. Verificar permissões atuais; processamento rápido exige detalhar o acionamento além da captura. |
-| Contrato multimodal | «Validar contrato multimodal e desenhar Biblioteca, Referência e Modelagem» (7fddf2a9) | Está em andamento no Core, mas sua continuidade foi interrompida por Pedro e a direção do protótipo rejeitada. Não retomar a UI rejeitada implicitamente. |
-| Captura preservada | «Implementar captura preservada e busca textual do swipe do Mantic» (3f66ab2a) | Espera a validação do contrato acima. Já prevê URL/texto/upload sem análise obrigatória, preservação, busca e idempotência. |
-| Autópsia | «Persistir autópsias versionadas e referências compostas do Mantic» (7295c3fb) | Depende da captura preservada; serve para análises com versões e âncoras na fonte. |
-| Escopo de criação | «Escrever a spec da camada de geração e aprendizado do Mantic» (39242670) | Reaproveitar para detalhar o fluxo de criação pedido agora, preservando o inventário de ideias anteriores. |
-| Criação com referências | «Persistir blueprints e criação com proveniência no Mantic» (001fd77d) | No backlog atual espera padrões/busca híbrida (4bc4118e). Um ensaio manual pode avaliar criação antes; mudar a dependência da implementação seria proposta separada. |
-| Voz | «Ligar o registro de vozes à geração do Mantic» (d1a37d74) | Espera a spec de geração. O corpus e a voz de Pedro são insumos distintos da identidade/voz institucional do Mantic. |
-| Revisão | «Construir os gates de geração e de revisão do Mantic» (88c43e38) | Critérios e revisão antes da apresentação; não aceitar score agregado como prova de peça boa. Listagem consultada; body não auditado nesta síntese. |
-| Uso e métricas | «Registrar uso e resultados reais de referências e blueprints no Mantic» (2241475e) e «Trazer métricas reais das redes e dar nota a cada peça do Mantic» (d4d7bba8) | O conceito já está coberto. Começar ligando a peça ao uso e ao resultado; integrações de rede vêm conforme contrato e acesso. |
-| Aprendizado de procedimentos | «Mantic: fechar o laço da D-30 — mantic eval reflect / compare sobre a migration 006» (09e5c2c9) | Melhoria proposta, versionada e comparada; não alteração automática de skill por uma métrica favorável. |
-| Escolha de executor | «Escrever o guia de modelo e esforço por tipo de trabalho (Claude e Codex)» (019a37c3) | Aplicar comparações reais por domínio; não transformar a tabela histórica em router operacional. |
+## 8. Rastreio e fronteiras
 
-**[ABERTO]** Não identifiquei uma task explícita de Telegram nem um contrato completo de edição audiovisual nas quatro listas consultadas. Isso não prova ausência no ecossistema inteiro. As expansões precisam ser localizadas ou especificadas antes de alegar cobertura.
-
-**[RECOMENDAÇÃO]** Para uso próprio, provar primeiro o fluxo pela skill e pelos artefatos existentes. Para produto persistente do Mantic, respeitar contrato, revisão de migrations e dependências. A escolha da primeira casa também tem registro próprio: «Confirmar o Mantic/swipe como primeira casa sobre a fundação» (a6e03ed2), ainda humana. O exemplo atual orienta o conselho, mas não foi registrado como aceite dessa decisão.
-
-## 5. O que pode trabalhar com mais independência
-
-**[RECOMENDAÇÃO]** Delegar unidades com resultado verificável e região de escrita clara. “Pesquisar, planejar, desenvolver, testar e corrigir” pode ocorrer dentro de um escopo autorizado. Decisão estrutural nova, credencial ausente ou critério contraditório vira intervenção objetiva; revisão rotineira e correção de teste não precisam de microaprovação.
-
-| Trabalho | Autonomia e concorrência úteis |
+| Consequência | Cobertura ou sem ação |
 |---|---|
-| Correção de extração | Executor com reprodução e testes proporcionais. Pode trabalhar separado de uma task de evidência no Core. |
-| Comparação de ingestão | Execuções sobre entradas congeladas, com saídas separadas; revisão sobre os mesmos critérios. Não comparar versões diferentes da skill como se fossem apenas modelos. |
-| Análise de copy e análise visual | Podem partir da mesma referência preservada e trabalhar em paralelo; integração posterior resolve divergências e ancora observações. |
-| Roteiro final e direção visual final | Dependem de brief e análise aceitos; iteram em conjunto. Não deixar dois especialistas definirem promessas e cenas incompatíveis. |
-| Contratos, migrations, hooks e regras | Trabalho em série onde há fronteira compartilhada. Worktree não isola banco, bucket, credenciais ou efeitos externos. |
-
-Cada unidade precisa de condição de pronto, limite de tentativas/tempo/custo e um responsável pela integração. “Até ficar bom” precisa significar critérios verificáveis mais julgamento editorial. Se o mesmo bloqueio persiste, o executor entrega diagnóstico e residual; repetir o loop indefinidamente não produz autonomia confiável.
-
-**[INFERÊNCIA]** Já é possível aumentar a autonomia de tasks delimitadas sem um coordenador persistente geral. Escalar vários escritores desassistidos exige mais: exclusividade efetiva onde necessária, recuperação, orçamento e uma política clara de efeitos repetidos.
-
-## 6. Memória, compactação e troca de modelo
-
-| Necessidade | Onde está a informação | Como verificar |
-|---|---|---|
-| Saber o que falta fazer | Core: task, decisão, checkpoint e ponteiros | Outra sessão retoma a próxima ação correta. |
-| Encontrar o que já aprendemos | Behmerli: fontes, notas, índices e busca | Perguntas reais localizam e aplicam o material certo. |
-| Respeitar preferências e correções | Perfil e feedback curados, recuperados no momento pertinente | Correção aparece na execução seguinte do mesmo tipo. |
-| Manter o raciocínio da etapa atual | Janela de contexto e compactação da harness | Continuação preserva restrições e consulta fontes quando necessário. |
-| Continuar depois que o processo morre | Persistência do executor/workflow, correlacionada ao Core | Interrupção simulada retoma sem repetir trabalho ou efeito indevido. |
-
-**[FATO DOCUMENTAL]** A documentação oficial da [OpenAI sobre compactação](https://developers.openai.com/api/docs/guides/compaction) descreve redução do contexto preservando estado para os próximos turnos; o item compactado é opaco. Essa página trata da API e não comprova qual configuração está ativa neste app.
-
-**[RECOMENDAÇÃO]** Usar compactação na continuidade da etapa; sessões novas em marcos coerentes ou mudanças de assunto; subagentes para partes realmente independentes; persistência para sobreviver à interrupção. Uma task longa pode atravessar várias sessões sem perder identidade. Não é necessário escolher um desses mecanismos como solução universal.
-
-```text
-mesma etapa e objetivo → continuar, com compactação quando necessária
-novo marco ou executor → checkpoint no Core + artefatos → contexto novo
-subproblemas independentes → execução separada → integração e revisão
-processo interrompido → recuperar progresso persistido → conferir efeitos
-```
-
-**[RECOMENDAÇÃO]** Antes de adicionar memória especializada, classificar uma amostra das falhas: o dado nunca foi salvo, não foi encontrado, estava desatualizado, não entrou no contexto, foi contradito por outro registro ou foi ignorado pelo executor? São correções diferentes. O Hindsight era candidato a teste na pesquisa anterior; não foi adotado nem comparado aqui.
-
-A [documentação atual de persistência do LangGraph](https://docs.langchain.com/oss/python/langgraph/persistence) também distingue estado de uma execução/conversa e dados compartilhados entre conversas. É confirmação da distinção conceitual; não recomendação de instalar esse framework.
-
-## 7. Canais, disponibilidade e limites de escopo
-
-**[RECOMENDAÇÃO]** Começar por um canal, com o mesmo núcleo de captura e execução. Discord tem vantagem de continuidade com o backlog existente; Telegram pode substituí-lo se o uso real no celular justificar. Não construir os dois e uma aplicação nova antes de validar o fluxo.
-
-```text
-Discord / Telegram / aplicação / IA com integração autorizada
-                     ↓
-      captura comum + intenção + recibo + deduplicação
-                     ↓
-      processamento acompanhado + referências preservadas
-                     ↓
-             resultado no mesmo acervo
-```
-
-Uma IA sem conector não consegue gravar automaticamente nesse núcleo. Um link também não garante acesso ao conteúdo; indisponibilidade deve gerar resultado explícito e permitir fornecer o arquivo, em vez de inventar uma análise.
-
-**[ABERTO]** Falta definir a latência desejada e se processar com o PC desligado é requisito do primeiro fluxo. Captura remota e processamento local posterior são uma entrega menor; processamento imediato sem PC exige executor disponível remotamente. Não se deve prometer essa disponibilidade a partir de um webhook de captura.
-
-Para o acervo parado no PC, primeiro escolher uma amostra pequena e heterogênea, preservar os originais e avaliar organização, fidelidade e recuperação. A ingestão em massa só ganha sentido depois de passar nesse uso real.
-
-Para métricas, começar desde já a preservar identidade da peça, versão e hipótese. Isso evita perder rastreabilidade, sem obrigar a construir todos os conectores antes da primeira copy. Views, retenção, leads e vendas respondem a perguntas diferentes; resultado observado não isola causalmente uma técnica persuasiva.
-
-## 8. Rastreio
-
-| Consequência desta análise | Rastreio |
-|---|---|
-| Publicar esta síntese local de pesquisa | Task desta entrega: «Confrontar próximos passos de agentes com backlog e jornada de reels» (c99e6d95). |
-| Corrigir e medir ingestão | Tasks existentes «Fazer o extract_content.py baixar vídeo no Windows sem o executável yt-dlp» (71e8fa09) e «Comparar Codex e Claude no fixture da rubrica do infinitum-watch» (3bd9b31a); recomendadas, não assumidas nesta conversa. |
-| Conciliar experimento e residual editorial | Tasks existentes «Rodar o experimento de 14 dias da wiki» (4b8c899e) e «Pedro: refazer as 19 fontes e os 10 frameworks ou só os que valem» (006d6f9f); sem alteração nesta pesquisa. |
-| Provar evidência, retomada e aceite | Tasks existentes «Exigir evidência verificável no done: commit que existe» (606d1bb1) e «Pilotar tentativa, resultado e aceite assistidos (E1 + P1)» (fcf6abd1); sem antecipar schema. |
-| Conectar o primeiro canal | Task existente «Bot do Discord no Echo: ler o #inbox na triagem e rota de Interactions» (9ff26e1b); acionamento e latência precisam ser detalhados no escopo escolhido. |
-| Expandir para autópsia, criação, voz e resultados | Tasks do Mantic mapeadas na seção 4; nenhuma foi duplicada ou reordenada. |
-| Criar task específica de Telegram, editor audiovisual ou memória especializada | sem ação: expansão ainda não escolhida; requer localizar cobertura adicional e especificar resultado. |
-| Adotar runtime, mudar arquitetura ou contratar infraestrutura | sem ação: não autorizado por este pedido de retomada e aconselhamento. |
-| Alterar o navegador da pesquisa | sem ação: esta entrega é Markdown; não houve rebuild ou modificação de UI. |
+| Revisar recomendação | «Definir sequência verificável para ingestão, memória e autonomia» (e397dbbb). |
+| Extrator e avaliação | «Fazer o extract_content.py baixar vídeo no Windows sem o executável yt-dlp» (71e8fa09); «Comparar Codex e Claude no fixture da rubrica do infinitum-watch» (3bd9b31a). Recomendadas, não assumidas aqui. |
+| Evidência e contrato de execução | «Exigir evidência verificável no done: commit que existe» (606d1bb1); «Pilotar tentativa, resultado e aceite assistidos (E1 + P1)» (fcf6abd1). Gatilhos/proposta prévia preservados. |
+| Canal móvel | «Bot do Discord no Echo: ler o #inbox na triagem e rota de Interactions» (9ff26e1b). Sem ação sobre despacho/retries: delta ainda não especificado/aceito. |
+| Conciliação editorial | «Rodar o experimento de 14 dias da wiki no repertório de IA e conteúdo» (4b8c899e), ainda em andamento/pausada na próxima ação; «Pedro: refazer as 19 fontes e os 10 frameworks ou só os que valem» (006d6f9f), aberta/humana com próxima ação que registra decisão de 05/10. Sem alteração de estado aqui. |
+| Captura persistente e autópsias | «Implementar captura preservada e busca textual do swipe do Mantic» (3f66ab2a); «Persistir autópsias versionadas e referências compostas do Mantic» (7295c3fb). Respeitar contrato, direção e revisão de migrations. |
+| Criação e voz | «Escrever a spec da camada de geração e aprendizado do Mantic» (39242670); «Persistir blueprints e criação com proveniência no Mantic» (001fd77d); «Ligar o registro de vozes à geração do Mantic» (d1a37d74). |
+| Métricas | Mapeadas em 17/10: «Registrar uso e resultados reais de referências e blueprints no Mantic» (2241475e), «Trazer métricas reais das redes e dar nota a cada peça do Mantic» (d4d7bba8). Status/corpos não relidos hoje. |
+| Dez perguntas, ensaio entre modelos e harness programática | sem ação: testes propostos para detalhar no escopo escolhido; E1/P1 não comprova cobertura integral. |
+| Memória especializada, motor durável, migration ou serviço novo | sem ação: recomendação condicional, sem adoção/autorização de instalação ou custo. |
+| Telegram e editor audiovisual | sem ação: expansão não escolhida; localizar cobertura e especificar antes. |
+| Direção/UI Mantic e primeira casa | sem ação: não retomadas. A revisão de 17/10 registrou rejeição do protótipo e escolha humana pendente «Confirmar o Mantic/swipe como primeira casa sobre a fundação» (a6e03ed2). Status não relido hoje; exemplo de reels não substitui decisão. |
 
 ## 9. Método, fontes e limites
 
-Foram consultadas as sessões `4931e9b1` e `8c0c80f2`, a task da sessão anterior, a decisão vigente indicada na seção 1, as listas ativas de Core/Mantic/Prism/Atlas e os corpos das tasks centrais. As consultas foram pelo MCP conectado; não houve acesso SQL direto. As listas foram lidas para responder à pergunta transversal do Pedro.
+Consultas pelo MCP conectado em 18/10: sessão `12013c4b`, task `c99e6d95`, brief Benchmark, decisão `7ebfa39d` e corpos/estado das treze tasks centrais. A leitura da conversa Codex «Definir próximos passos do harness» (`01a14bb0-d29e-7eb2-99e3-6a0f11d0244b`) recuperou pedido e resultado. A listagem de 117 registros em quatro projetos feita em 17/10 não foi repetida; sua contagem não é estado atual.
 
-Fontes locais principais: [guia do acervo](README.md), [comparação](comparacao/comparacao-arquitetura-agentes.md), [verificação do navegador](navegador/VERIFICACAO.md), `specs/MEMORY-SPEC-v0.1.md` §12, `playbooks/context-hygiene.md`, `systems/infinitum-core/mcp/src/harness/validate.ts`, `systems/infinitum-core/echo/src/index.js` e a skill instalada `C:/Users/kadil/.codex/skills/infinitum-watch/SKILL.md` com seu extrator.
+Inspeção local: `C:/Users/kadil/.codex/skills/infinitum-watch/scripts/extract_content.py` (skill ligada ao Prism); `systems/infinitum-core/mcp/src/harness/validate.ts`; captura em `systems/infinitum-core/echo/src/index.js`. HEAD observados: Core `8bee9d2`, Prism `c316591`; não afirmam árvore limpa ou deploy. Probes Python sem rede confirmaram módulo disponível e executável ausente.
 
-Memória de execuções anteriores foi usada para localizar a auditoria e a direção histórica; as afirmações centrais de estado foram conferidas nas consultas e nos trechos locais desta retomada. Comparações comerciais e capacidades dos candidatos mantêm os limites e datas do estudo original.
+Contexto: [comparação por camada](comparacao/comparacao-arquitetura-agentes.md), [base de evidências](comparacao/base-evidencias-agentes.md), [auditoria independente](contexto-infinitum/auditoria-independente-ecossistema-2026-10-13.md), [guia do acervo](README.md). Memória anterior localizou auditoria e cuidados metodológicos; estado central foi relido no Core/código nesta conversa.
 
-Não executei ingestão, testes dos produtos, fluxo móvel, restauração de backup, conexão com Discord/Telegram ou produção de vídeo. Leitura de código não confirma deploy. Esta entrega recomenda uma sequência; não declara o sistema confiável de ponta a ponta.
+Documentação primária aberta em 18/10: Codex, Claude SDK, DBOS, LangGraph, Temporal, Hindsight e n8n. A rota Hindsight `/developer/` falhou; a descrição usa o README oficial. Não foram revalidados preços, licenciamento comercial de todas as opções, autenticação ou acesso de conta; não há benchmark desses candidatos nesta revisão.
 
-**Próximo passo recomendado:** iniciar «Fazer o extract_content.py baixar vídeo no Windows sem o executável yt-dlp» (71e8fa09), reproduzindo primeiro o caso de vídeo já registrado na task. É uma correção pequena, com critério de pronto e evidência concreta, que prepara o próximo ensaio de ingestão.
+Não houve download de mídia, ingestão, bot, teste completo de produto, SQL direto, migration, deploy, instalação ou publicação. Probes demonstram falha local de inicialização; código não confirma produção. Validação desta entrega: revisão do diff, links locais e integridade Markdown.
+
+## Histórico
+
+- **17/10/2026:** síntese inicial por «Confrontar próximos passos de agentes com backlog e jornada de reels» (c99e6d95), sessão `12013c4b`, commit `100ffc7`. Cruzou 117 registros naquele momento e recomendou extrator → ingestão → retomada → canal → criação. Sem implementação.
+- **18/10/2026:** revisão atual confirma falha de inicialização do yt-dlp, compara caminhos de arquitetura e explicita critérios/cobertura parcial das tasks. Extrator continua primeira ação; entrega útil e retomada são as provas seguintes. Sem alterar prioridades, dependências ou decisões.
+
+**Próximo passo concreto:** executar «Fazer o extract_content.py baixar vídeo no Windows sem o executável yt-dlp» (71e8fa09), começando pela reprodução completa do caso `8-q3ClOYoyA` e fechando com raw e frames conferidos.
