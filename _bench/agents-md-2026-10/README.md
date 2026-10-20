@@ -2,6 +2,17 @@
 
 Pergunta do Pedro: o AGENTS.md é o coração que comanda os projetos e os arquivos de instrução do sistema estão ruins; quais são as melhores práticas, os melhores modelos e as fontes confiáveis para estruturar AGENTS.md, CLAUDE.md e afins, e como aplicar isso ao Infinitum, começando pelo Atlas. Task «Pesquisar boas práticas de AGENTS.md/CLAUDE.md e reescrever os do Atlas» (dca32726).
 
+## O que tem nesta pasta
+
+| Para | Abra |
+|---|---|
+| a conclusão e o modelo, em 5 minutos | este README |
+| cada fonte: o que é, o que diz, com os números, e o grau de confiança | [referencias.md](referencias.md) |
+| 32 arquivos reais de 31 repositórios grandes, classificados em 11 padrões, com o que copiar e o que evitar, e o Atlas antes e depois | [exemplos/README.md](exemplos/README.md) |
+| os arquivos originais, sem alteração (os de licença MIT ou Apache) | [exemplos/originais/](exemplos/originais/) |
+| o passo a passo para escrever ou revisar um AGENTS.md, com template | `playbooks/agents-md.md` na raiz do Infinitum |
+| o resultado aplicado | `systems/infinitum-atlas/AGENTS.md` |
+
 ## 1. Resumo
 
 [FATO] A evidência medida é mais modesta que o hype. O estudo da ETH Zurich (arXiv 2602.11988, v3 de 29/09/2026) mostra que arquivos de contexto, em média, não aumentam a taxa de sucesso e encarecem a inferência em mais de 20%; os gerados por LLM pioram um pouco (−2 a −3 pontos) e os escritos à mão ajudam pouco (+4). Outro estudo (Lulla et al., arXiv 2601.20404) mede o lado da eficiência: com AGENTS.md o tempo mediano caiu 28,6% e os tokens de saída 16,6%. Os dois concordam no que importa: o que o agente segue bem são instruções específicas e não deriváveis do código; visão geral do repositório não ajuda.
@@ -104,6 +115,7 @@ Predição (formato da `change-the-harness`): nas próximas 10 sessões no Atlas
 ## 7. Próximos passos
 
 - Pedro aprova o diff do Atlas (editar AGENTS.md/CLAUDE.md é "propõe antes", D-31).
+- Catalogar `playbooks/agents-md.md`: entrar na lista de playbooks do AGENTS.md da raiz e em `lint.playbook_catalog` da `harness.config.json` (o harness-lint avisa `playbook-uncataloged`); as duas são edição da harness, então vão como proposta.
 - Aplicar o modelo nos outros repos-filhos, um por sessão, com a mesma verificação de comandos.
 - Verificar o Gemini dentro de um repo-filho e, se confirmar, ajustar o `contextFileName` pelo manifesto.
 - Passada na raiz com o filtro da seção 4, como proposta medida.
@@ -111,7 +123,7 @@ Predição (formato da `change-the-harness`): nas próximas 10 sessões no Atlas
 
 ## 8. Método
 
-Leitura das docs oficiais (agents.md, Claude Code memória e best practices, Codex agents-md), de cinco estudos no arXiv, de três guias de prática muito citados e de arquivos reais de seis repositórios grandes baixados pelo `gh` (Airflow, Vercel AI SDK, Cloudflare workers-sdk, Biome, VS Code, e o do Next.js lido pela web). Fóruns (Reddit, HN, X) entraram só por cobertura secundária: as buscas não trouxeram as threads originais, então o que veio delas está marcado como anedota. Do lado do Infinitum: configuração real desta máquina (`~/.claude/settings.json`, `~/.codex/config.toml`, `~/.gemini/settings.json`, versão do Claude Code), o gerador do bloco do Next em `node_modules`, e os comandos do Atlas rodados ao vivo. Não testei Gemini nem Codex numa sessão real dentro do Atlas.
+Leitura das docs oficiais (agents.md, Claude Code memória e best practices, Codex agents-md), de cinco estudos no arXiv, de três guias de prática muito citados e de 32 arquivos reais de 31 repositórios grandes, procurados entre 34 candidatos e baixados pelo `gh` com commit e licença (lista e análise em `exemplos/`). Fóruns (Reddit, HN, X) entraram só por cobertura secundária: as buscas não trouxeram as threads originais, então o que veio delas está marcado como anedota. Do lado do Infinitum: configuração real desta máquina (`~/.claude/settings.json`, `~/.codex/config.toml`, `~/.gemini/settings.json`, versão do Claude Code), o gerador do bloco do Next em `node_modules`, e os comandos do Atlas rodados ao vivo. Não testei Gemini nem Codex numa sessão real dentro do Atlas.
 
 ## 9. Fontes
 
