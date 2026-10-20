@@ -6,6 +6,7 @@
 | lifeos-segundo-cerebro | experimento isolado | (perfil CLAUDE_CONFIG_DIR próprio) | pending | protocolo + prompt em `README.md`; task 6faf2fae |
 | ai-harness-4-eixos | 18-way (leitura de mecanismo) | orchestration · memory · spec-driven · self-improvement | 2026-09-13 | manual — clones reais em `sources/`, vereditos em [FATO]/[INFERÊNCIA]/[RECOMENDAÇÃO]/[ABERTO] |
 | harness-custo-2026-09 | medição + pesquisa (eixo economia) | contexto · custo · harness · Jev/Laya | 2026-09-24 | manual — números de `measure-usage.py` sobre transcripts locais + banco do Core; vereditos em [FATO]/[INFERÊNCIA]/[RECOMENDAÇÃO]/[ABERTO] |
+| agents-md-2026-10 | pesquisa + aplicação | AGENTS.md · CLAUDE.md · arquivos de instrução · repos-filhos | 2026-10-20 | manual — docs oficiais, 5 estudos no arXiv, 6 AGENTS.md de repos grandes e o carregamento real desta máquina; aplicado no Atlas; vereditos em [FATO]/[INFERÊNCIA]/[RECOMENDAÇÃO]/[ABERTO] |
 
 Status `pending` = pasta criada, artefatos ainda não gerados (ver `_bench/ggmax-vs-gamemarket/README.md` pro que falta checar ao vivo). Rodar `*bench-pair ggmax gamemarket --pack marketplace` (skill `bench`) ou `./scripts/... ` — ver `.claude/skills/bench/README.md`.
 
