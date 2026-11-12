@@ -1,6 +1,6 @@
 # Referências — AGENTS.md, CLAUDE.md e arquivos de instrução
 
-Catálogo de tudo o que a pesquisa leu, por grau de confiança: o que cada fonte é, o que ela diz de fato (com os números) e o que tiramos dela para o Infinitum. A síntese está no [README](README.md); os arquivos reais anotados estão em [exemplos/](exemplos/README.md); o passo a passo está no playbook `playbooks/agents-md.md` da raiz.
+Catálogo de tudo o que a pesquisa leu, por grau de confiança: o que cada fonte é, o que ela diz de fato (com os números) e o que tiramos dela para o Infinitum. A síntese está no [README](README.md); os arquivos reais anotados estão em [exemplos/](exemplos/README.md); o passo a passo está na skill `skills/agents-md/` da raiz.
 
 Legenda de confiança: **A** documentação oficial de quem faz a ferramenta · **B** estudo com método publicado · **C** análise de muitos repositórios ou eval de empresa · **D** guia de praticante conhecido · **E** fórum, rede social ou cobertura secundária.
 

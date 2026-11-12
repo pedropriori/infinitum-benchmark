@@ -1,6 +1,6 @@
 # Exemplos reais de AGENTS.md e CLAUDE.md, anotados
 
-32 arquivos de instrução de 31 repositórios grandes, baixados pelo `gh` em 2026-10-20. Os de licença permissiva (MIT ou Apache-2.0) estão guardados sem alteração em [originais/](originais/), para estudo; os de licença restritiva ou não declarada ficam só no link. Cada um foi lido e classificado pelo padrão que segue, com o que vale copiar e o que evitar. O modelo do Infinitum que saiu disso está no fim (Atlas antes e depois) e no playbook `playbooks/agents-md.md` da raiz.
+32 arquivos de instrução de 31 repositórios grandes, baixados pelo `gh` em 2026-10-20. Os de licença permissiva (MIT ou Apache-2.0) estão guardados sem alteração em [originais/](originais/), para estudo; os de licença restritiva ou não declarada ficam só no link. Cada um foi lido e classificado pelo padrão que segue, com o que vale copiar e o que evitar. O modelo do Infinitum que saiu disso está no fim (Atlas antes e depois) e na skill `skills/agents-md/` da raiz.
 
 ## Mapa dos padrões
 

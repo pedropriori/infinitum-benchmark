@@ -10,7 +10,7 @@ Pergunta do Pedro: o AGENTS.md é o coração que comanda os projetos e os arqui
 | cada fonte: o que é, o que diz, com os números, e o grau de confiança | [referencias.md](referencias.md) |
 | 32 arquivos reais de 31 repositórios grandes, classificados em 11 padrões, com o que copiar e o que evitar, e o Atlas antes e depois | [exemplos/README.md](exemplos/README.md) |
 | os arquivos originais, sem alteração (os de licença MIT ou Apache) | [exemplos/originais/](exemplos/originais/) |
-| o passo a passo para escrever ou revisar um AGENTS.md, com template | `playbooks/agents-md.md` na raiz do Infinitum |
+| o passo a passo para escrever ou revisar um AGENTS.md, com template | skill `skills/agents-md/` na raiz do Infinitum |
 | o resultado aplicado | `systems/infinitum-atlas/AGENTS.md` |
 
 ## 1. Resumo
@@ -115,7 +115,7 @@ Predição (formato da `change-the-harness`): nas próximas 10 sessões no Atlas
 ## 7. Próximos passos
 
 - Pedro aprova o diff do Atlas (editar AGENTS.md/CLAUDE.md é "propõe antes", D-31).
-- Catalogar `playbooks/agents-md.md`: entrar na lista de playbooks do AGENTS.md da raiz e em `lint.playbook_catalog` da `harness.config.json` (o harness-lint avisa `playbook-uncataloged`); as duas são edição da harness, então vão como proposta.
+- ~~Catalogar `playbooks/agents-md.md`~~: resolvido em 2026-11-12 virando a skill `skills/agents-md/` (processo repetido, R-26), que não entra no catálogo de playbooks (task 7afc6f33).
 - Aplicar o modelo nos outros repos-filhos, um por sessão, com a mesma verificação de comandos.
 - Verificar o Gemini dentro de um repo-filho e, se confirmar, ajustar o `contextFileName` pelo manifesto.
 - Passada na raiz com o filtro da seção 4, como proposta medida.
