@@ -38,3 +38,9 @@ dify	repo	https://github.com/langgenius/dify	ai-enterprise	imported	main
 huashu-design	repo	https://github.com/alchaincyf/huashu-design	ai-skills-cross-agent	imported	master
 kie-ai	site	https://kie.ai/pt	marketplaces-apis-ia	unverified	-
 apimart-ai	site	https://apimart.ai/pt	marketplaces-apis-ia	unverified	-
+hindsight	repo	https://github.com/vectorize-io/hindsight	ai-memoria	imported	main
+honcho	repo	https://github.com/plastic-labs/honcho	ai-memoria	imported	main
+graphiti	repo	https://github.com/getzep/graphiti	ai-memoria	imported	main
+letta	repo	https://github.com/letta-ai/letta	ai-memoria	imported	main
+graphify	repo	https://github.com/safishamsi/graphify	ai-memoria	imported	v8
+openbot	repo	https://github.com/nightly-labs/openbot	ai-assistentes	imported	main
