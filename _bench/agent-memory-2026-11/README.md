@@ -154,6 +154,49 @@ Em ordem. Os testes pedem o sim do Pedro, porque instalam ou mexem na memória d
 4. **Levar as ideias do agentes.chat para o desenho do Field** (História 3): wiki como memória compartilhada, aprovação de mudança de instrução, MCP com escopo por agente.
 5. **Graphify** no piloto do Mantic (História 2), junto com RTK, Caveman e Ponytail.
 
+## 7a. Conferido no código em 01/12 (Hermes e OpenBot)
+
+Leitura feita por subagentes Sonnet nos clones (Hermes `a584aefdd0`, OpenBot `706c0b4`), para as perguntas do Pedro de 01/12. Nada foi rodado. Caminhos relativos à raiz de cada clone.
+
+**Hermes, memória**
+
+- [FATO-código] As chaves ficam em `config.yaml`, seção `memory:`. Os padrões são `memory_enabled: true`, `user_profile_enabled: true`, `memory_char_limit: 2200`, `user_char_limit: 1375`, `nudge_interval: 10` e `write_approval: false` (`cli-config.yaml.example:1040-1057`, `tools/memory_tool.py:55-57`).
+- [FATO-código] Com as duas chaves em `false`, a tool `memory` some e o bloco de memória sai do prompt (`agent/prompt_builder.py:196-200`).
+- [FATO-doc] O histórico de sessões (`state.db`, tool `session_search`) continua, mesmo com a memória desligada (`features/memory.md:235-248`).
+- [FATO-código] Com a memória ligada, `MEMORY.md` e `USER.md` entram como foto tirada no início da sessão. O que o agente grava aparece só na sessão seguinte (`tools/memory_tool_store.py:223-258`).
+- [FATO-doc] A cada 10 turnos, uma revisão em segundo plano pode gravar memória e skill sozinha (`features/memory.md:371-446`). O `write_approval: true` põe essas gravações numa fila de aprovação (`/memory pending|approve|reject`). A fila cobre só a tool `memory`, e não `write_file` (`features/memory.md:329-361`).
+- [FATO-código] Não há chave para mudar a pasta da memória. O único controle é `HERMES_HOME` (`hermes_constants.py:208-213`).
+- [FATO-código] Um link simbólico para o arquivo funciona: a gravação resolve o link antes de trocar o arquivo (`utils/files.py:225-278`). Mas a pasta de destino ganha `.mem_*.tmp`, `*.lock` e `*.bak.<ts>`.
+- [FATO-código] As entradas são separadas por `\n§\n` (`memory_tool_store.py:26`).
+- [FATO-doc] O `SOUL.md` é escrito pela pessoa e lido só de `HERMES_HOME` (`features/personality.md:9-36`).
+
+**Hermes, skills e import**
+
+- [FATO-doc] `skill_manage` cria e edita skills. O agente edita também skills de `skills.external_dirs`: só a permissão da pasta impede (`features/skills.md:425-426`). O `skills.write_approval` vem `false`.
+- [FATO-doc] O `hermes import-agent` vem do plugin `agent-importers`, cujo código não está no repo. Ele **copia**: o `CLAUDE.md` e o `AGENTS.md` viram entradas do `MEMORY.md`, e as skills vão para `~/.hermes/skills/claude-code-imports/`. O `--sync` reimporta a cada mudança (`import-from-other-agents.md:17-56, 85-100`).
+
+**Hermes, outros usos**
+
+- [FATO-doc] Mensagens por Telegram, WhatsApp, Discord, Slack, e-mail e outros.
+- [FATO-doc] Rotinas (`cron`), subagentes em paralelo (`delegate_task`), quadro kanban entre perfis e MCP.
+- [FATO-doc] Roda no Windows nativo.
+- [FATO-código] A licença é MIT.
+- [FATO-doc] Aceita a assinatura do ChatGPT/Codex. O Claude por OAuth só no plano Max com créditos extras (`getting-started/quickstart.md:106-140`).
+
+**OpenBot**
+
+- [FATO-código] A memória embutida (`agent-builtin-memory-v1`) é uma tabela no `openbot.db`, por agente, com até 256 fatos (`src/backend/agent-memory-store.ts:51-67`).
+- [FATO-código] O agente grava com `remember` e `forget_memory`, e uma revisão automática grava a cada 20 turnos (`src/backend/agent/memory-review.ts:367-413`).
+- [FATO-código] Os fatos «essenciais» entram no contexto em até 8 KB.
+- [FATO-código] A memória vem **ligada**. Desliga-se por agente com `memory: false` (`packages/contracts/src/ipc-agents.ts:46-48`).
+- [FATO-doc] Não há integração com pasta de arquivos como memória. Cada agente tem `~/OpenBot/Agents/<id>` e a pasta compartilhada `~/OpenBot/Shared` (`README.md:552-557`).
+- [FATO-doc] Rotinas com cron, gatilhos por webhook, GitHub, Telegram, Discord e Slack, e `openbot-cli run`.
+- [FATO-código] Até 8 tasks paralelas por agente, no mesmo workspace, sem worktree (`tool-guidance.ts:193-199`).
+- [FATO-doc] O MCP é da máquina inteira.
+- [FATO-doc] Os níveis de acesso são Full access, Ask first e Workspace only.
+- [FATO-doc] `docs/provider-terms.md:30-70` avisa que a Anthropic não confirmou o login por assinatura via OpenBot, e recomenda chave de API.
+- [FATO-doc] A licença é PolyForm Noncommercial 1.0.0. Uso comercial pede licença paga (Starter ou Team).
+
 ## 8. Método e como se saiu
 
 - **Como:** leitura de código e documentação nos clones de `../../sources/` (atualizados ou baixados em 30/11), um subagente por ferramenta com o mesmo roteiro, e conferência de duas afirmações por ficha no código. Web só para o que não está no repo (agentes.chat, preço).
