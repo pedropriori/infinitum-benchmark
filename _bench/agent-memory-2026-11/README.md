@@ -63,8 +63,8 @@ O que isso pede de cada ferramenta:
 |---|---|---|
 | Claude Code | `~/.claude/projects/*/memory/` | Apontar para o Behmerli com `autoMemoryDirectory` (peça B) |
 | Codex | `~/.codex/memories` | [ABERTO] Sem ajuste de pasta conhecido. Instruir no perfil a gravar no Behmerli, e desligar a memória nativa se der |
-| Hermes | `~/.hermes/memories/MEMORY.md` e `USER.md` | Ligar `write_approval`, ou desligar a memória e usar o perfil e a skill de memória do Behmerli. Nunca rodar `hermes import-agent` (ver seção 5) |
-| OpenBot | `openbot.db`, por agente | Desligar a memória embutida de cada agente (`agent-builtin-memory-v1`) e dar acesso aos arquivos do Behmerli |
+| Hermes | `~/.hermes/memories/MEMORY.md` e `USER.md` | Fica ligada e é medida contra a do Behmerli (Pedro, 02/12). O perfil vira o `SOUL.md`. Nunca rodar `hermes import-agent` (ver seção 5) |
+| OpenBot | `openbot.db`, por agente | Fica ligada e é medida (Pedro, 02/12). As regras e o perfil vêm do Behmerli e do `AGENTS.md`, por arquivo |
 
 ## 4. Respostas às perguntas do Pedro
 
@@ -149,8 +149,8 @@ Nas regras do repo (`AGENTS.md`), nas decisões (`docs/`) e no estado (Core). [F
 Em ordem. Os testes pedem o sim do Pedro, porque instalam ou mexem na memória de um app.
 
 1. **Fechar a peça B** com as quatro mudanças acima, depois que o Pedro aprovar a triagem. É a fundação: sem ela, qualquer ferramenta nova cria mais um lugar.
-2. **Testar o Hermes como assistente pessoal**, isolado: perfil próprio, sem `import-agent`, `external_dirs` apontando para `skills/` só para leitura, `write_approval: true`, `SOUL.md` feito a partir do `agent-profile.md`. Uma semana com organização de tarefas, hábitos e agenda. Medir: o que ele lembrou, onde gravou, o que duplicou.
-3. **Testar o OpenBot como mesa do time de marketing**, com o minerador de ofertas: dois ou três agentes, a memória embutida desligada, regras no `AGENTS.md` do Mantic.
+2. **Instalar e testar o Hermes como assistente pessoal** (aprovado pelo Pedro em 02/12): perfil próprio, sem `import-agent`, `external_dirs` apontando para as `.agents/skills/`, memória própria ligada, `SOUL.md` feito a partir do perfil, Claude pelo plugin `claude-subscription-directsdk` ou ChatGPT pela assinatura. Uma semana com organização de tarefas, hábitos e agenda. Medir: o que ele lembrou, onde gravou, o que duplicou, e se a memória dele ajudou ou atrapalhou.
+3. **Instalar e testar o OpenBot como mesa do time de marketing** (aprovado pelo Pedro em 02/12), com o minerador de ofertas: dois ou três agentes, a memória embutida ligada e medida, regras no `AGENTS.md` do Mantic. A licença não é problema para o Pedro.
 4. **Levar as ideias do agentes.chat para o desenho do Field** (História 3): wiki como memória compartilhada, aprovação de mudança de instrução, MCP com escopo por agente.
 5. **Graphify** no piloto do Mantic (História 2), junto com RTK, Caveman e Ponytail.
 
@@ -181,7 +181,8 @@ Leitura feita por subagentes Sonnet nos clones (Hermes `a584aefdd0`, OpenBot `70
 - [FATO-doc] Rotinas (`cron`), subagentes em paralelo (`delegate_task`), quadro kanban entre perfis e MCP.
 - [FATO-doc] Roda no Windows nativo.
 - [FATO-código] A licença é MIT.
-- [FATO-doc] Aceita a assinatura do ChatGPT/Codex. O Claude por OAuth só no plano Max com créditos extras (`getting-started/quickstart.md:106-140`).
+- [FATO-doc] Aceita a assinatura do ChatGPT/Codex.
+- [FATO-doc] O Claude entra de dois jeitos. O OAuth nativo gasta só os créditos extras do plano Max (`integrations/providers.md:134-175`). O plugin oficial `claude-subscription-directsdk` (experimental, 0.5.0, desde 20/09) roda cada turno pelo Claude Code CLI logado, na assinatura Pro ou Max, contra a cota do Agent SDK dela, sem chave de API (`plugin-catalog/claude-subscription-directsdk.yaml`, commit `1c4915270c`, 02/12). Corrige a leitura de 01/12, que dizia «só no Max com créditos extras».
 
 **OpenBot**
 
