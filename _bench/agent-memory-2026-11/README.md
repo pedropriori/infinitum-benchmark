@@ -13,7 +13,8 @@ Pergunta do Pedro, em 30/11/2026: o problema de memória, skills espalhadas e ag
 | Hindsight: memória com fatos, experiências e opiniões | [tools/hindsight.md](tools/hindsight.md) |
 | mem0: camada de memória para apps de LLM | [tools/mem0.md](tools/mem0.md) |
 | LifeOS: sistema pessoal de Daniel Miessler | [tools/lifeos.md](tools/lifeos.md) |
-| Os repositórios lidos | `../../sources/` (fora do git, baixados com `../../sync.sh`) |
+| Hermes e OpenBot instalados e testados (02/12): onde, configuração, teste e a semana de uso | [tools/test-hermes-openbot-2026-12-02.md](tools/test-hermes-openbot-2026-12-02.md) |
+| Os repositórios lidos | `../../sources/` (fora do git, baixados com `../../sync.sh`; o Hermes se lê no checkout instalado, `%LOCALAPPDATA%\hermes\hermes-agent`) |
 
 ## 1. Resumo
 
