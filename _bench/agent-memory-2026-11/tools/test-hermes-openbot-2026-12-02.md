@@ -16,7 +16,7 @@ Instalação, configuração e primeiro teste dos dois executores aprovados pelo
 ## 1. O que foi instalado e onde
 
 ```
- Infinitum/agents/hermes-assistant/  (repo git próprio: a definição do agente)
+ Infinitum/.agents/agents/hermes-assistant/  (versionada no repo infinitum: a definição do agente)
    SOUL.md · config.yaml · distribution.yaml · .gitignore · README.md
         │  hermes profile install … --name assistant
         ▼
@@ -38,7 +38,7 @@ Instalação, configuração e primeiro teste dos dois executores aprovados pelo
  ~/OpenBot/Agents/<id>/AGENTS.md    instruções de cada agente (aponta para o Mantic, não copia)
 ```
 
-**Por que a definição do Hermes virou um repo e o programa ficou no AppData.** O Pedro perguntou se o Hermes deveria ficar na raiz do Infinitum. A documentação do Hermes (`user-guide/profile-distributions.md`) separa três partes. O programa é cache do instalador. A definição do agente (`SOUL.md`, config, skills, rotinas) vira um repo git que se instala em qualquer máquina com `hermes profile install`. Memória, sessões e chaves ficam por máquina e nunca vão ao git (o `.gitignore` oficial exclui `memories/`, `sessions/`, `.env` e `auth.json`). O Pedro aprovou esse modelo. As pastas `hermes` que ele lembrava de ter visto em outros projetos são o `.hermes.md` e a pasta `.hermes/` de cada projeto: regras, planos e skills do projeto, outra coisa.
+**Por que a definição do Hermes fica no git e o programa no AppData.** O Pedro perguntou se o Hermes deveria ficar na raiz do Infinitum. A documentação do Hermes (`user-guide/profile-distributions.md`) separa três partes. O programa é cache do instalador. A definição do agente (`SOUL.md`, config, skills, rotinas) vai para o git e se instala em qualquer máquina com `hermes profile install`. Memória, sessões e chaves ficam por máquina e nunca vão ao git (o `.gitignore` oficial exclui `memories/`, `sessions/`, `.env` e `auth.json`). O Pedro aprovou esse modelo. Em 03/12 a definição saiu de `agents/hermes-assistant` (repo próprio) para `.agents/agents/hermes-assistant`, ao lado das `.agents/skills`, versionada pelo repo `infinitum`: chega ao Mac com o `git pull` de sempre, sem repo novo no GitHub. Nenhuma ferramenta lê `.agents/agents` hoje (procurado no código do Hermes e do OpenBot). O perfil foi reapontado com `hermes profile install … --force`, que preservou memória, sessões e plugin. As pastas `hermes` que ele lembrava de ter visto em outros projetos são o `.hermes.md` e a pasta `.hermes/` de cada projeto: regras, planos e skills do projeto, outra coisa.
 
 **Duplicação removida.** O clone de leitura `sources/hermes-agent` do benchmark foi apagado. No `sources.tsv`, o Hermes passou para `type=installed`: o código que se lê é o checkout da instalação, e o `sync.sh` não clona de novo. As citações de código no README (commit `1c4915270c`) continuam válidas, mas a leitura agora é no checkout instalado (`a6d60eda2a`, release v0.23.6), que é mais antigo que o clone.
 
@@ -46,7 +46,7 @@ Instalação, configuração e primeiro teste dos dois executores aprovados pelo
 
 ## 2. Configuração
 
-**Hermes**, `agents/hermes-assistant/config.yaml` (o perfil tem uma cópia):
+**Hermes**, `.agents/agents/hermes-assistant/config.yaml` (o perfil tem uma cópia):
 
 | Chave | Valor | Por quê |
 |---|---|---|
@@ -68,10 +68,11 @@ Instalação, configuração e primeiro teste dos dois executores aprovados pelo
 | Garimpeiro de ofertas | `agent-cd315f9e` | lê o que o minerador achou e diz o que merece atenção | `~/OpenBot/Agents/agent-cd315f9e-…/AGENTS.md` |
 | Analista de ofertas | `agent-1e53858e` | leitura funda de uma oferta (promessa, mecanismo, prova, funil, criativos) | `~/OpenBot/Agents/agent-1e53858e-…/AGENTS.md` |
 
-- **As regras não são copiadas.** O `AGENTS.md` de cada agente aponta para a worktree `ventures/mantic/.claude/worktrees/minerador-ofertas` e manda ler as regras de lá a cada tarefa. Os agentes têm só leitura, sem commit nem Discord.
+- **As regras não são copiadas.** O `AGENTS.md` de cada agente aponta para a worktree `~/Documents/Projects/Infinitum/ventures/mantic/.claude/worktrees/minerador-ofertas` (caminho com `~`, que serve ao Windows e ao Mac; corrigido em 03/12) e manda ler as regras de lá a cada tarefa. Os agentes têm só leitura, sem commit nem Discord.
 - **O Mantic não tem `AGENTS.md`.** As regras dele estão no `CLAUDE.md`, por isso as instruções apontam para esse arquivo. Fica a pendência de o Mantic ganhar um `AGENTS.md` (skill `agents-md`).
 - **A memória embutida ficou ligada,** que é o padrão.
 - **Nenhum canal foi criado.** O antigo «Life Maxxing» está arquivado.
+- **MCP do Core desativado no OpenBot (03/12).** A entrada `infinitum-mcp`, cadastrada em 12/11 com `INFINITUM_ACTOR_NAME=claude-code`, faria tudo o que um agente do OpenBot gravasse no Core aparecer como Claude Code. Foi desativada em Loja → infinitum-mcp (a configuração fica, dá para religar). Os agentes Codex ainda recebem o MCP e o infinitum-hook pelo `~/.codex`, que não foi tocado.
 
 ## 3. O teste
 
@@ -111,7 +112,8 @@ Instalação, configuração e primeiro teste dos dois executores aprovados pelo
 - [ ] Hermes: usar no dia a dia para tarefas, hábitos e agenda, e ver o que vai parar em `MEMORY.md` (memória própria, ainda vazia) e em `USER.md`. Ver se a revisão a cada 10 turnos grava sozinha e o que grava.
 - [ ] Hermes: conferir `/skills pending` quando ele propuser skill, e confirmar que nada foi escrito em `skills/` sem aprovação (o gate não cobre `write_file`).
 - [ ] Hermes: o Pedro ligar uma mensageria (Telegram ou WhatsApp) se quiser o assistente no celular. O login é dele.
-- [ ] Hermes no Mac: `hermes profile install ~/Documents/Projects/Infinitum/agents/hermes-assistant --name assistant --alias` e o plugin. Antes disso, o repo precisa de um remoto no GitHub, que depende do sim do Pedro.
+- [x] Hermes Desktop instalado em 03/12 pelo instalador oficial (`install.ps1 -NonInteractive -IncludeDesktop`), atalho «Hermes» no Menu Iniciar e na Área de Trabalho (`%LOCALAPPDATA%\hermes\hermes-agent\apps\desktop\release\win-unpacked\Hermes.exe`). O perfil padrão passou a ser `assistant` (`hermes profile use assistant`), então o app, o `hermes` e o painel web abrem no assistente. A pasta `%LOCALAPPDATA%\hermes\memories` é do perfil `default`, vazio; a memória do assistente fica em `profiles\assistant\memories`.
+- [ ] Hermes no Mac: depois do `git pull` do `infinitum`, `hermes profile install ~/Documents/Projects/Infinitum/.agents/agents/hermes-assistant --name assistant --alias` e o plugin do Claude. A memória do Windows não vai junto (`hermes profile export` se quiser levar).
 - [ ] OpenBot: abrir um chat novo com o Garimpeiro e ver se os 2 fatos voltam; usar os dois agentes numa rodada real do minerador (as 5 do dia).
 - [ ] OpenBot: conferir se o infinitum-hook entra nos agentes Codex e decidir se isso é bom (mais contexto) ou ruim (o hook ainda está ligado e é parte do que a história desmonta).
 - [ ] Medir no fim da semana: o que cada memória guardou, quanto disso já existia no Behmerli, e se ajudou ou atrapalhou. Depois, levar à peça B o que vale virar regra.
@@ -121,4 +123,4 @@ Instalação, configuração e primeiro teste dos dois executores aprovados pelo
 
 - Hermes: `hermes --version` deu `v0.23.6 (2026.9.24) · stable · local a6d60eda2aa6`. O `profile install` deu `✓ Installed 'assistant' v0.1.0`. O plugin foi para `profiles\assistant\plugins\claude-subscription-directsdk-experimental`, `pinned @ 6620f7ca`. As respostas das duas sessões estão nas abas «hermes test 1» e «hermes test 2» do terminal do painel, em 02/12, 23:47 a 23:49.
 - OpenBot: as linhas `785f17e2…` e `dc7e7112…` em `projection_agent_memories`, de 03/12, 02:46 UTC. O `AGENTS.md` dos agentes é idêntico ao que foi gravado: o aviso «Atualizou suas instruções» na conversa marcou a minha gravação, e não uma edição do agente.
-- Repo `agents/hermes-assistant`: commit `687470d`, só local, sem remoto.
+- Definição do assistente: `.agents/agents/hermes-assistant` no repo `infinitum` (o commit local `687470d` do repo antigo foi descartado ao mover).
